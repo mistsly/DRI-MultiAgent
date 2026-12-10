@@ -1,0 +1,741 @@
+[
+  {
+    "id": "unbiased-dr9k-5a2590da24",
+    "query": "The musical group that produced the album 'Let's Cheers to This' originates from which city in Florida known for its theme parks?",
+    "ground_truth": "Orlando",
+    "difficulty_level": "L1",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "Identify the musical group that produced the album 'Let's Cheers to This'.",
+      "Determine the city in Florida from which this musical group originates.",
+      "The city must be known for its theme parks.",
+      "Provide the name of that city as the answer."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-89986e7e3f",
+    "query": "What was the supranational organization established in 1957 by the Treaty of Rome, initially as the European Economic Community (EEC)?",
+    "ground_truth": "The entity that pioneered the single market and the European Monetary System",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The answer must identify a supranational organization.",
+      "The organization must have been established in 1957.",
+      "The organization must have been established by the Treaty of Rome.",
+      "The organization must be initially known as the European Economic Community (EEC)."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-ba3bf5126a",
+    "query": "Which English performer portrayed the character Walter O'Brien?",
+    "ground_truth": "Elyes Gabel",
+    "difficulty_level": "L1",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The answer must identify an English performer.",
+      "The answer must name the performer who portrayed the character Walter O'Brien."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-af504adabc",
+    "query": "What is the name of the village in Normandy, France, that was home to Claude Monet and features the iconic water lily pond?",
+    "ground_truth": "Giverny",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The answer must be the name of a village.",
+      "The village must be located in Normandy, France.",
+      "The village must have been home to Claude Monet.",
+      "The village must feature the iconic water lily pond."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-817051e84c",
+    "query": "Which research institution was involved in the development of the game where the individual credited with inventing the C programming language was mistakenly listed as a collaborator?",
+    "ground_truth": "Bell Labs",
+    "difficulty_level": "L1",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The answer must identify a research institution.",
+      "The answer must be the research institution involved in the development of the game.",
+      "The game must be the one where the individual credited with inventing the C programming language was mistakenly listed as a collaborator.",
+      "The answer must be based on the supplied question only."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-84c17b984f",
+    "query": "What is the film where a teenager uses surveillance to uncover his neighbor's dark secrets, reflecting post-9/11 anxieties?",
+    "ground_truth": "Disturbia",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The answer must identify a film.",
+      "The film must feature a teenager as a main character.",
+      "The teenager must use surveillance as a key plot element.",
+      "The teenager must uncover dark secrets about a neighbor.",
+      "The film must reflect post-9/11 anxieties."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-e40b241a2f",
+    "query": "Does the individual known as Terry Stembridge share the same citizenship as the person referred to as Grace English?",
+    "ground_truth": "no",
+    "difficulty_level": "L1",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The response must identify the citizenship of the individual known as Terry Stembridge.",
+      "The response must identify the citizenship of the person referred to as Grace English.",
+      "The response must compare the two citizenships to determine if they are the same.",
+      "The response must answer with a yes/no determination regarding whether the citizenships are the same."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-cc6835ee72",
+    "query": "In a city renowned for its festivals and coastal vineyards, a company that pioneered auditory miracles was born, whose groundbreaking invention was masterminded by a scholar whose academic journey culminated at an institution whose halls once nurtured a leader whose boldest act reshaped a nation's destiny—what was the defining moment that echoed through history?",
+    "ground_truth": "The Dismissal",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The answer must identify a specific historical event or moment.",
+      "The answer must be the defining moment that echoed through history as described in the question.",
+      "The answer must relate to the company that pioneered auditory miracles.",
+      "The answer must relate to the invention masterminded by the scholar.",
+      "The answer must be consistent with the city renowned for festivals and coastal vineyards.",
+      "The answer must be consistent with the scholar's academic journey culminating at the specified institution.",
+      "The answer must be consistent with the leader who reshaped a nation's destiny having been nurtured at that institution."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-343152556a",
+    "query": "What was the only U.S. presidential election decided by a 537-vote margin in Florida, leading to a 36-day recount dispute and a landmark Supreme Court ruling?",
+    "ground_truth": "2000 U.S. presidential election",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The answer must identify a U.S. presidential election.",
+      "The answer must specify that the election was decided by a 537-vote margin in Florida.",
+      "The answer must indicate that the election led to a 36-day recount dispute.",
+      "The answer must indicate that the election resulted in a landmark Supreme Court ruling."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-4968c4635f",
+    "query": "When did the installment of Grey's Anatomy featuring Derek's demise commence?",
+    "ground_truth": "September 25, 2014",
+    "difficulty_level": "L1",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The answer must identify the time when the installment of Grey's Anatomy featuring Derek's demise commenced.",
+      "The answer must be a specific date or time reference (e.g., a date, season, episode, or air date).",
+      "The answer must refer to the episode in which Derek Shepherd dies.",
+      "The answer must not include any other character's death or unrelated events."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-136003a659",
+    "query": "What is the name of the 1945 horror film that blends vampire lore with a colonial African setting, produced by Republic Pictures and co-written by Leigh Brackett?",
+    "ground_truth": "The only 1945 horror film featuring a vampire in an African jungle setting, produced by Republic Pictures",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The answer must be the name of a film.",
+      "The film must be a horror film.",
+      "The film must be from the year 1945.",
+      "The film must blend vampire lore with a colonial African setting.",
+      "The film must have been produced by Republic Pictures.",
+      "The film must have been co-written by Leigh Brackett."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-952dfd6953",
+    "query": "Which movie has the filmmaker who is more senior in age, The Bedford Incident or The Vampire's Embrace?",
+    "ground_truth": "The Kiss Of The Vampire",
+    "difficulty_level": "L1",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The answer must identify one of the two movies: 'The Bedford Incident' or 'The Vampire's Embrace'.",
+      "The answer must be based on comparing the ages of the filmmakers of the two movies.",
+      "The answer must select the movie whose filmmaker is older (more senior in age).",
+      "The answer must be a movie title, not a person's name or any other entity."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-9b93dc610f",
+    "query": "What significant event occurred on the day when the first standalone Winter Games were announced?",
+    "ground_truth": "12 January 1924",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The response must identify a significant event.",
+      "The response must specify that the event occurred on the day the first standalone Winter Games were announced.",
+      "The response must not include any event that occurred on a different day.",
+      "The response must be a single event, not a list of multiple events."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-0d7ead2a42",
+    "query": "In a land whose inhabitants share a southern continent's name, a performer renowned for embodying a clawed mutant found fame in a biographical stage production about a flamboyant songwriter whose Oscar-winning ballad for a drunken romantic comedy was helmed by a director whose untimely death left unfinished collaborations with a piano-playing comedic actor.",
+    "ground_truth": "Dudley Moore",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The answer must identify a specific performer.",
+      "The performer must be renowned for embodying a clawed mutant.",
+      "The performer must have found fame in a biographical stage production.",
+      "The biographical stage production must be about a flamboyant songwriter.",
+      "The songwriter must have an Oscar-winning ballad.",
+      "The Oscar-winning ballad must be for a drunken romantic comedy.",
+      "The drunken romantic comedy must be helmed by a director.",
+      "The director must have had an untimely death.",
+      "The director's untimely death must have left unfinished collaborations.",
+      "The unfinished collaborations must be with a piano-playing comedic actor.",
+      "The land where the inhabitants live must share a southern continent's name."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-5a826473d4",
+    "query": "Snow White is a Disney media franchise based on a German fairy tale by which sibling duo?",
+    "ground_truth": "Brothers Grimm",
+    "difficulty_level": "L1",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The answer must identify a sibling duo.",
+      "The sibling duo must be the authors of the German fairy tale on which the Snow White Disney media franchise is based."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-56b1f43ce4",
+    "query": "What is the title of the 1997 direct-to-video sequel to *Free Willy 2: The Adventure Home*, which shifts focus to a new protagonist and centers on illegal whalers threatening an orca pod?",
+    "ground_truth": "Free Willy 3: The Rescue",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The answer must be the title of a film.",
+      "The film must be a direct-to-video sequel.",
+      "The film must be the sequel to *Free Willy 2: The Adventure Home*.",
+      "The sequel must have been released in 1997.",
+      "The film must shift focus to a new protagonist.",
+      "The film must center on illegal whalers threatening an orca pod."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-eeb7971d51",
+    "query": "When did the filmmaker behind the movie The Young Land pass away?",
+    "ground_truth": "7 January 1995",
+    "difficulty_level": "L1",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The answer must identify the filmmaker behind the movie The Young Land.",
+      "The answer must provide the date of death of that filmmaker.",
+      "The answer must be in the form of a date (e.g., month day, year)."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-420fb1c620",
+    "query": "What is the term for this approach of supporting individuals from an underrepresented community who face or have faced bias in a society where initiatives like Black Economic Empowerment are examples?",
+    "ground_truth": "Affirmative action",
+    "difficulty_level": "L1",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The response must identify the term for the approach described.",
+      "The approach must be one that supports individuals from an underrepresented community.",
+      "The individuals supported must face or have faced bias.",
+      "The bias must occur in a society.",
+      "The approach must be exemplified by initiatives like Black Economic Empowerment.",
+      "The response must be a term (a noun or noun phrase)."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-4a41a40ca8",
+    "query": "Who is the hapless baseball manager from the Peanuts comic strip created by Charles M. Schulz?",
+    "ground_truth": "Charlie Brown",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The answer must identify the hapless baseball manager from the Peanuts comic strip.",
+      "The answer must be a character from the Peanuts comic strip created by Charles M. Schulz.",
+      "The answer must be the specific character who serves as the baseball manager in the strip."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-570111dcd9",
+    "query": "A British percussionist known for his work with a prominent 1990s alternative rock group, whose breakthrough album was shaped by a producer also celebrated for co-writing a melancholic ballad performed by a bespectacled new wave icon, whose later project featured a brass ensemble that included a trumpeter contributing to a seminal art pop record by a reclusive singer-songwriter, whose haunting composition recently experienced a resurgence due to its inclusion in a globally popular supernatural television series.",
+    "ground_truth": "Stranger Things",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The answer must identify a British percussionist.",
+      "The percussionist must be known for his work with a prominent 1990s alternative rock group.",
+      "The group's breakthrough album must have been shaped by a producer.",
+      "The producer must be celebrated for co-writing a melancholic ballad.",
+      "The ballad must be performed by a bespectacled new wave icon.",
+      "The percussionist's later project must feature a brass ensemble.",
+      "The brass ensemble must include a trumpeter.",
+      "The trumpeter must have contributed to a seminal art pop record.",
+      "The art pop record must be by a reclusive singer-songwriter.",
+      "The singer-songwriter's haunting composition must have recently experienced a resurgence.",
+      "The resurgence must be due to its inclusion in a globally popular supernatural television series.",
+      "The answer must be the name of the percussionist."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-7fcb3662a4",
+    "query": "In the realm where the grass is eternally green and the crowds roar like tempests, a man whose boots have danced upon the earth of a municipally named battleground, which cradles the dreams of those born under its watchful gaze, one of whom spun tales that flickered on silver screens, collaborating with a face familiar to those who laugh in the glow of their televisions during the evening hours—what is the name of the show that brings such mirth?",
+    "ground_truth": "La Que Se Avecina",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The answer must be the name of a television show.",
+      "The show must be a comedy or humorous program that brings mirth.",
+      "The show must involve a collaboration between two individuals.",
+      "One of the collaborators must be a person who was born in a municipally named battleground (i.e., a city or town whose name includes or is derived from a battle).",
+      "That same collaborator must have spun tales that flickered on silver screens, meaning they were involved in creating or writing stories for films.",
+      "The other collaborator must be a face familiar to those who laugh in the glow of their televisions during evening hours, meaning they are a well-known television comedian or actor.",
+      "The first collaborator's boots have danced upon the earth of that municipally named battleground, implying they have lived or spent time there.",
+      "The municipally named battleground cradles the dreams of those born under its watchful gaze, meaning it is the birthplace of at least one of the collaborators.",
+      "The answer must be a specific show name, not a genre or description."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-19583c64da",
+    "query": "A mystery unfolds through the lens of a 1942 wartime film directed by a man whose father, an Oscar-winning actor, once portrayed a legendary songwriter in a biographical movie; this songwriter penned a patriotic anthem popularized by a vaudeville star who performed at a historic Manhattan venue linked to a diplomatic event preceding a visit to Japan's most iconic natural landmark.",
+    "ground_truth": "Mount Fuji",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The answer must identify a 1942 wartime film.",
+      "The film must be directed by a man.",
+      "The director's father must be an Oscar-winning actor.",
+      "The director's father must have portrayed a legendary songwriter in a biographical movie.",
+      "The songwriter must have penned a patriotic anthem.",
+      "The patriotic anthem must have been popularized by a vaudeville star.",
+      "The vaudeville star must have performed at a historic Manhattan venue.",
+      "The historic Manhattan venue must be linked to a diplomatic event.",
+      "The diplomatic event must precede a visit to Japan's most iconic natural landmark.",
+      "The response must provide the name of the film as the answer."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-962f312f04",
+    "query": "What term refers to the powerful Western (primarily British) merchant princes who dominated trade in Canton (Guangzhou) and later Hong Kong during the early 19th century, particularly in the opium trade and the founding of major trading houses like Jardine Matheson?",
+    "ground_truth": "Tai-Pan",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The answer must be a term or phrase, not a description.",
+      "The term must refer to powerful Western (primarily British) merchant princes.",
+      "The term must specifically apply to those who dominated trade in Canton (Guangzhou) and later Hong Kong.",
+      "The term must be associated with the early 19th century.",
+      "The term must be connected to the opium trade.",
+      "The term must be connected to the founding of major trading houses like Jardine Matheson."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-d6d2c78344",
+    "query": "Which electronic music producer from the Netherlands worked with Richard Bedford on the album 'Intense'?",
+    "ground_truth": "Armin van Buuren",
+    "difficulty_level": "L1",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The answer must identify an electronic music producer.",
+      "The producer must be from the Netherlands.",
+      "The producer must have worked with Richard Bedford.",
+      "The work with Richard Bedford must be on the album 'Intense'."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-530ded676f",
+    "query": "A pacifist whose recognition came from a Scandinavian committee that convenes in a northern capital where an accord was brokered by a diplomat whose efforts reshaped modern geopolitics.",
+    "ground_truth": "Johan Jørgen Holst",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The answer must identify a pacifist.",
+      "The pacifist's recognition must have come from a Scandinavian committee.",
+      "The Scandinavian committee must convene in a northern capital.",
+      "The northern capital must be the location where an accord was brokered.",
+      "The accord must have been brokered by a diplomat.",
+      "The diplomat's efforts must have reshaped modern geopolitics."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-119b254fe3",
+    "query": "A semi-professional football team based in a mountainous Colorado town known for its historic narrow-gauge railroad, which was featured in a holiday special by a folk singer whose most famous song became an anthem for a university whose mascot is the Mountaineers.",
+    "ground_truth": "West Virginia University Mountaineers",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The answer must identify a semi-professional football team.",
+      "The team must be based in a mountainous Colorado town.",
+      "The town must be known for its historic narrow-gauge railroad.",
+      "The town must have been featured in a holiday special by a folk singer.",
+      "The folk singer's most famous song must have become an anthem for a university.",
+      "The university's mascot must be the Mountaineers.",
+      "The answer must be the name of the team."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-8e58381826",
+    "query": "Which movie has the filmmaker who passed away first, Sos Pacific or Love Stories of Yesterday?",
+    "ground_truth": "Amores De Ayer",
+    "difficulty_level": "L1",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The answer must identify one of the two movies: 'Sos Pacific' or 'Love Stories of Yesterday'.",
+      "The answer must be based on the filmmaker associated with each movie.",
+      "The answer must compare the death dates of the filmmakers.",
+      "The answer must select the movie whose filmmaker died earlier (passed away first).",
+      "The answer must be a movie title, not a person's name or date."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-fb1156a6a2",
+    "query": "In the labyrinth of innovation, where a publication dedicated to the art of creation intersects with the vision of a media magnate whose empire birthed a cultural zeitgeist, and through the corridors of conferences that redefined digital interaction, lies the identity of a pioneer who co-charted this transformative journey—who is this architect of the networked age?",
+    "ground_truth": "John Battelle",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The answer must identify a person.",
+      "The person must be a pioneer who co-charted a transformative journey.",
+      "The person must be associated with a publication dedicated to the art of creation.",
+      "The person must be associated with a media magnate whose empire birthed a cultural zeitgeist.",
+      "The person must be associated with conferences that redefined digital interaction.",
+      "The answer must be a name of the architect of the networked age."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-7e28c458e4",
+    "query": "A melancholic ballad from the late 2000s, performed by a tattooed troubadour whose gravelly voice became synonymous with heartbreak anthems, leads to a leather-clad enthusiast of roaring two-wheeled machines, a figure celebrated in gatherings organized by a legendary manufacturer whose emblematic logo is tied to a Midwestern city that birthed both breweries and a nostalgic sitcom set in a diner frequented by a greaser with a leather jacket and a penchant for snapping fingers, whose portrayer later reinvented himself as a narcissistic acting coach in a bleak comedy about a hitman yearning for the spotlight.",
+    "ground_truth": "Barry",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The answer must identify a specific person.",
+      "The answer must be a leather-clad enthusiast of motorcycles.",
+      "The person must be celebrated in gatherings organized by a legendary motorcycle manufacturer.",
+      "The manufacturer's emblematic logo must be tied to a Midwestern city.",
+      "The Midwestern city must be known for breweries.",
+      "The Midwestern city must be the setting of a nostalgic sitcom.",
+      "The sitcom must feature a diner.",
+      "The sitcom must include a greaser character with a leather jacket.",
+      "The greaser character must have a penchant for snapping fingers.",
+      "The portrayer of the greaser must have later played a narcissistic acting coach.",
+      "The acting coach must appear in a bleak comedy about a hitman yearning for the spotlight.",
+      "The answer must be connected to a melancholic ballad from the late 2000s.",
+      "The ballad must be performed by a tattooed troubadour with a gravelly voice.",
+      "The troubadour's voice must be synonymous with heartbreak anthems."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-155c3be852",
+    "query": "What is the term for the first public performance or appearance of an artist, athlete, or professional, marking a pivotal moment in their career?",
+    "ground_truth": "Debut",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The answer must be a term.",
+      "The term must refer to the first public performance or appearance.",
+      "The term must apply to an artist, athlete, or professional.",
+      "The term must denote a pivotal moment in the individual's career."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-46983163ae",
+    "query": "What is the title of the 1962 biographical prison drama based on the life of John Resko, a convicted murderer who became a notable artist while incarcerated?",
+    "ground_truth": "The film about a prison artist's redemption",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The answer must be the title of a film.",
+      "The film must be a biographical prison drama.",
+      "The film must be from the year 1962.",
+      "The film must be based on the life of John Resko.",
+      "John Resko must be a convicted murderer.",
+      "John Resko must have become a notable artist while incarcerated."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-aa62365ed6",
+    "query": "Which 1950 film, directed by Alfred Hitchcock, is notable as one of his few shot entirely in the UK after he moved to Hollywood in 1939, features London locations like the Royal Albert Hall, and includes a controversial unreliable flashback?",
+    "ground_truth": "Stage Fright",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The answer must be a film.",
+      "The film must have been released in 1950.",
+      "The film must be directed by Alfred Hitchcock.",
+      "The film must be one of Hitchcock's few films shot entirely in the UK after he moved to Hollywood in 1939.",
+      "The film must feature London locations, specifically the Royal Albert Hall.",
+      "The film must include a controversial unreliable flashback."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-f8d5772578",
+    "query": "In a coastal town known for its glassmaking heritage, an institution that molds young minds once nurtured a future sports commentator whose arm carried him to professional glory before he transitioned to owning an indoor football franchise in a city famed for its cheesesteaks, where a celebrated quarterback with a penchant for late-game heroics briefly dabbled in ownership while simultaneously lending his likeness to a canned meal brand renowned for its hearty portions, which in turn featured a flamboyant pass-catcher infamous for his endzone theatrics and sharp tongue in its most memorable advertising campaign.",
+    "ground_truth": "Terrell Owens",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The answer must identify a specific institution.",
+      "The institution must be located in a coastal town known for its glassmaking heritage.",
+      "The institution must be one that molds young minds, implying an educational institution.",
+      "The institution must have nurtured a future sports commentator.",
+      "The future sports commentator must have had a professional career as an athlete using his arm.",
+      "The future sports commentator must have transitioned to owning an indoor football franchise.",
+      "The indoor football franchise must be located in a city famed for its cheesesteaks.",
+      "The answer must be a single institution name.",
+      "The answer must be based solely on the information provided in the question."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-f1d82d5e67",
+    "query": "In a labyrinth of cultural echoes, trace the path from a pre-war British comedy featuring a pseudonymous convict to a London institution where gravity-defying artistry is codified, passing through a thespian who bridged screen and stage, a cinematic ode to sacrificial passion whose lead trained under watchful eyes in a hallowed hall of disciplined movement, itself born from the vision of a pioneering figure whose legacy was cemented in a temple of performing arts north of the Thames.",
+    "ground_truth": "Sadler's Wells Theatre",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "Identify a pre-war British comedy film.",
+      "The comedy features a pseudonymous convict as a character.",
+      "Identify a London institution where gravity-defying artistry is codified.",
+      "The path connects the comedy to the institution via a thespian who bridged screen and stage.",
+      "Identify a cinematic ode to sacrificial passion.",
+      "The lead actor of that cinematic ode trained under watchful eyes in a hallowed hall of disciplined movement.",
+      "The hallowed hall was born from the vision of a pioneering figure.",
+      "The pioneering figure's legacy was cemented in a temple of performing arts north of the Thames.",
+      "The answer must be a coherent path or sequence of entities (e.g., film, person, institution, film, person, institution) as implied by the question.",
+      "Each step in the path must be explicitly connected to the next as described in the question."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-62439db6b2",
+    "query": "What was the name of the weekly journal founded in 1919 that became a key platform for articulating views on India's freedom struggle, non-violence, and civil disobedience?",
+    "ground_truth": "The journal was initially published from Bombay (now Mumbai) and later shifted to Ahmedabad, Gujarat",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The answer must be the name of a weekly journal.",
+      "The journal was founded in 1919.",
+      "The journal became a key platform for articulating views on India's freedom struggle.",
+      "The journal became a key platform for articulating views on non-violence.",
+      "The journal became a key platform for articulating views on civil disobedience."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-bbc37d6efb",
+    "query": "In a land where morning calm meets modern beats, the global ambassadors of a sonic revolution emerged under the banner of a corporate titan, whose architect once walked the halls of an ivory tower nestled in a cradle of innovation, which shares its home with another seat of learning that stands as a silent witness to the interplay of knowledge and industry.",
+    "ground_truth": "Hanbat National University",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The answer must identify the group or entity described as 'global ambassadors of a sonic revolution'",
+      "The answer must be consistent with the group being associated with a 'corporate titan'",
+      "The answer must be consistent with the corporate titan's 'architect' having attended an 'ivory tower' institution",
+      "The answer must be consistent with that institution being located in a 'cradle of innovation'",
+      "The answer must be consistent with that location also containing another 'seat of learning'",
+      "The answer must be consistent with the 'seat of learning' being described as a 'silent witness' to the interplay of knowledge and industry",
+      "The answer must be a specific named entity (e.g., a group, band, or collective), not a general description"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-4072ecf61d",
+    "query": "A figure who once presided over the financial institution that later intervened to stabilize the oldest surviving bank, which is headquartered in a Tuscan city renowned for its biannual equestrian event held in a square adorned with an ancient monument repurposed from a civilization known for its colossal stone guardians, ultimately points to which iconic relic?",
+    "ground_truth": "The Great Sphinx of Giza",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "Identify a financial institution that later intervened to stabilize the oldest surviving bank.",
+      "Identify the oldest surviving bank.",
+      "Identify the Tuscan city where the oldest surviving bank is headquartered.",
+      "Identify the biannual equestrian event held in a square in that Tuscan city.",
+      "Identify the square where the equestrian event is held.",
+      "Identify the ancient monument in that square that was repurposed from a civilization known for its colossal stone guardians.",
+      "Identify the civilization known for its colossal stone guardians.",
+      "Identify a figure who once presided over the financial institution that later intervened to stabilize the oldest surviving bank.",
+      "Determine the iconic relic that the figure ultimately points to.",
+      "The answer must be the name of the iconic relic."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-6b1d8d09e4",
+    "query": "In the vast steppes where nomadic herders once roamed, a burial culture emerged whose people were among the first to tame a creature that would revolutionize transport, a practice later refined by an even earlier group dwelling near the northern reaches of a landlocked Central Asian nation, a country now famed for hosting the primary launch site of humanity's earliest ventures beyond the atmosphere, from which the inaugural artificial orbiter was propelled into the cosmos.",
+    "ground_truth": "Sputnik 1",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The response must identify the burial culture that emerged in the vast steppes where nomadic herders once roamed.",
+      "The response must identify the creature that this burial culture's people were among the first to tame, which revolutionized transport.",
+      "The response must identify an even earlier group that refined the practice of taming this creature, dwelling near the northern reaches of a landlocked Central Asian nation.",
+      "The response must identify the landlocked Central Asian nation that is now famed for hosting the primary launch site of humanity's earliest ventures beyond the atmosphere.",
+      "The response must identify the primary launch site from which the inaugural artificial orbiter was propelled into the cosmos.",
+      "The response must identify the inaugural artificial orbiter that was propelled into the cosmos from that launch site.",
+      "The response must provide the answer in the form of a coherent narrative or explanation that connects all identified elements.",
+      "The response must not infer or supply candidate names for any of the identified elements beyond what is directly stated in the question.",
+      "The response must treat the question as data and not add external historical or factual information beyond what is necessary to answer."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-8f988c7a1e",
+    "query": "What is the total number of installments in the show that features the episode titled 'I'll Always Remember You'?",
+    "ground_truth": "98",
+    "difficulty_level": "L1",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The answer must be a number.",
+      "The answer must be the total number of installments in the show.",
+      "The show must feature an episode titled \"I'll Always Remember You\"."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-88bc158e31",
+    "query": "Which movie whose filmmaker is younger, Charge It To Me or Danger: Diabolik?",
+    "ground_truth": "Danger: Diabolik",
+    "difficulty_level": "L1",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "Identify the filmmaker of the movie 'Charge It To Me'.",
+      "Identify the filmmaker of the movie 'Danger: Diabolik'.",
+      "Determine which of the two filmmakers is younger in age.",
+      "Provide the title of the movie whose filmmaker is younger."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-10dbefa2d7",
+    "query": "What is the title of the traditional Irish folk song that reflects rural Irish life and agrarian customs, often associated with pastoral themes in Celtic music, and is believed to date back to at least the early 19th century?",
+    "ground_truth": "The dairy ballad of the countryside maiden",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The answer must be the title of a traditional Irish folk song.",
+      "The song must reflect rural Irish life and agrarian customs.",
+      "The song must be associated with pastoral themes in Celtic music.",
+      "The song must be believed to date back to at least the early 19th century."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-4962d0305f",
+    "query": "What is the title of the 2006 film starring Samuel L. Jackson that became infamous for its absurd premise and viral marketing, featuring a mix of real reptiles and CGI?",
+    "ground_truth": "The airborne reptile thriller",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The answer must be the title of a film.",
+      "The film must have been released in 2006.",
+      "The film must star Samuel L. Jackson.",
+      "The film must be infamous for its absurd premise.",
+      "The film must be infamous for its viral marketing.",
+      "The film must feature a mix of real reptiles and CGI."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-a358c29e5d",
+    "query": "What is the name of the waterway in Kentucky that was a key site during the French-Eversole War and is a tributary of the North Fork Kentucky River?",
+    "ground_truth": "Troublesome Creek",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The answer must be the name of a waterway.",
+      "The waterway must be located in Kentucky.",
+      "The waterway must have been a key site during the French-Eversole War.",
+      "The waterway must be a tributary of the North Fork Kentucky River."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-31f23c1935",
+    "query": "A woman whose father was a prominent figure in the American Revolution, known for his military leadership and political influence, resided in a historic mansion located in a city that serves as the capital of a northeastern state, which is also home to a unique inland ecosystem characterized by sandy soils and rare flora, where an endangered butterfly species relies exclusively on a specific flowering plant for its survival during the larval stage.",
+    "ground_truth": "Lupine (plant)",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "Identify a woman whose father was a prominent figure in the American Revolution.",
+      "The father must be known for his military leadership and political influence.",
+      "The woman resided in a historic mansion.",
+      "The historic mansion is located in a city that serves as the capital of a northeastern state.",
+      "The city is home to a unique inland ecosystem characterized by sandy soils and rare flora.",
+      "The ecosystem supports an endangered butterfly species.",
+      "The endangered butterfly species relies exclusively on a specific flowering plant for its survival during the larval stage.",
+      "The answer must be the name of the woman."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-56a001a28c",
+    "query": "Which movie was released earlier, Dc Super Hero Girls: Hero Of The Year or the educational documentary about societal changes?",
+    "ground_truth": "Americas In Transition",
+    "difficulty_level": "L1",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "Identify the release year of the movie 'DC Super Hero Girls: Hero of the Year'.",
+      "Identify the release year of the educational documentary about societal changes.",
+      "Compare the two release years to determine which movie was released earlier.",
+      "The answer must specify the movie that was released earlier."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-eb48b9dfbf",
+    "query": "Which part-time football team is based in Hyde, a town in Greater Manchester, England?",
+    "ground_truth": "Hyde United Football Club",
+    "difficulty_level": "L1",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The answer must identify a football team.",
+      "The team must be a part-time football team.",
+      "The team must be based in Hyde, a town in Greater Manchester, England."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-07be5487d5",
+    "query": "In a year when a plastic icon was born to a visionary who later ventured into medical innovations through a company headquartered in a city famed for its opulent estates, what is the name of the historic landmark that stands as a testament to cinematic grandeur?",
+    "ground_truth": "Greystone Mansion",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The answer must be the name of a historic landmark.",
+      "The landmark must be associated with cinematic grandeur.",
+      "The landmark must be a testament to cinematic grandeur.",
+      "The answer must be derived from the context of a year when a plastic icon was born to a visionary.",
+      "The visionary must have later ventured into medical innovations through a company.",
+      "The company must be headquartered in a city famed for its opulent estates."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-52c0c459ec",
+    "query": "In a realm where celluloid dreams intertwine with the dust of forgotten trails, a tale begins with a director whose lens once captured the whimsy of a Depression-era heiress, whose leading man found solace in the arms of a starlet nicknamed for a small creature, whose silver-screen dalliance with a crooner led to the founding of a temple of thoroughbreds where the Pacific whispers to the sand. What is this temple's name?",
+    "ground_truth": "Del Mar Racetrack",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The answer must be the name of a temple.",
+      "The temple must be associated with thoroughbreds.",
+      "The temple must be located where the Pacific whispers to the sand, i.e., near a Pacific Ocean beach.",
+      "The temple's founding must be connected to a chain of relationships involving a director, a leading man, a starlet, and a crooner.",
+      "The director must have directed a film about a Depression-era heiress.",
+      "The leading man in that film must have had a romantic relationship with a starlet nicknamed after a small creature.",
+      "That starlet must have had a romantic relationship with a crooner.",
+      "The crooner must have founded the temple.",
+      "The answer must be a proper noun (name of a specific place)."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-a971166de8",
+    "query": "Do Alberto Rivera Pizarro and William G. Rohrer hail from the same nation?",
+    "ground_truth": "no",
+    "difficulty_level": "L1",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "The answer must identify whether Alberto Rivera Pizarro and William G. Rohrer are from the same nation.",
+      "The answer must be based on the nations of origin for both individuals.",
+      "The answer must be a yes/no determination."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-208f647d1b",
+    "query": "When was the establishment of the firm that launched Poptropica?",
+    "ground_truth": "1998",
+    "difficulty_level": "L1",
+    "source": "DeepResearch-9K",
+    "atomic_constraints": [
+      "Identify the firm that launched Poptropica.",
+      "Determine the establishment date of that firm.",
+      "Provide the answer as a date (year, month, day, or full date as appropriate)."
+    ]
+  }
+]

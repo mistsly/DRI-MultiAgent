@@ -1,0 +1,32 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.venv/
+.cache_sandbox/
+results/
+
+# Local credentials and secrets
+API-DUT.txt
+4090@48G.json
+4090@48G.txt
+.env
+.env.*
+*.key
+*.pem
+
+# IDE / tool state
+.codebuddy/
+.vscode/
+.idea/
+
+# Large raw datasets (download separately; derived JSON samples are tracked)
+data/raw_hf/*.parquet
+data/holdout_browsecomp_b1_20.json
+data/stage1_browsecomp_*.json
+data/stage1_unbiased_browsecomp_*.json
+data/hf-home/
+data/models/
+
+# Misc
+.DS_Store
+*.pid

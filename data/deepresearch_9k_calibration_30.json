@@ -1,0 +1,550 @@
+[
+  {
+    "id": "deepresearch-9k-2950",
+    "difficulty": 2,
+    "query": "What is the final installment of the Porky's trilogy that was directed by James Komack and set in 1950s Florida?",
+    "ground_truth": "Porky's Revenge!",
+    "source": "https://huggingface.co/datasets/artillerywu/DeepResearch-9K/tree/9eaf02da8608b91dc9440503ce10889160c14347",
+    "source_row": 2950,
+    "split": "calibration",
+    "atomic_constraints": [
+      "The answer must be the title of a film.",
+      "The film must be the final installment of the Porky's trilogy.",
+      "The film must have been directed by James Komack.",
+      "The film must be set in 1950s Florida."
+    ]
+  },
+  {
+    "id": "deepresearch-9k-2488",
+    "difficulty": 2,
+    "query": "Which political figure from Perm Krai, Russia, has been involved in regional politics and governance, serving as a deputy in the local legislative assembly, with a background in engineering and economic management, and is affiliated with United Russia?",
+    "ground_truth": "The industrial and energy sectors leader from Perm Krai",
+    "source": "https://huggingface.co/datasets/artillerywu/DeepResearch-9K/tree/9eaf02da8608b91dc9440503ce10889160c14347",
+    "source_row": 2488,
+    "split": "calibration",
+    "atomic_constraints": [
+      "The answer must identify a political figure from Perm Krai, Russia.",
+      "The figure must have been involved in regional politics and governance.",
+      "The figure must have served as a deputy in the local legislative assembly.",
+      "The figure must have a background in engineering.",
+      "The figure must have a background in economic management.",
+      "The figure must be affiliated with United Russia."
+    ]
+  },
+  {
+    "id": "deepresearch-9k-7415",
+    "difficulty": 3,
+    "query": "A mystery begins with the molecule that carries genetic instructions, studied by a crystallographer whose work was pivotal in revealing its structure, who conducted research at an institution where a pioneering feminist writer delivered a transformative lecture, which became the foundation for a text advocating women's intellectual independence, written by a member of an avant-garde collective that included an economist instrumental in reshaping global financial systems after a major conflict, whose proposals were central to an international monetary agreement established in a mountainous resort town during the mid-20th century.",
+    "ground_truth": "Bretton Woods Conference (1944)",
+    "source": "https://huggingface.co/datasets/artillerywu/DeepResearch-9K/tree/9eaf02da8608b91dc9440503ce10889160c14347",
+    "source_row": 7415,
+    "split": "calibration",
+    "atomic_constraints": [
+      "The answer must identify the molecule that carries genetic instructions.",
+      "The answer must identify a crystallographer whose work was pivotal in revealing the structure of that molecule.",
+      "The answer must identify an institution where that crystallographer conducted research.",
+      "The answer must identify a pioneering feminist writer who delivered a transformative lecture at that institution.",
+      "The answer must identify a text that was founded on that lecture and advocates women's intellectual independence.",
+      "The answer must identify the author of that text.",
+      "The answer must identify an avant-garde collective to which that author belonged.",
+      "The answer must identify an economist who was a member of that collective and was instrumental in reshaping global financial systems after a major conflict.",
+      "The answer must identify the international monetary agreement that the economist's proposals were central to.",
+      "The answer must identify the mountainous resort town where that agreement was established.",
+      "The answer must specify that the agreement was established during the mid-20th century.",
+      "The answer must be a single entity or name that satisfies all the above constraints, as the question asks for the subject of the mystery."
+    ]
+  },
+  {
+    "id": "deepresearch-9k-8264",
+    "difficulty": 3,
+    "query": "In the realm of biochemical thrills, a hormone secreted by glands atop the kidneys triggers fight-or-flight responses, whose synthetic counterpart is the life-saving compound in a handheld injector device produced by a now-defunct pharmaceutical giant headquartered near the confluence of three rivers in a former steel-producing hub, a city that also birthed an avant-garde icon whose silkscreened canvases redefined 20th-century visual culture.",
+    "ground_truth": "Andy Warhol",
+    "source": "https://huggingface.co/datasets/artillerywu/DeepResearch-9K/tree/9eaf02da8608b91dc9440503ce10889160c14347",
+    "source_row": 8264,
+    "split": "calibration",
+    "atomic_constraints": [
+      "The answer must identify a hormone secreted by glands atop the kidneys that triggers fight-or-flight responses.",
+      "The answer must identify the synthetic counterpart of that hormone, which is the life-saving compound in a handheld injector device.",
+      "The answer must identify the now-defunct pharmaceutical giant that produced the handheld injector device.",
+      "The answer must identify the city where that pharmaceutical giant was headquartered, which is near the confluence of three rivers.",
+      "The answer must identify that city as a former steel-producing hub.",
+      "The answer must identify the avant-garde icon born in that city, whose silkscreened canvases redefined 20th-century visual culture.",
+      "The answer must be a single entity or name that satisfies all the above conditions, likely the avant-garde icon or the city, but the response must specify the correct answer type as requested by the question."
+    ]
+  },
+  {
+    "id": "deepresearch-9k-7442",
+    "difficulty": 3,
+    "query": "In a sunlit Impressionist scene where a woman strolls beneath parasols, the muse who inspired this idyllic moment later bore a child that would tread the boards of a cinematic adaptation of a 19th-century literary titan's work, whose director once brought to life a forgotten tale of strategic warfare penned by an obscure wordsmith whose name history nearly erased.",
+    "ground_truth": "Henry Dupuy-Mazuel",
+    "source": "https://huggingface.co/datasets/artillerywu/DeepResearch-9K/tree/9eaf02da8608b91dc9440503ce10889160c14347",
+    "source_row": 7442,
+    "split": "calibration",
+    "atomic_constraints": [
+      "Identify the woman in the Impressionist scene",
+      "Identify the child of that woman",
+      "Identify the cinematic adaptation of a 19th-century literary titan's work in which the child appeared",
+      "Identify the director of that cinematic adaptation",
+      "Identify the forgotten tale of strategic warfare brought to life by that director",
+      "Identify the obscure wordsmith who penned that forgotten tale",
+      "The response must name the obscure wordsmith"
+    ]
+  },
+  {
+    "id": "deepresearch-9k-6310",
+    "difficulty": 2,
+    "query": "Who was the youngest surviving daughter of King George II of Great Britain and Queen Caroline, who married Frederick V of Denmark in 1743 and became Queen Consort of Denmark and Norway?",
+    "ground_truth": "Louise of Great Britain",
+    "source": "https://huggingface.co/datasets/artillerywu/DeepResearch-9K/tree/9eaf02da8608b91dc9440503ce10889160c14347",
+    "source_row": 6310,
+    "split": "calibration",
+    "atomic_constraints": [
+      "The answer must identify the youngest surviving daughter of King George II of Great Britain and Queen Caroline.",
+      "The answer must be a person who married Frederick V of Denmark in 1743.",
+      "The answer must be someone who became Queen Consort of Denmark and Norway.",
+      "The answer must be a female individual."
+    ]
+  },
+  {
+    "id": "deepresearch-9k-2038",
+    "difficulty": 2,
+    "query": "What is the name of the district in Los Angeles known for its iconic Walk of Fame and Sign, originally erected in 1923?",
+    "ground_truth": "Hollywood",
+    "source": "https://huggingface.co/datasets/artillerywu/DeepResearch-9K/tree/9eaf02da8608b91dc9440503ce10889160c14347",
+    "source_row": 2038,
+    "split": "calibration",
+    "atomic_constraints": [
+      "The answer must name a district in Los Angeles.",
+      "The district must be known for its iconic Walk of Fame.",
+      "The district must be known for its iconic Sign.",
+      "The Sign must have been originally erected in 1923."
+    ]
+  },
+  {
+    "id": "deepresearch-9k-3397",
+    "difficulty": 2,
+    "query": "What was the first decennial census to replace the long-form questionnaire with the American Community Survey?",
+    "ground_truth": "The 23rd decennial census",
+    "source": "https://huggingface.co/datasets/artillerywu/DeepResearch-9K/tree/9eaf02da8608b91dc9440503ce10889160c14347",
+    "source_row": 3397,
+    "split": "calibration",
+    "atomic_constraints": [
+      "The answer must identify a specific decennial census.",
+      "The answer must be the first decennial census that replaced the long-form questionnaire with the American Community Survey.",
+      "The answer must be a decennial census year (e.g., 2010)."
+    ]
+  },
+  {
+    "id": "deepresearch-9k-3091",
+    "difficulty": 2,
+    "query": "Who was the original Pink Ranger in the Mighty Morphin Power Rangers (1993–1995), known for her agility and archery skills?",
+    "ground_truth": "The original Pink Ranger in the Mighty Morphin Power Rangers (1993–1995) was Kimberly Ann Hart",
+    "source": "https://huggingface.co/datasets/artillerywu/DeepResearch-9K/tree/9eaf02da8608b91dc9440503ce10889160c14347",
+    "source_row": 3091,
+    "split": "calibration",
+    "atomic_constraints": [
+      "The answer must identify the original Pink Ranger in the Mighty Morphin Power Rangers (1993–1995).",
+      "The answer must be the person known for agility and archery skills."
+    ]
+  },
+  {
+    "id": "deepresearch-9k-227",
+    "difficulty": 3,
+    "query": "In a coastal county of a northeastern state, an aviation facility that underwent a nominal transformation shares its name with the childhood home of a rock icon whose early musical collective, named after an industrial structure, included a bassist who later shaped the sound of a blues-infused ensemble from the same region, known for their inaugural record that echoes a sentiment of reluctance toward domesticity.",
+    "ground_truth": "I Don’t Want to Go Home",
+    "source": "https://huggingface.co/datasets/artillerywu/DeepResearch-9K/tree/9eaf02da8608b91dc9440503ce10889160c14347",
+    "source_row": 227,
+    "split": "calibration",
+    "atomic_constraints": [
+      "Identify a coastal county in a northeastern state.",
+      "Identify an aviation facility in that county.",
+      "The aviation facility underwent a nominal transformation.",
+      "The aviation facility shares its name with the childhood home of a rock icon.",
+      "Identify the rock icon whose childhood home shares the name.",
+      "The rock icon had an early musical collective.",
+      "The early musical collective was named after an industrial structure.",
+      "The early musical collective included a bassist.",
+      "The bassist later shaped the sound of a blues-infused ensemble.",
+      "The blues-infused ensemble is from the same region as the rock icon's early collective.",
+      "The blues-infused ensemble is known for their inaugural record.",
+      "The inaugural record echoes a sentiment of reluctance toward domesticity.",
+      "The answer must specify the name of the aviation facility.",
+      "The answer must specify the name of the rock icon.",
+      "The answer must specify the name of the early musical collective.",
+      "The answer must specify the name of the bassist.",
+      "The answer must specify the name of the blues-infused ensemble.",
+      "The answer must specify the title of the inaugural record."
+    ]
+  },
+  {
+    "id": "deepresearch-9k-3146",
+    "difficulty": 3,
+    "query": "A mystery unfolds through a chain where an Irish actor known for his role in a British supernatural drama series, which was created by a screenwriter who later contributed to a BBC fantasy series set in a legendary kingdom, linked to a coastal fortress associated with a medieval earl who embarked on a crusade that took him to a land where an ancient limestone monument with a lion's body and a human head stands guard over the desert.",
+    "ground_truth": "The Great Sphinx of Giza",
+    "source": "https://huggingface.co/datasets/artillerywu/DeepResearch-9K/tree/9eaf02da8608b91dc9440503ce10889160c14347",
+    "source_row": 3146,
+    "split": "calibration",
+    "atomic_constraints": [
+      "The answer must identify an Irish actor.",
+      "The actor must be known for a role in a British supernatural drama series.",
+      "The British supernatural drama series must have been created by a screenwriter.",
+      "The screenwriter must have later contributed to a BBC fantasy series.",
+      "The BBC fantasy series must be set in a legendary kingdom.",
+      "The legendary kingdom must be linked to a coastal fortress.",
+      "The coastal fortress must be associated with a medieval earl.",
+      "The medieval earl must have embarked on a crusade.",
+      "The crusade must have taken the earl to a land.",
+      "The land must contain an ancient limestone monument.",
+      "The monument must have a lion's body and a human head.",
+      "The monument must stand guard over the desert.",
+      "The answer must be a single entity (the Irish actor)."
+    ]
+  },
+  {
+    "id": "deepresearch-9k-5849",
+    "difficulty": 3,
+    "query": "In a city renowned for its artistic legacy, a thoroughfare in the southern quadrant, whose name evokes a historic conflict, borders a district synonymous with avant-garde creativity, where a celebrated brasserie, frequented by a pioneering feminist thinker whose seminal work dissected gender roles, once hosted the drafting of a prize-winning novel that secured the most prestigious literary accolade in its homeland—what is this accolade called?",
+    "ground_truth": "Prix Goncourt",
+    "source": "https://huggingface.co/datasets/artillerywu/DeepResearch-9K/tree/9eaf02da8608b91dc9440503ce10889160c14347",
+    "source_row": 5849,
+    "split": "calibration",
+    "atomic_constraints": [
+      "Identify the city renowned for its artistic legacy.",
+      "Identify the thoroughfare in the southern quadrant of that city.",
+      "The thoroughfare's name must evoke a historic conflict.",
+      "Identify the district that the thoroughfare borders.",
+      "The district must be synonymous with avant-garde creativity.",
+      "Identify the celebrated brasserie located in that district.",
+      "The brasserie must have been frequented by a pioneering feminist thinker.",
+      "The feminist thinker's seminal work must have dissected gender roles.",
+      "The brasserie must have hosted the drafting of a prize-winning novel.",
+      "The novel must have secured the most prestigious literary accolade in its homeland.",
+      "Determine the name of that accolade.",
+      "The answer must be the name of the accolade, not the novel or any other entity."
+    ]
+  },
+  {
+    "id": "deepresearch-9k-4099",
+    "difficulty": 2,
+    "query": "What is the name of the drumming magazine founded in 1977 by Ron Spagnardi in New Jersey, known for its in-depth artist interviews and hosting the Modern Drummer Festival?",
+    "ground_truth": "The premier drumming publication established in 1977",
+    "source": "https://huggingface.co/datasets/artillerywu/DeepResearch-9K/tree/9eaf02da8608b91dc9440503ce10889160c14347",
+    "source_row": 4099,
+    "split": "calibration",
+    "atomic_constraints": [
+      "The answer must be the name of a drumming magazine.",
+      "The magazine must have been founded in 1977.",
+      "The founder must be Ron Spagnardi.",
+      "The founding location must be New Jersey.",
+      "The magazine must be known for in-depth artist interviews.",
+      "The magazine must host the Modern Drummer Festival."
+    ]
+  },
+  {
+    "id": "deepresearch-9k-6355",
+    "difficulty": 2,
+    "query": "Who is the composer known as Poland’s most celebrated cultural symbol, who revolutionized piano music with works like *Nocturnes* and *Ballades*, and became a central figure in the Romantic movement after settling in Paris?",
+    "ground_truth": "The composer known as Poland’s most celebrated cultural symbol, who revolutionized piano music and became a central figure in the Romantic movement in Paris",
+    "source": "https://huggingface.co/datasets/artillerywu/DeepResearch-9K/tree/9eaf02da8608b91dc9440503ce10889160c14347",
+    "source_row": 6355,
+    "split": "calibration",
+    "atomic_constraints": [
+      "The answer must identify a composer.",
+      "The composer must be known as Poland’s most celebrated cultural symbol.",
+      "The composer must have revolutionized piano music.",
+      "The composer must have composed works like *Nocturnes* and *Ballades*.",
+      "The composer must have become a central figure in the Romantic movement.",
+      "The composer must have settled in Paris."
+    ]
+  },
+  {
+    "id": "deepresearch-9k-8759",
+    "difficulty": 3,
+    "query": "In the labyrinth of global finance, where the term describing nascent economies intertwines with an index tracked by a firm led by a chief executive whose academic pedigree traces back to an Ivy League institution renowned for its canine mascot, which historical figure, instrumental in codifying the rules of a sport that now dominates autumnal weekends, emerges as the linchpin of this enigma?",
+    "ground_truth": "Walter Camp",
+    "source": "https://huggingface.co/datasets/artillerywu/DeepResearch-9K/tree/9eaf02da8608b91dc9440503ce10889160c14347",
+    "source_row": 8759,
+    "split": "calibration",
+    "atomic_constraints": [
+      "The answer must identify a historical figure.",
+      "The historical figure must be instrumental in codifying the rules of a sport.",
+      "The sport must dominate autumnal weekends.",
+      "The answer must connect to a term describing nascent economies.",
+      "The answer must connect to an index tracked by a firm.",
+      "The firm must be led by a chief executive.",
+      "The chief executive's academic pedigree must trace back to an Ivy League institution.",
+      "The Ivy League institution must be renowned for its canine mascot."
+    ]
+  },
+  {
+    "id": "deepresearch-9k-404",
+    "difficulty": 3,
+    "query": "In a coastal city renowned for its maritime industry, where the skyline is dominated by cranes and dry docks, there exists an institution of learning named after the island it resides upon. This island, a hub of naval engineering, hosts a colossal facility responsible for constructing some of the largest vessels afloat, operated by a conglomerate whose name is synonymous with innovation in electronics and heavy industry. The patriarch of this conglomerate, a figure whose leadership transformed it into a global powerhouse, once established an advertising entity that now ranks among the world's top creative agencies. What is the name of this agency?",
+    "ground_truth": "Cheil Worldwide",
+    "source": "https://huggingface.co/datasets/artillerywu/DeepResearch-9K/tree/9eaf02da8608b91dc9440503ce10889160c14347",
+    "source_row": 404,
+    "split": "calibration",
+    "atomic_constraints": [
+      "The answer must be the name of an advertising agency.",
+      "The agency was established by the patriarch of the conglomerate.",
+      "The conglomerate is synonymous with innovation in electronics and heavy industry.",
+      "The conglomerate operates a colossal facility for constructing large vessels.",
+      "The facility is located on an island that is a hub of naval engineering.",
+      "The island hosts an institution of learning named after it.",
+      "The institution is in a coastal city renowned for its maritime industry.",
+      "The city's skyline is dominated by cranes and dry docks.",
+      "The agency ranks among the world's top creative agencies."
+    ]
+  },
+  {
+    "id": "deepresearch-9k-6419",
+    "difficulty": 3,
+    "query": "In the labyrinth of technological evolution, a French-developed anti-tank missile, whose origins trace back to a now-defunct aerospace manufacturer that merged with another to form a conglomerate responsible for a supersonic airliner, which met its tragic end at a hub named after a wartime leader, where a catastrophic accident involving a foreign carrier's debris led to the downfall of a transatlantic icon, ultimately pointing to the airline whose negligence was deemed culpable in the court of history.",
+    "ground_truth": "Continental Airlines",
+    "source": "https://huggingface.co/datasets/artillerywu/DeepResearch-9K/tree/9eaf02da8608b91dc9440503ce10889160c14347",
+    "source_row": 6419,
+    "split": "calibration",
+    "atomic_constraints": [
+      "Identify the French-developed anti-tank missile.",
+      "The missile's origins trace back to a now-defunct aerospace manufacturer.",
+      "The now-defunct manufacturer merged with another to form a conglomerate.",
+      "The conglomerate was responsible for a supersonic airliner.",
+      "The supersonic airliner met its tragic end at a hub named after a wartime leader.",
+      "At that hub, a catastrophic accident involving a foreign carrier's debris occurred.",
+      "The accident led to the downfall of a transatlantic icon.",
+      "The answer must point to the airline whose negligence was deemed culpable in the court of history.",
+      "The answer must be the name of that airline."
+    ]
+  },
+  {
+    "id": "deepresearch-9k-5318",
+    "difficulty": 3,
+    "query": "A mystery unfolds through an institution of higher learning known for its contributions to computer science, whose notable alumnus co-founded a tech giant and later owned a professional basketball team in the Pacific Northwest, which was home to a prolific guard who honed his skills at a mid-sized university nestled against the Wasatch Range, leading us to the quiet city where this university stands.",
+    "ground_truth": "Ogden, Utah",
+    "source": "https://huggingface.co/datasets/artillerywu/DeepResearch-9K/tree/9eaf02da8608b91dc9440503ce10889160c14347",
+    "source_row": 5318,
+    "split": "calibration",
+    "atomic_constraints": [
+      "Identify an institution of higher learning known for its contributions to computer science.",
+      "The institution must have a notable alumnus who co-founded a tech giant.",
+      "The same alumnus must have owned a professional basketball team in the Pacific Northwest.",
+      "The basketball team must have been home to a prolific guard.",
+      "The guard must have honed his skills at a mid-sized university.",
+      "The university must be nestled against the Wasatch Range.",
+      "The final answer must be the name of the quiet city where that university stands."
+    ]
+  },
+  {
+    "id": "deepresearch-9k-5236",
+    "difficulty": 2,
+    "query": "Which Pulitzer Prize finalist, known for gritty themes and global influence, wrote 'Tree of Smoke' and 'Jesus’ Son'?",
+    "ground_truth": "The author of 'Tree of Smoke' and 'Jesus’ Son'",
+    "source": "https://huggingface.co/datasets/artillerywu/DeepResearch-9K/tree/9eaf02da8608b91dc9440503ce10889160c14347",
+    "source_row": 5236,
+    "split": "calibration",
+    "atomic_constraints": [
+      "The answer must identify a Pulitzer Prize finalist.",
+      "The answer must be a writer known for gritty themes.",
+      "The answer must be a writer with global influence.",
+      "The answer must be the author of 'Tree of Smoke'.",
+      "The answer must be the author of 'Jesus’ Son'."
+    ]
+  },
+  {
+    "id": "deepresearch-9k-8302",
+    "difficulty": 2,
+    "query": "What is the historical significance of the first permanent colony established by the English in North America?",
+    "ground_truth": "Jamestown (1607) in Virginia was the first permanent English settlement in North America, serving as a model for future colonial ventures",
+    "source": "https://huggingface.co/datasets/artillerywu/DeepResearch-9K/tree/9eaf02da8608b91dc9440503ce10889160c14347",
+    "source_row": 8302,
+    "split": "calibration",
+    "atomic_constraints": [
+      "The response must identify the first permanent English colony in North America.",
+      "The response must explain the historical significance of that colony.",
+      "The response must be specific to the colony's role in English colonization of North America.",
+      "The response must address at least one of the following aspects: economic, political, social, or cultural impact.",
+      "The response must be historically accurate and based on established historical knowledge."
+    ]
+  },
+  {
+    "id": "deepresearch-9k-4429",
+    "difficulty": 2,
+    "query": "What is the title of the collaborative bluegrass album by Steve Martin and Edie Brickell that won a Grammy for its title track in 2014 and inspired the Broadway musical 'Bright Star'?",
+    "ground_truth": "Love Has Come for You",
+    "source": "https://huggingface.co/datasets/artillerywu/DeepResearch-9K/tree/9eaf02da8608b91dc9440503ce10889160c14347",
+    "source_row": 4429,
+    "split": "calibration",
+    "atomic_constraints": [
+      "The answer must be the title of an album.",
+      "The album must be a collaborative album by Steve Martin and Edie Brickell.",
+      "The album must be in the bluegrass genre.",
+      "The album's title track must have won a Grammy in 2014.",
+      "The album must have inspired the Broadway musical 'Bright Star'."
+    ]
+  },
+  {
+    "id": "deepresearch-9k-3692",
+    "difficulty": 3,
+    "query": "A botanical entity native to a region where a pivotal institution commemorates a struggle for equality, which is adjacent to a site of a tragic event investigated by a federal agent whose later cases involved a notorious figure known for acts of domestic terrorism.",
+    "ground_truth": "Ted Kaczynski",
+    "source": "https://huggingface.co/datasets/artillerywu/DeepResearch-9K/tree/9eaf02da8608b91dc9440503ce10889160c14347",
+    "source_row": 3692,
+    "split": "calibration",
+    "atomic_constraints": [
+      "The answer must identify a botanical entity.",
+      "The botanical entity must be native to a specific region.",
+      "The region must contain a pivotal institution that commemorates a struggle for equality.",
+      "The institution must be adjacent to a site of a tragic event.",
+      "The tragic event must have been investigated by a federal agent.",
+      "The federal agent's later cases must have involved a notorious figure known for acts of domestic terrorism."
+    ]
+  },
+  {
+    "id": "deepresearch-9k-6629",
+    "difficulty": 3,
+    "query": "In the labyrinth of history, where a Tibetan ecclesiastical regime, whose authority was cemented by a polymath monk who became the spiritual guide to a Mongol emperor, intersects with the travels of a Venetian merchant whose tales of the East captivated Europe, lies a building that stands as a testament to the maritime republic's golden age, adorned with Gothic arches and overlooking the waters where gondolas glide silently.",
+    "ground_truth": "Doge's Palace",
+    "source": "https://huggingface.co/datasets/artillerywu/DeepResearch-9K/tree/9eaf02da8608b91dc9440503ce10889160c14347",
+    "source_row": 6629,
+    "split": "calibration",
+    "atomic_constraints": [
+      "The answer must identify a building.",
+      "The building must be associated with a Tibetan ecclesiastical regime.",
+      "The Tibetan ecclesiastical regime's authority must have been cemented by a polymath monk.",
+      "That polymath monk must have been the spiritual guide to a Mongol emperor.",
+      "The building must intersect with the travels of a Venetian merchant.",
+      "The Venetian merchant's tales of the East must have captivated Europe.",
+      "The building must stand as a testament to the maritime republic's golden age.",
+      "The building must be adorned with Gothic arches.",
+      "The building must overlook waters where gondolas glide silently."
+    ]
+  },
+  {
+    "id": "deepresearch-9k-4810",
+    "difficulty": 2,
+    "query": "What was the main entry point into Moscow’s fortified Kitay-Gorod wall during the 16th–18th centuries, which also inspired a beloved Soviet-era film and TV miniseries set in 1950s Moscow?",
+    "ground_truth": "The key defensive and trade passage linking the city center with important eastern routes",
+    "source": "https://huggingface.co/datasets/artillerywu/DeepResearch-9K/tree/9eaf02da8608b91dc9440503ce10889160c14347",
+    "source_row": 4810,
+    "split": "calibration",
+    "atomic_constraints": [
+      "The answer must identify the main entry point into Moscow's fortified Kitay-Gorod wall during the 16th–18th centuries.",
+      "The answer must be a specific structure or gate, not a general area or wall segment.",
+      "The answer must be consistent with the historical period specified (16th–18th centuries).",
+      "The answer must be the entry point that also inspired a beloved Soviet-era film and TV miniseries.",
+      "The film and TV miniseries must be set in 1950s Moscow.",
+      "The answer must be a proper noun or name of the entry point."
+    ]
+  },
+  {
+    "id": "deepresearch-9k-3449",
+    "difficulty": 3,
+    "query": "In the labyrinth of corporate empires and creative legacies, a journey begins with an entertainment colossus whose iconic castle symbolizes childhood dreams, led by a visionary strategist whose tenure saw the acquisition of an animation powerhouse that revolutionized storytelling through digital innovation, co-founded by a pioneering animator whose early experiments with computer-generated imagery were honed at an institution that nurtured avant-garde artists, among whom emerged a director whose gothic whimsy and macabre fairy tales redefined modern fantasy cinema.",
+    "ground_truth": "Tim Burton",
+    "source": "https://huggingface.co/datasets/artillerywu/DeepResearch-9K/tree/9eaf02da8608b91dc9440503ce10889160c14347",
+    "source_row": 3449,
+    "split": "calibration",
+    "atomic_constraints": [
+      "The answer must identify a specific person.",
+      "The answer must be a director.",
+      "The director must be known for gothic whimsy and macabre fairy tales.",
+      "The director must have redefined modern fantasy cinema.",
+      "The director must have emerged from an institution that nurtured avant-garde artists.",
+      "The institution must be one where a pioneering animator honed early experiments with computer-generated imagery.",
+      "The pioneering animator must have co-founded an animation powerhouse.",
+      "The animation powerhouse must have been acquired by an entertainment colossus.",
+      "The entertainment colossus must have an iconic castle symbolizing childhood dreams.",
+      "The entertainment colossus must have been led by a visionary strategist during the acquisition.",
+      "The visionary strategist's tenure must have included the acquisition of the animation powerhouse.",
+      "The animation powerhouse must have revolutionized storytelling through digital innovation."
+    ]
+  },
+  {
+    "id": "deepresearch-9k-751",
+    "difficulty": 2,
+    "query": "What is the only date in 2003 that marks the launch of NASA's Mars Exploration Rover Opportunity, the Philippine Independence Day observance, and the release of *The Hulk* in U.S. theaters?",
+    "ground_truth": "June 12, 2003",
+    "source": "https://huggingface.co/datasets/artillerywu/DeepResearch-9K/tree/9eaf02da8608b91dc9440503ce10889160c14347",
+    "source_row": 751,
+    "split": "calibration",
+    "atomic_constraints": [
+      "The answer must be a single date.",
+      "The date must be in the year 2003.",
+      "The date must be the launch date of NASA's Mars Exploration Rover Opportunity.",
+      "The date must be the date of the Philippine Independence Day observance.",
+      "The date must be the release date of *The Hulk* in U.S. theaters."
+    ]
+  },
+  {
+    "id": "deepresearch-9k-8410",
+    "difficulty": 2,
+    "query": "What is the longest-running American primetime medical drama in television history, surpassing ER in 2019, known for pioneering diverse storytelling and set in a fictional Seattle hospital?",
+    "ground_truth": "The show with the iconic 'It's a beautiful day to save lives' mantra",
+    "source": "https://huggingface.co/datasets/artillerywu/DeepResearch-9K/tree/9eaf02da8608b91dc9440503ce10889160c14347",
+    "source_row": 8410,
+    "split": "calibration",
+    "atomic_constraints": [
+      "The answer must identify a television show.",
+      "The answer must be an American primetime medical drama.",
+      "The answer must be the longest-running in television history.",
+      "The answer must have surpassed ER in 2019.",
+      "The answer must be known for pioneering diverse storytelling.",
+      "The answer must be set in a fictional Seattle hospital."
+    ]
+  },
+  {
+    "id": "deepresearch-9k-5720",
+    "difficulty": 3,
+    "query": "A fabric whose name derives from the fleece of a breed named after a city that became the capital of a republic founded by a commander who opposed the forces of a statesman from an island nation known for its maritime history during a conflict that reshaped borders in the early 20th century.",
+    "ground_truth": "Mohair",
+    "source": "https://huggingface.co/datasets/artillerywu/DeepResearch-9K/tree/9eaf02da8608b91dc9440503ce10889160c14347",
+    "source_row": 5720,
+    "split": "calibration",
+    "atomic_constraints": [
+      "The answer must be a fabric.",
+      "The fabric's name must derive from the fleece of a specific breed of sheep.",
+      "That breed must be named after a city.",
+      "That city must have become the capital of a republic.",
+      "That republic must have been founded by a commander.",
+      "That commander must have opposed the forces of a statesman.",
+      "That statesman must be from an island nation known for its maritime history.",
+      "The opposition must have occurred during a conflict that reshaped borders in the early 20th century."
+    ]
+  },
+  {
+    "id": "deepresearch-9k-5582",
+    "difficulty": 3,
+    "query": "A choral work known for its ethereal harmonies, composed by a contemporary figure celebrated for pioneering a digital ensemble that transcends borders, which gained prominence through a video-sharing platform once led by a tech executive whose sibling founded a company revolutionizing personal genomics.",
+    "ground_truth": "23andMe",
+    "source": "https://huggingface.co/datasets/artillerywu/DeepResearch-9K/tree/9eaf02da8608b91dc9440503ce10889160c14347",
+    "source_row": 5582,
+    "split": "calibration",
+    "atomic_constraints": [
+      "Identify a choral work.",
+      "The choral work is known for its ethereal harmonies.",
+      "The choral work was composed by a contemporary figure.",
+      "The composer is celebrated for pioneering a digital ensemble.",
+      "The digital ensemble transcends borders.",
+      "The digital ensemble gained prominence through a video-sharing platform.",
+      "The video-sharing platform was once led by a tech executive.",
+      "The tech executive has a sibling.",
+      "The sibling founded a company that revolutionized personal genomics."
+    ]
+  },
+  {
+    "id": "deepresearch-9k-8746",
+    "difficulty": 2,
+    "query": "What is the only nation to declare independence from Great Britain on July 4, 1776, establishing itself as the first modern democratic republic founded on Enlightenment principles of liberty, equality, and self-governance?",
+    "ground_truth": "The United States",
+    "source": "https://huggingface.co/datasets/artillerywu/DeepResearch-9K/tree/9eaf02da8608b91dc9440503ce10889160c14347",
+    "source_row": 8746,
+    "split": "calibration",
+    "atomic_constraints": [
+      "The answer must identify a nation.",
+      "The nation must be the only one to declare independence from Great Britain on July 4, 1776.",
+      "The nation must have established itself as the first modern democratic republic.",
+      "The nation must be founded on Enlightenment principles of liberty, equality, and self-governance.",
+      "The answer must be a single nation, not a list or group."
+    ]
+  }
+]

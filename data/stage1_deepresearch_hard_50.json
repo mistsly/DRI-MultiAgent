@@ -1,0 +1,878 @@
+[
+  {
+    "id": "stage1-hard-2356",
+    "query": "A child actor who won acclaim for portraying a precocious pageant contestant in a film that featured an actress known for her transformative roles, including one as a grieving mother in a harrowing supernatural horror movie directed by a filmmaker celebrated for his unsettling psychological thrillers, which later included a folk horror masterpiece starring a rising British actress whose breakthrough role was in a period drama.",
+    "ground_truth": "Florence Pugh",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2355,
+    "atomic_constraints": [
+      "Identify a child actor.",
+      "The child actor won acclaim for portraying a precocious pageant contestant.",
+      "The portrayal was in a film.",
+      "The film featured an actress known for her transformative roles.",
+      "The actress's transformative roles include one as a grieving mother.",
+      "The grieving mother role was in a harrowing supernatural horror movie.",
+      "The supernatural horror movie was directed by a filmmaker celebrated for his unsettling psychological thrillers.",
+      "The filmmaker's later works include a folk horror masterpiece.",
+      "The folk horror masterpiece stars a rising British actress.",
+      "The rising British actress's breakthrough role was in a period drama.",
+      "The answer must be the name of the child actor."
+    ]
+  },
+  {
+    "id": "stage1-hard-0907",
+    "query": "Which underground hip-hop collective is known for their raw, experimental sound and affiliation with the Memphis rap revival scene?",
+    "ground_truth": "The Rej3ctz",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 906,
+    "atomic_constraints": [
+      "The answer must identify an underground hip-hop collective.",
+      "The collective must be known for a raw, experimental sound.",
+      "The collective must have an affiliation with the Memphis rap revival scene."
+    ]
+  },
+  {
+    "id": "stage1-hard-0735",
+    "query": "In the labyrinth of dubbed animations, a voice behind a spectral hero known for his ghostly escapades in a series that aired during the early digital animation boom was brought to life by a creator whose earlier work involved a boy with whimsical godparents, a role later filled by a musician-turned-actor who shared the screen with a childhood friend in a beloved Nickelodeon sitcom, which led to a collaboration in a war film remake where this friend starred alongside a lanky actor famous for his breakout role as a foul-mouthed teenager in a coming-of-age comedy.",
+    "ground_truth": "Christopher Mintz-Plasse",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 734,
+    "atomic_constraints": [
+      "Identify the voice actor who voiced the spectral hero in the dubbed animated series from the early digital animation boom.",
+      "Identify the creator of that series, who also created the earlier show about a boy with whimsical godparents.",
+      "Identify the musician-turned-actor who later voiced the same spectral hero role.",
+      "Identify the childhood friend of that musician-turned-actor, with whom he starred in a Nickelodeon sitcom.",
+      "Identify the war film remake in which the childhood friend collaborated with the lanky actor.",
+      "Identify the lanky actor famous for his breakout role as a foul-mouthed teenager in a coming-of-age comedy.",
+      "The final answer must be the name of the lanky actor."
+    ]
+  },
+  {
+    "id": "stage1-hard-3166",
+    "query": "A method to trace lineage through molecular markers led to a venture that democratized genetic insights, whose visionary leader once shared a life with a pioneer of the digital age, whose algorithmic empire occasionally celebrates milestones through whimsical artistry, crafted initially by a scholar trained at an institution known for its palm-lined avenues and entrepreneurial spirit.",
+    "ground_truth": "Stanford University",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 3165,
+    "atomic_constraints": [
+      "Identify the method to trace lineage through molecular markers.",
+      "Identify the venture that democratized genetic insights.",
+      "Identify the visionary leader of that venture.",
+      "Identify the pioneer of the digital age with whom the visionary leader once shared a life.",
+      "Identify the algorithmic empire associated with that pioneer of the digital age.",
+      "Identify the whimsical artistry that occasionally celebrates milestones within that algorithmic empire.",
+      "Identify the scholar who initially crafted that whimsical artistry.",
+      "Identify the institution known for its palm-lined avenues and entrepreneurial spirit where that scholar was trained.",
+      "The response must name the specific entity or person for each identified element.",
+      "The response must be a single coherent answer that connects all identified elements in the context of the question."
+    ]
+  },
+  {
+    "id": "stage1-hard-1820",
+    "query": "Which group of performers, known for their contributions to the Golden Age of Cinema, includes figures like Pedro Infante and María Félix?",
+    "ground_truth": "Mexican actors",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 1819,
+    "atomic_constraints": [
+      "The answer must identify a group of performers.",
+      "The group must be known for contributions to the Golden Age of Cinema.",
+      "The group must include Pedro Infante.",
+      "The group must include María Félix."
+    ]
+  },
+  {
+    "id": "stage1-hard-0731",
+    "query": "A German-born saxophonist, whose avant-garde collaborations include a protege of a Wesleyan mentor linked to a British guitarist's experimental label, which was co-founded by a saxophonist known for a fiery 1960s recording with a target figure from the European free jazz movement.",
+    "ground_truth": "Peter Brötzmann",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 730,
+    "atomic_constraints": [
+      "The answer must identify a German-born saxophonist.",
+      "The saxophonist must have avant-garde collaborations.",
+      "One of the saxophonist's collaborators must be a protege of a Wesleyan mentor.",
+      "The Wesleyan mentor must be linked to a British guitarist's experimental label.",
+      "The experimental label must have been co-founded by a saxophonist.",
+      "The co-founding saxophonist must be known for a fiery 1960s recording.",
+      "The fiery 1960s recording must involve a target figure from the European free jazz movement.",
+      "The answer must be a person's name."
+    ]
+  },
+  {
+    "id": "stage1-hard-3659",
+    "query": "A venerable institution known for educating minds that shape eras birthed an alumnus whose strategic prowess on a checkered battlefield became legendary, a legacy cemented not by ephemeral victories but by the enduring design of ivory and ebony armies wielded in silent wars, a design commissioned by a family-owned artisan house whose workshops also birthed a whimsical pastime involving leaping discs, a pastime that found its most ardent disciples in a hallowed society of scholars at an ancient seat of learning, where even a theorist of cosmic riddles, though bound to earthly confines, was counted among its honorary ranks.",
+    "ground_truth": "Stephen Hawking",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 3658,
+    "atomic_constraints": [
+      "The answer must identify a specific institution.",
+      "The answer must identify an alumnus of that institution.",
+      "The alumnus must be known for strategic prowess in a checkered battlefield.",
+      "The alumnus's legacy must be based on the enduring design of ivory and ebony armies.",
+      "The design must have been commissioned by a family-owned artisan house.",
+      "The artisan house's workshops also birthed a whimsical pastime involving leaping discs.",
+      "The pastime must have found its most ardent disciples in a hallowed society of scholars at an ancient seat of learning.",
+      "The society must have counted a theorist of cosmic riddles among its honorary ranks.",
+      "The theorist must have been bound to earthly confines."
+    ]
+  },
+  {
+    "id": "stage1-hard-1561",
+    "query": "In a rural structure built by a man whose surname became the namesake of an urban thoroughfare in a New England city known for its jewelry industry, which later neighbored a manufacturing firm entangled in intellectual property disputes with an inventor whose name now graces a fleet of aerial vehicles, what is the designation of the most iconic model among those vehicles?",
+    "ground_truth": "Spirit of Innovation (GZ-20A)",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 1560,
+    "atomic_constraints": [
+      "The answer must be the designation of the most iconic model among the fleet of aerial vehicles.",
+      "The fleet of aerial vehicles is named after an inventor.",
+      "The inventor was involved in intellectual property disputes with a manufacturing firm.",
+      "The manufacturing firm neighbored a rural structure.",
+      "The rural structure was built by a man.",
+      "The man's surname became the namesake of an urban thoroughfare.",
+      "The urban thoroughfare is in a New England city.",
+      "The New England city is known for its jewelry industry."
+    ]
+  },
+  {
+    "id": "stage1-hard-2363",
+    "query": "Which California highway, part of the historic Lincoln Highway and traversing near Donner Pass, serves as a major east-west route through the Berkeley Hills and Lafayette, and was crucial during World War II for the Port of Oakland and nearby military installations?",
+    "ground_truth": "Highway 24",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 2362,
+    "atomic_constraints": [
+      "The answer must identify a California highway.",
+      "The highway must be part of the historic Lincoln Highway.",
+      "The highway must traverse near Donner Pass.",
+      "The highway must serve as a major east-west route.",
+      "The highway must pass through the Berkeley Hills.",
+      "The highway must pass through Lafayette.",
+      "The highway must have been crucial during World War II for the Port of Oakland.",
+      "The highway must have been crucial during World War II for nearby military installations.",
+      "The answer must be a specific highway name or designation."
+    ]
+  },
+  {
+    "id": "stage1-hard-1638",
+    "query": "A British actress known for her role in a critically acclaimed film about a monarch during a tumultuous week later worked with a director whose adaptation of a novel about music obsession featured an uncredited appearance by a rock legend from New Jersey, who penned a song famously reinterpreted by a hip-shaking icon from Memphis that owned a customized jet named after his daughter, who was briefly wed to a pop superstar whose signature glove and moonwalk defined an era.",
+    "ground_truth": "Michael Jackson",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 1637,
+    "atomic_constraints": [
+      "Identify a British actress.",
+      "The actress is known for her role in a critically acclaimed film.",
+      "The film is about a monarch during a tumultuous week.",
+      "The actress later worked with a director.",
+      "The director made an adaptation of a novel about music obsession.",
+      "The adaptation featured an uncredited appearance by a rock legend.",
+      "The rock legend is from New Jersey.",
+      "The rock legend penned a song.",
+      "The song was famously reinterpreted by a hip-shaking icon.",
+      "The hip-shaking icon is from Memphis.",
+      "The hip-shaking icon owned a customized jet.",
+      "The jet was named after his daughter.",
+      "The daughter was briefly wed to a pop superstar.",
+      "The pop superstar's signature included a glove and moonwalk.",
+      "The answer must be the name of the British actress."
+    ]
+  },
+  {
+    "id": "stage1-hard-1479",
+    "query": "What was the first Android-based smartphone from BlackBerry that featured enhanced security with the DTEK suite?",
+    "ground_truth": "BlackBerry DTEK60",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 1478,
+    "atomic_constraints": [
+      "The answer must identify a smartphone model.",
+      "The smartphone must be from BlackBerry.",
+      "The smartphone must be Android-based.",
+      "The smartphone must be the first Android-based smartphone from BlackBerry.",
+      "The smartphone must feature enhanced security with the DTEK suite."
+    ]
+  },
+  {
+    "id": "stage1-hard-3876",
+    "query": "What is the only community in Collier County that borders the Everglades and is known for its proximity to Corkscrew Swamp Sanctuary?",
+    "ground_truth": "East Naples",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 3875,
+    "atomic_constraints": [
+      "The answer must identify a community.",
+      "The community must be located in Collier County.",
+      "The community must border the Everglades.",
+      "The community must be the only one meeting the border condition in Collier County.",
+      "The community must be known for its proximity to Corkscrew Swamp Sanctuary."
+    ]
+  },
+  {
+    "id": "stage1-hard-1510",
+    "query": "Who was the non-commissioned officer with leadership responsibilities in military or law enforcement contexts, linked to Scottish heritage through their surname?",
+    "ground_truth": "Sergeant Cunningham",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 1509,
+    "atomic_constraints": [
+      "The answer must identify a person.",
+      "The person must have been a non-commissioned officer.",
+      "The person must have had leadership responsibilities.",
+      "The context must be military or law enforcement.",
+      "The person's surname must be linked to Scottish heritage."
+    ]
+  },
+  {
+    "id": "stage1-hard-3061",
+    "query": "Who is the daughter of a U.S. president who was married in the White House and later became an advocate for literacy and education?",
+    "ground_truth": "Lynda Bird Johnson Robb",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 3060,
+    "atomic_constraints": [
+      "The answer must identify a person who is the daughter of a U.S. president.",
+      "The daughter must have been married in the White House.",
+      "The daughter must have later become an advocate for literacy and education.",
+      "The answer must be a person's name."
+    ]
+  },
+  {
+    "id": "stage1-hard-3903",
+    "query": "In a cinematic odyssey that begins with a dystopian saga where primates dominate a post-apocalyptic Earth, the protagonist—a renowned actor who later portrayed a chariot-racing Judahite prince in an epic historical drama—won acclaim for his role in a film directed by a visionary filmmaker whose career spanned genres, including a romantic comedy set in Italy featuring a princess and a journalist, which co-starred a towering figure of Hollywood's golden age known for his moral integrity and deep voice.",
+    "ground_truth": "Gregory Peck",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 3902,
+    "atomic_constraints": [
+      "The answer must identify a film.",
+      "The answer must be a cinematic work that begins with a dystopian saga where primates dominate a post-apocalyptic Earth.",
+      "The answer must feature a protagonist who is a renowned actor.",
+      "The protagonist actor must have later portrayed a chariot-racing Judahite prince in an epic historical drama.",
+      "The protagonist actor must have won acclaim for his role in the film being identified.",
+      "The film must be directed by a visionary filmmaker.",
+      "The filmmaker's career must have spanned genres.",
+      "The filmmaker must have directed a romantic comedy set in Italy.",
+      "The romantic comedy must feature a princess and a journalist.",
+      "The romantic comedy must co-star a towering figure of Hollywood's golden age.",
+      "The co-star must be known for moral integrity and a deep voice."
+    ]
+  },
+  {
+    "id": "stage1-hard-2892",
+    "query": "In a city renowned for its white nights and imperial grandeur, a cultural institution stands as a beacon of performing arts, whose current artistic leader once helmed an orchestra in a Dutch port city known for its maritime heritage, which was previously directed by a maestro who later took the baton at a Californian symphony celebrated for its recordings under his tenure.",
+    "ground_truth": "San Francisco Symphony",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2891,
+    "atomic_constraints": [
+      "The answer must identify a cultural institution.",
+      "The institution must be located in a city renowned for its white nights and imperial grandeur.",
+      "The institution must be a beacon of performing arts.",
+      "The institution must have a current artistic leader.",
+      "The current artistic leader must have previously helmed an orchestra in a Dutch port city known for its maritime heritage.",
+      "The orchestra in the Dutch port city must have been previously directed by a maestro.",
+      "That maestro must have later taken the baton at a Californian symphony.",
+      "The Californian symphony must be celebrated for its recordings under that maestro's tenure."
+    ]
+  },
+  {
+    "id": "stage1-hard-2313",
+    "query": "In the realm of professional sports governed by a commissioner whose tenure has spanned over a decade, the academic institution where this figure honed their intellect is also linked to a 19th-century polymath celebrated for crafting precision optical instruments, one of which bears the name of a fellow astronomer and resides within an observatory perched atop a peak in a coastal mountain range known for its astronomical research.",
+    "ground_truth": "Lick Observatory",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2312,
+    "atomic_constraints": [
+      "Identify the professional sports league or organization governed by a commissioner whose tenure has spanned over a decade.",
+      "Identify the commissioner whose tenure has spanned over a decade.",
+      "Identify the academic institution where this commissioner honed their intellect.",
+      "Identify a 19th-century polymath celebrated for crafting precision optical instruments.",
+      "Identify one of the polymath's optical instruments that bears the name of a fellow astronomer.",
+      "Identify an observatory that houses this instrument.",
+      "Identify the coastal mountain range where this observatory is perched on a peak.",
+      "The observatory must be known for astronomical research.",
+      "The response must provide the name of the academic institution.",
+      "The response must provide the name of the coastal mountain range."
+    ]
+  },
+  {
+    "id": "stage1-hard-1139",
+    "query": "A vinyl artifact from the mid-20th century, whose grooves whispered harmonies that echoed through a studio founded by a visionary who once serenaded the moon, which stood in a city where automobiles roared like lions, within walls shaped by a man whose blueprints later framed the halls where knowledge dances under the gaze of a towering sentinel.",
+    "ground_truth": "University of Michigan Central Campus",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 1138,
+    "atomic_constraints": [
+      "The answer must identify a vinyl artifact from the mid-20th century.",
+      "The artifact's grooves must have contained harmonies (i.e., it is a musical recording).",
+      "The artifact must be associated with a studio founded by a visionary who once serenaded the moon.",
+      "The studio must have been located in a city where automobiles roared like lions (i.e., a city known for its automobile industry, such as Detroit).",
+      "The studio's walls must have been shaped by a man whose blueprints later framed the halls where knowledge dances under the gaze of a towering sentinel.",
+      "The answer must be a specific artifact (e.g., a record or album), not a general description."
+    ]
+  },
+  {
+    "id": "stage1-hard-0064",
+    "query": "A cryptic melody, whispered in the ambient echoes of a disbanded collective known for burning a million pounds, leads to a figure who once navigated the chaotic currents of a post-punk ensemble whose name evokes a primal scream, all while shaping the sonic landscapes of a group that orbited the edges of house music's dawn.",
+    "ground_truth": "Killing Joke",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 63,
+    "atomic_constraints": [
+      "Identify a figure associated with a disbanded collective known for burning a million pounds.",
+      "The figure must have been a member of a post-punk ensemble whose name evokes a primal scream.",
+      "The figure must have shaped the sonic landscapes of a group that orbited the edges of house music's dawn.",
+      "The answer must be the name of that figure."
+    ]
+  },
+  {
+    "id": "stage1-hard-0366",
+    "query": "A sound technician renowned for his work on a seminal early 21st-century superhero film, whose antagonist was portrayed by an actor from a coastal city in the southern hemisphere, where a prominent institution of higher learning—named after a wartime leader—houses its primary academic hub within a suburb known for automotive associations.",
+    "ground_truth": "Bentley Campus",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 365,
+    "atomic_constraints": [
+      "Identify a sound technician.",
+      "The sound technician is renowned for work on a seminal early 21st-century superhero film.",
+      "The film's antagonist is portrayed by an actor.",
+      "The actor is from a coastal city in the southern hemisphere.",
+      "The coastal city contains a prominent institution of higher learning.",
+      "The institution is named after a wartime leader.",
+      "The institution's primary academic hub is located within a suburb.",
+      "The suburb is known for automotive associations."
+    ]
+  },
+  {
+    "id": "stage1-hard-0722",
+    "query": "In the aftermath of a catastrophic late 19th-century meteorological event that paralyzed a northeastern metropolis, a prolific inventor whose workshops were disrupted by the storm went on to establish a pioneering facility that illuminated urban streets, which later became associated with a rival visionary known for his disputes over electrical systems, whose most ambitious project was an unfinished structure intended for global communication.",
+    "ground_truth": "Wardenclyffe Tower",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 721,
+    "atomic_constraints": [
+      "The answer must identify a person.",
+      "The answer must be the inventor whose workshops were disrupted by the storm.",
+      "The inventor must have established a pioneering facility that illuminated urban streets.",
+      "The facility must later be associated with a rival visionary known for disputes over electrical systems.",
+      "The rival visionary's most ambitious project was an unfinished structure intended for global communication.",
+      "The meteorological event must be a catastrophic late 19th-century event that paralyzed a northeastern metropolis.",
+      "The inventor's workshops must have been disrupted by that specific storm."
+    ]
+  },
+  {
+    "id": "stage1-hard-2882",
+    "query": "Who was the industrial pioneer who founded the Chrysler Corporation in 1925, played a key role in the early 20th-century auto industry, and was born in Wamego, Kansas?",
+    "ground_truth": "The founder of Chrysler Corporation",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 2881,
+    "atomic_constraints": [
+      "The answer must identify the industrial pioneer who founded the Chrysler Corporation in 1925.",
+      "The answer must identify the person who played a key role in the early 20th-century auto industry.",
+      "The answer must identify the person born in Wamego, Kansas.",
+      "The answer must be a person's name."
+    ]
+  },
+  {
+    "id": "stage1-hard-0905",
+    "query": "A film from the early 1990s, co-directed by a figure who later collaborated on a critically acclaimed Cuban drama, which starred an actor known for his roles in Latin American cinema, who subsequently appeared in a comedy-drama that premiered at an East Asian festival held in a metropolis overshadowed by a volcanic icon.",
+    "ground_truth": "Mount Fuji",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 904,
+    "atomic_constraints": [
+      "The film is from the early 1990s.",
+      "The film is co-directed by a figure.",
+      "The figure later collaborated on a critically acclaimed Cuban drama.",
+      "The Cuban drama starred an actor known for his roles in Latin American cinema.",
+      "The actor subsequently appeared in a comedy-drama.",
+      "The comedy-drama premiered at an East Asian festival.",
+      "The East Asian festival was held in a metropolis.",
+      "The metropolis is overshadowed by a volcanic icon."
+    ]
+  },
+  {
+    "id": "stage1-hard-3093",
+    "query": "A figure who once led a prestigious engineering society, which later became associated with a pioneering locomotive that triumphed in a historic competition designed to select the optimal design for a newly constructed railway, where a prominent statesman met his untimely end while attempting to address a celebrated military leader, whose name is sought.",
+    "ground_truth": "Duke of Wellington",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 3092,
+    "atomic_constraints": [
+      "The answer must be the name of a person.",
+      "The person must have once led a prestigious engineering society.",
+      "The engineering society later became associated with a pioneering locomotive.",
+      "The pioneering locomotive triumphed in a historic competition.",
+      "The historic competition was designed to select the optimal design for a newly constructed railway.",
+      "A prominent statesman met his untimely end while attempting to address a celebrated military leader.",
+      "The celebrated military leader's name is sought."
+    ]
+  },
+  {
+    "id": "stage1-hard-0068",
+    "query": "A mystery unfolds where a vast freshwater expanse, known for its seasonal ice cover and indigenous significance, feeds a northward-flowing waterway that shares its name with a historical term for forced labor; this river passes by the oldest continuously inhabited settlement in its region, which became a pivotal site for an agreement between indigenous nations and a colonial government during a period of westward expansion; the negotiator of this agreement, a controversial figure who also penned verses, authored a poem that romanticizes and appropriates the cultural imagery of a First Nations people, a work now often studied for its problematic portrayal of indigeneity. What is the title of this poem?",
+    "ground_truth": "The Onondaga Madonna",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 67,
+    "atomic_constraints": [
+      "The answer must be the title of a poem.",
+      "The poem must be authored by the negotiator of the agreement described in the question.",
+      "The negotiator must be a controversial figure who also wrote verses.",
+      "The poem must romanticize and appropriate the cultural imagery of a First Nations people.",
+      "The poem must be a work now often studied for its problematic portrayal of indigeneity.",
+      "The poem must be associated with the specific historical and geographical context described in the question."
+    ]
+  },
+  {
+    "id": "stage1-hard-0479",
+    "query": "A macabre artwork adorned with precious stones, created by a controversial British artist whose rise to fame was orchestrated by a prominent gallery owner known for his political advertising campaigns, which famously supported a divisive leader whose tenure was marked by a conflict involving a naval vessel that became emblematic of national pride.",
+    "ground_truth": "HMS Invincible (R05)",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 478,
+    "atomic_constraints": [
+      "The answer must identify a macabre artwork.",
+      "The artwork must be adorned with precious stones.",
+      "The artwork must have been created by a controversial British artist.",
+      "The artist's rise to fame must have been orchestrated by a prominent gallery owner.",
+      "The gallery owner must be known for political advertising campaigns.",
+      "The political advertising campaigns must have supported a divisive leader.",
+      "The divisive leader's tenure must have been marked by a conflict involving a naval vessel.",
+      "The naval vessel must have become emblematic of national pride.",
+      "The answer must be the name of the artwork."
+    ]
+  },
+  {
+    "id": "stage1-hard-0180",
+    "query": "A noir film whose director helmed a wartime thriller featuring a radio icon, which was adapted from a novel by a writer whose work inspired a shadowy European espionage tale directed by a filmmaker known for lush melodramas, culminating in a biopic about a legendary stage actress.",
+    "ground_truth": "The Incredible Sarah",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 179,
+    "atomic_constraints": [
+      "Identify a noir film.",
+      "The noir film must have a director.",
+      "The director of the noir film must have helmed a wartime thriller.",
+      "The wartime thriller must feature a radio icon.",
+      "The wartime thriller must be adapted from a novel.",
+      "The novel's author must be a writer.",
+      "The writer's work must have inspired a shadowy European espionage tale.",
+      "The shadowy European espionage tale must be directed by a filmmaker.",
+      "The filmmaker must be known for lush melodramas.",
+      "The filmmaker's career must culminate in a biopic.",
+      "The biopic must be about a legendary stage actress.",
+      "The answer must be the title of the noir film."
+    ]
+  },
+  {
+    "id": "stage1-hard-1759",
+    "query": "Who is the first male American gymnast to win Olympic gold on the parallel bars?",
+    "ground_truth": "Bart Conner",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 1758,
+    "atomic_constraints": [
+      "The answer must identify a male gymnast.",
+      "The gymnast must be American.",
+      "The gymnast must be the first male American gymnast to win Olympic gold on the parallel bars.",
+      "The answer must be a person's name."
+    ]
+  },
+  {
+    "id": "stage1-hard-1575",
+    "query": "A graphic novelist known for redefining a caped crusader's visual narrative in a critically acclaimed arc later adapted into other media forms, whose work prominently featured a sidekick who assumed the mantle of the dark knight in a storyline set against urban decay, which was published by a subsidiary of a conglomerate that emerged from the merger of two entertainment giants led by a media mogul who once oversaw a satellite radio empire whose most controversial host revolutionized talk radio by blending shock jock antics with celebrity interviews, culminating in a figure whose autobiography topped bestseller lists and whose private broadcasts are rumored to include unreleased musical collaborations.",
+    "ground_truth": "Howard Stern",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 1574,
+    "atomic_constraints": [
+      "The answer must identify a graphic novelist.",
+      "The graphic novelist must be known for redefining a caped crusader's visual narrative.",
+      "The redefinition must occur in a critically acclaimed arc.",
+      "The arc must later be adapted into other media forms.",
+      "The graphic novelist's work must prominently feature a sidekick.",
+      "The sidekick must assume the mantle of the dark knight in a storyline.",
+      "The storyline must be set against urban decay.",
+      "The work must be published by a subsidiary of a conglomerate.",
+      "The conglomerate must have emerged from the merger of two entertainment giants.",
+      "The merger must be led by a media mogul.",
+      "The media mogul must have once overseen a satellite radio empire.",
+      "The satellite radio empire must have had a most controversial host.",
+      "The host must have revolutionized talk radio by blending shock jock antics with celebrity interviews.",
+      "The host's autobiography must have topped bestseller lists.",
+      "The host's private broadcasts must be rumored to include unreleased musical collaborations."
+    ]
+  },
+  {
+    "id": "stage1-hard-1437",
+    "query": "Who is the policy analyst specializing in national security and counterterrorism with a surname historically linked to Speyer, Germany?",
+    "ground_truth": "Jake David Shapiro",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 1436,
+    "atomic_constraints": [
+      "The answer must identify a policy analyst.",
+      "The policy analyst must specialize in national security.",
+      "The policy analyst must specialize in counterterrorism.",
+      "The policy analyst's surname must be historically linked to Speyer, Germany."
+    ]
+  },
+  {
+    "id": "stage1-hard-2632",
+    "query": "A mystery begins with a common French given name that shares its spelling with a renowned Polish composer whose romantic liaison with a gender-defying 19th-century novelist led to an estate in a rural commune, which lies within a department known for a castle once owned by a diplomat infamous for his political survival across revolutionary regimes.",
+    "ground_truth": "Charles Maurice de Talleyrand",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2631,
+    "atomic_constraints": [
+      "The answer must be a common French given name.",
+      "The answer must share its spelling with a renowned Polish composer.",
+      "The Polish composer had a romantic liaison with a gender-defying 19th-century novelist.",
+      "The romantic liaison led to an estate in a rural commune.",
+      "The rural commune lies within a department.",
+      "The department is known for a castle.",
+      "The castle was once owned by a diplomat.",
+      "The diplomat was infamous for his political survival across revolutionary regimes."
+    ]
+  },
+  {
+    "id": "stage1-hard-0226",
+    "query": "A critically acclaimed film from the mid-2010s, whose director studied at a prestigious Central European institution known for nurturing cinematic talent, which counts among its alumni an Oscar-winning auteur whose magnum opus, set against the backdrop of pre-war Europe, featured a versatile actor later cast in a sweeping romantic epic co-starring one of the most decorated actresses in Hollywood history.",
+    "ground_truth": "Out of Africa (1985 film)",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 225,
+    "atomic_constraints": [
+      "The film is from the mid-2010s (released between 2014 and 2016 inclusive).",
+      "The film is critically acclaimed.",
+      "The director of the film studied at a prestigious Central European institution known for nurturing cinematic talent.",
+      "The institution counts among its alumni an Oscar-winning auteur.",
+      "The Oscar-winning auteur's magnum opus is set against the backdrop of pre-war Europe.",
+      "The magnum opus features a versatile actor.",
+      "The versatile actor was later cast in a sweeping romantic epic.",
+      "The sweeping romantic epic co-stars one of the most decorated actresses in Hollywood history."
+    ]
+  },
+  {
+    "id": "stage1-hard-2909",
+    "query": "A performer whose given name echoes a historical title, later embodying a rugged protagonist in a postbellum frontier saga broadcast by a network spun from a media conglomerate that once nurtured a famed arena, which in turn hosts a storied basketball franchise whose legacy was cemented by a dominant center inducted into the sport's highest honor.",
+    "ground_truth": "Patrick Ewing",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2908,
+    "atomic_constraints": [
+      "The answer must be a performer.",
+      "The performer's given name must echo a historical title.",
+      "The performer must have later embodied a rugged protagonist.",
+      "The protagonist must be in a postbellum frontier saga.",
+      "The saga must be broadcast by a network.",
+      "The network must be spun from a media conglomerate.",
+      "The media conglomerate must have once nurtured a famed arena.",
+      "The arena must host a storied basketball franchise.",
+      "The basketball franchise's legacy must be cemented by a dominant center.",
+      "The dominant center must be inducted into the sport's highest honor."
+    ]
+  },
+  {
+    "id": "stage1-hard-3756",
+    "query": "A journalist employed by a Utah-based newspaper, whose headquarters are located in a city that hosted an international sporting event in the early 21st century, which featured a mascot designed by a local artist known for creating anthropomorphic characters.",
+    "ground_truth": "Steve Cox",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 3755,
+    "atomic_constraints": [
+      "The answer must be a journalist.",
+      "The journalist must be employed by a newspaper.",
+      "The newspaper must be based in Utah.",
+      "The newspaper's headquarters must be located in a city.",
+      "That city must have hosted an international sporting event in the early 21st century.",
+      "The international sporting event must have featured a mascot.",
+      "The mascot must have been designed by a local artist.",
+      "The local artist must be known for creating anthropomorphic characters."
+    ]
+  },
+  {
+    "id": "stage1-hard-0506",
+    "query": "What is the title of the 2005 British docudrama that reconstructs the events of the first day of the Battle of the Somme, featuring dramatized reenactments and expert commentary?",
+    "ground_truth": "The Somme (film)",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 505,
+    "atomic_constraints": [
+      "The answer must be the title of a British docudrama.",
+      "The docudrama must be from the year 2005.",
+      "The docudrama must reconstruct the events of the first day of the Battle of the Somme.",
+      "The docudrama must feature dramatized reenactments.",
+      "The docudrama must feature expert commentary."
+    ]
+  },
+  {
+    "id": "stage1-hard-0451",
+    "query": "In the silent era of moving pictures, a performer whose lineage traced back to a theatrical dynasty became the face of a film whose title hinted at accusation; this actor honed their craft at an institution where a mentor, known for shaping stars of stage and screen, once held sway; that mentor, in turn, moved in circles frequented by a thespian whose name became synonymous with a tragedy that shook a nation, and who later established a gathering place for artists; from this place, one could trace the origins of a grand playhouse in a metropolis built upon commerce and ambition, now lost to time but immortalized in memory.",
+    "ground_truth": "Booth's Theatre",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 450,
+    "atomic_constraints": [
+      "The answer must identify a specific performer from the silent era of moving pictures.",
+      "The performer's lineage must trace back to a theatrical dynasty.",
+      "The performer must have been the face of a film whose title hints at accusation.",
+      "The performer must have honed their craft at a specific institution.",
+      "At that institution, a mentor known for shaping stars of stage and screen must have held sway.",
+      "That mentor must have moved in circles frequented by a specific thespian.",
+      "The thespian's name must be synonymous with a tragedy that shook a nation.",
+      "The thespian must have established a gathering place for artists.",
+      "From that gathering place, one must be able to trace the origins of a grand playhouse.",
+      "The grand playhouse must be located in a metropolis built upon commerce and ambition.",
+      "The grand playhouse must be lost to time but immortalized in memory.",
+      "The answer must be a single entity (the performer) that satisfies all preceding conditions."
+    ]
+  },
+  {
+    "id": "stage1-hard-0560",
+    "query": "In the labyrinth of academia and art, where a venerable institution known for its contributions to quantum theory intersects with a collective that choreographs light and motion, there exists a path that winds through collaborations between a physicist who once led a royal academy and avant-garde creators whose installations defy gravity, leading to a cultural edifice in a city of steel and glass, designed by architects who reimagine urban spaces, culminating in a visionary project intended to redefine auditory experience in a historic metropolis—what is the name of this unrealized sanctuary of sound?",
+    "ground_truth": "The Centre for Music",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 559,
+    "atomic_constraints": [
+      "The answer must be the name of an unrealized sanctuary of sound.",
+      "The answer must be the name of a visionary project intended to redefine auditory experience.",
+      "The answer must be located in a historic metropolis.",
+      "The answer must be associated with a cultural edifice in a city of steel and glass.",
+      "The answer must be connected to a path that winds through collaborations between a physicist who once led a royal academy and avant-garde creators whose installations defy gravity.",
+      "The answer must be linked to a venerable institution known for contributions to quantum theory.",
+      "The answer must be linked to a collective that choreographs light and motion.",
+      "The answer must be associated with architects who reimagine urban spaces."
+    ]
+  },
+  {
+    "id": "stage1-hard-0229",
+    "query": "Who was the 17th-century Italian painter associated with the Roman School, influenced by Pietro da Cortona and Giovanni Lanfranco, known for frescoes in churches like San Giovanni in Laterano?",
+    "ground_truth": "Arcangelo Di Cola",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 228,
+    "atomic_constraints": [
+      "The answer must identify a 17th-century Italian painter.",
+      "The painter must be associated with the Roman School.",
+      "The painter must have been influenced by Pietro da Cortona and Giovanni Lanfranco.",
+      "The painter must be known for frescoes in churches, specifically including San Giovanni in Laterano.",
+      "The response must provide the name of the painter."
+    ]
+  },
+  {
+    "id": "stage1-hard-1474",
+    "query": "Which former NBA player and coach, known for his 90.3% free-throw accuracy, was an All-Star in 1992 and later coached the Phoenix Suns and New York Knicks?",
+    "ground_truth": "Jeff Hornacek",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 1473,
+    "atomic_constraints": [
+      "The answer must identify a former NBA player and coach.",
+      "The person must be known for a 90.3% free-throw accuracy.",
+      "The person must have been an All-Star in 1992.",
+      "The person must have later coached the Phoenix Suns.",
+      "The person must have later coached the New York Knicks."
+    ]
+  },
+  {
+    "id": "stage1-hard-2924",
+    "query": "A mechanical marvel of articulated steam, whose design was pioneered by a Swiss innovator born near the Genevan border, later found his legacy intertwined with a city renowned for its horological mastery, where a football club bearing the city's name once fielded a prolific striker whose victories in a national tournament remain etched in history.",
+    "ground_truth": "Swiss Cup",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2923,
+    "atomic_constraints": [
+      "The answer must identify a mechanical marvel of articulated steam.",
+      "The mechanical marvel's design must have been pioneered by a Swiss innovator.",
+      "The Swiss innovator must have been born near the Genevan border.",
+      "The Swiss innovator's legacy must be intertwined with a city renowned for horological mastery.",
+      "The city must have a football club bearing the city's name.",
+      "The football club must have once fielded a prolific striker.",
+      "The striker's victories in a national tournament must remain etched in history.",
+      "The answer must be a single entity (e.g., a person, place, or thing) that satisfies all the above conditions."
+    ]
+  },
+  {
+    "id": "stage1-hard-3069",
+    "query": "In a cinematic realm where a farm girl traverses a chromatic fantasy, the actress who portrayed her later harmonized with a juvenile performer known for his tap-dancing exuberance, whose tumultuous union with a siren of film noir preceded her marriage to a crooner whose baritone voice immortalized a defiant anthem of self-determination.",
+    "ground_truth": "My Way",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 3068,
+    "atomic_constraints": [
+      "Identify the actress who portrayed the farm girl in the cinematic realm where she traverses a chromatic fantasy.",
+      "Identify the juvenile performer known for his tap-dancing exuberance with whom the actress later harmonized.",
+      "Identify the siren of film noir who had a tumultuous union with the juvenile performer.",
+      "Identify the crooner whose baritone voice immortalized a defiant anthem of self-determination.",
+      "The crooner must be the one to whom the siren of film noir was married after her tumultuous union with the juvenile performer.",
+      "The answer must be the name of the crooner."
+    ]
+  },
+  {
+    "id": "stage1-hard-0023",
+    "query": "In a realm where melodies intertwine with celluloid dreams, a tune penned by a collaborator of the King of Rock and Roll, whose lyrics echo the wanderlust of an era, led to another composition that became the centerpiece of a musical film shot amidst the ruins of a divided nation, where a confectionery innovation emerged from the ashes of war, crafted by a company whose mascot was a bear.",
+    "ground_truth": "Haribo Goldbears",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 22,
+    "atomic_constraints": [
+      "Identify a tune written by a collaborator of Elvis Presley (the King of Rock and Roll).",
+      "The tune's lyrics reflect themes of wanderlust or travel from a specific era.",
+      "That tune led to another composition.",
+      "The other composition became the centerpiece of a musical film.",
+      "The musical film was shot in a nation that was divided at the time of filming.",
+      "The filming location included ruins or was amidst ruins.",
+      "In that same nation, a confectionery innovation emerged from the aftermath of war.",
+      "The confectionery innovation was crafted by a company whose mascot is a bear.",
+      "The response must name the specific tune, the other composition, the film, the nation, the confectionery innovation, and the company."
+    ]
+  },
+  {
+    "id": "stage1-hard-1595",
+    "query": "In a land where the sun once never set, a quartet of musical pioneers emerged from a port city, whose harmonies were immortalized in a studio named after a nearby thoroughfare, where later another group would craft an album whose prismatic cover became iconic, designed by a visionary who co-founded a collective renowned for its surreal album art.",
+    "ground_truth": "Hipgnosis",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 1594,
+    "atomic_constraints": [
+      "The answer must identify a specific group of musical pioneers.",
+      "The group must be a quartet.",
+      "The group must have emerged from a port city.",
+      "The group's harmonies must have been immortalized in a studio named after a nearby thoroughfare.",
+      "The studio must be the same one where a later group crafted an album.",
+      "The later group's album must have a prismatic cover that became iconic.",
+      "The prismatic cover must have been designed by a visionary.",
+      "The visionary must have co-founded a collective renowned for its surreal album art.",
+      "The answer must be a single entity (the quartet) as the primary response."
+    ]
+  },
+  {
+    "id": "stage1-hard-1911",
+    "query": "A soulful voice once echoed through a historic venue in a motor city, whose revival was masterminded by a visionary architect known for blending grandeur with modernity, whose legacy extends across the Atlantic to a cinematic palace in a city of lights, where a legendary chanteuse, synonymous with tragic romance, first breathed life into a melody that would become an anthem of love.",
+    "ground_truth": "La Vie en Rose",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 1910,
+    "atomic_constraints": [
+      "The answer must identify a specific soulful voice.",
+      "The answer must be a person.",
+      "The answer must be associated with a historic venue in a motor city.",
+      "The historic venue's revival must have been masterminded by a visionary architect.",
+      "The architect must be known for blending grandeur with modernity.",
+      "The architect's legacy must extend across the Atlantic to a cinematic palace in a city of lights.",
+      "The cinematic palace must be in a city of lights.",
+      "A legendary chanteuse must be associated with that cinematic palace.",
+      "The chanteuse must be synonymous with tragic romance.",
+      "The chanteuse must have first breathed life into a melody at that cinematic palace.",
+      "The melody must have become an anthem of love.",
+      "The answer must be the soulful voice who echoed through the historic venue."
+    ]
+  },
+  {
+    "id": "stage1-hard-3591",
+    "query": "A Polish computer scientist, whose academic contributions led him to a prestigious institute in a city bisected by a river named after an explorer whose vessel, commissioned by a historic trading company, now symbolizes early transatlantic voyages.",
+    "ground_truth": "Halve Maen",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 3590,
+    "atomic_constraints": [
+      "The answer must identify a Polish computer scientist.",
+      "The answer must be a person whose academic contributions led him to a prestigious institute.",
+      "The prestigious institute must be located in a city that is bisected by a river.",
+      "The river must be named after an explorer.",
+      "The explorer's vessel must have been commissioned by a historic trading company.",
+      "The vessel must now symbolize early transatlantic voyages."
+    ]
+  },
+  {
+    "id": "stage1-hard-1633",
+    "query": "A filmmaker known for blending horror with psychological depth crafted a chilling tale where a masked antagonist, portrayed by an actor celebrated for his roles in existential dramas, terrorizes children. This actor once starred in a generational-defining romantic comedy directed by a multi-hyphenate entertainer whose satirical fashion-world parody featured a legendary musician in a memorable cameo. Who is this musician?",
+    "ground_truth": "David Bowie",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 1632,
+    "atomic_constraints": [
+      "The answer must be the name of a musician.",
+      "The musician must have appeared in a cameo in a satirical fashion-world parody.",
+      "The parody must be directed by a multi-hyphenate entertainer.",
+      "The multi-hyphenate entertainer must have directed a generational-defining romantic comedy.",
+      "The generational-defining romantic comedy must star an actor.",
+      "The actor must be celebrated for roles in existential dramas.",
+      "The actor must have portrayed a masked antagonist in a film.",
+      "The film must be a chilling tale where the masked antagonist terrorizes children.",
+      "The film must be crafted by a filmmaker known for blending horror with psychological depth."
+    ]
+  },
+  {
+    "id": "stage1-hard-2060",
+    "query": "A satirist whose birth coincided with a celestial event named after a polymath who once held a prestigious position at an institution pivotal in solving a navigational challenge, which was later addressed by a craftsman whose innovations were employed aboard a vessel famously associated with a naturalist whose theories revolutionized biology.",
+    "ground_truth": "Charles Darwin",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2059,
+    "atomic_constraints": [
+      "Identify a satirist.",
+      "The satirist's birth year must coincide with a celestial event.",
+      "The celestial event must be named after a polymath.",
+      "The polymath must have held a prestigious position at an institution.",
+      "The institution must be pivotal in solving a navigational challenge.",
+      "The navigational challenge must later be addressed by a craftsman.",
+      "The craftsman's innovations must be employed aboard a vessel.",
+      "The vessel must be famously associated with a naturalist.",
+      "The naturalist's theories must have revolutionized biology.",
+      "The response must name the satirist."
+    ]
+  },
+  {
+    "id": "stage1-hard-1877",
+    "query": "What is the conifer family with fossil records dating back to the Triassic period (~200 million years ago)?",
+    "ground_truth": "Cupressaceae",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 1876,
+    "atomic_constraints": [
+      "The answer must identify a conifer family.",
+      "The answer must be a family that has fossil records dating back to the Triassic period (~200 million years ago)."
+    ]
+  },
+  {
+    "id": "stage1-hard-2617",
+    "query": "In the labyrinth of interconnected entities, where a mechanized sentinel forged by a conglomerate known for its steel chariots shares lineage with a skyborne raptor crafted by those who navigate the heavens, which city cradles the birthplace of a strategist whose legacy intertwines with the guardians of the archipelago's azure frontiers?",
+    "ground_truth": "Bandung",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2616,
+    "atomic_constraints": [
+      "Identify the mechanized sentinel forged by a conglomerate known for its steel chariots.",
+      "Identify the skyborne raptor crafted by those who navigate the heavens.",
+      "Establish that the mechanized sentinel and the skyborne raptor share lineage (e.g., same manufacturer, same universe, or same franchise).",
+      "Identify a strategist whose legacy intertwines with the guardians of the archipelago's azure frontiers.",
+      "Determine the city that is the birthplace of that strategist.",
+      "The answer must be the name of a city."
+    ]
+  },
+  {
+    "id": "stage1-hard-3434",
+    "query": "Who was the aviation pioneer associated with early advancements and the Sopwith Aviation Company?",
+    "ground_truth": "Harry Howith",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 3433,
+    "atomic_constraints": [
+      "The answer must identify a person.",
+      "The person must be an aviation pioneer.",
+      "The person must be associated with early advancements in aviation.",
+      "The person must be associated with the Sopwith Aviation Company."
+    ]
+  }
+]

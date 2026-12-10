@@ -1,0 +1,222 @@
+[
+  {
+    "id": "unbiased-dr9k-c7b5ebe0fd",
+    "query": "What is the origin of the surname of the person whose name is a typical Anglo-American name often found in the U.S., Canada, or the UK, derived from 'son of Peter'?",
+    "ground_truth": "Scandinavian",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 2453,
+    "atomic_constraints": [
+      "What is the origin of the surname of the person whose name is a typical Anglo-American name often found in the U.S., Canada, or the UK, derived from 'son of Peter'?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-1ebaff26f9",
+    "query": "What is the nickname for the only city to host both Summer and Winter Olympics?",
+    "ground_truth": "Achy Jakey Heart",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 2980,
+    "atomic_constraints": [
+      "What is the nickname for the only city to host both Summer and Winter Olympics?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-fc0c14ce19",
+    "query": "What was the 1918 American silent drama film directed by John H. Collins, starring Viola Dana, that explored themes of deception and perception during the height of World War I?",
+    "ground_truth": "Blindfolded",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 168,
+    "atomic_constraints": [
+      "What was the 1918 American silent drama film directed by John H. Collins, starring Viola Dana, that explored themes of deception and perception during the height of World War I?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-05b3fe0663",
+    "query": "What is the only continent that was entirely colonized as a penal colony by the British Empire (1788–1868), with over 160,000 convicts transported there, shaping its early societal structure?",
+    "ground_truth": "Australia",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 1611,
+    "atomic_constraints": [
+      "What is the only continent that was entirely colonized as a penal colony by the British Empire (1788–1868), with over 160,000 convicts transported there, shaping its early societal structure?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-ed1ad2ebe2",
+    "query": "Which Canadian actress played Caroline Abendsen in 'The Man in the High Castle' and trained at the Stratford Festival?",
+    "ground_truth": "The actress known for portraying Caroline Abendsen in 'The Man in the High Castle'",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 1513,
+    "atomic_constraints": [
+      "Which Canadian actress played Caroline Abendsen in 'The Man in the High Castle' and trained at the Stratford Festival?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-69c9a9461d",
+    "query": "What is the name of the iconic theme composed by Danny Elfman in 1989 that won a Primetime Emmy Award in 1990?",
+    "ground_truth": "The jazzy, chaotic masterpiece from The Simpsons",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 1365,
+    "atomic_constraints": [
+      "What is the name of the iconic theme composed by Danny Elfman in 1989 that won a Primetime Emmy Award in 1990?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-6e7be5a710",
+    "query": "What is the name of the 2019 Italian giallo-inspired horror film directed by Don Coscarelli, featuring David Arquette and Angus Scrimm, which blends psychological horror with surreal storytelling?",
+    "ground_truth": "Into the Labyrinth",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 2427,
+    "atomic_constraints": [
+      "What is the name of the 2019 Italian giallo-inspired horror film directed by Don Coscarelli, featuring David Arquette and Angus Scrimm, which blends psychological horror with surreal storytelling?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-5cf44e73a2",
+    "query": "What is the horror film loosely inspired by the real-life horrors of forced labor camps in Texas during the mid-20th century?",
+    "ground_truth": "The only horror film blending psychological terror with grindhouse-style brutality set in rural Texas",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 1164,
+    "atomic_constraints": [
+      "What is the horror film loosely inspired by the real-life horrors of forced labor camps in Texas during the mid-20th century?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-08636b28c2",
+    "query": "Who was the Jamaican artist and musician, known as 'The Pioneer of Dancehall Artwork', who lived from 1949 to 2002 and created iconic album covers for artists like Shabba Ranks and Super Cat?",
+    "ground_truth": "Wilfred Limonious",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 867,
+    "atomic_constraints": [
+      "Who was the Jamaican artist and musician, known as 'The Pioneer of Dancehall Artwork', who lived from 1949 to 2002 and created iconic album covers for artists like Shabba Ranks and Super Cat?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-759923c8e3",
+    "query": "Which higher education institution in the UAE is located in the only emirate with a coastline exclusively on the Gulf of Oman, emphasizing applied sciences and vocational training?",
+    "ground_truth": "Fujairah College",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 2091,
+    "atomic_constraints": [
+      "Which higher education institution in the UAE is located in the only emirate with a coastline exclusively on the Gulf of Oman, emphasizing applied sciences and vocational training?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-8cd08d1e2f",
+    "query": "In a cinematic work from the late Eisenhower era, a leading actor whose philanthropic endeavors later birthed a gourmet empire headquartered in a coastal New England town known for its affluence and artistic community, which is also the longtime residence of a domestic lifestyle magnate whose branded goods were once retailed by a now-struggling discount chain.",
+    "ground_truth": "Kmart",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 103,
+    "atomic_constraints": [
+      "In a cinematic work from the late Eisenhower era, a leading actor whose philanthropic endeavors later birthed a gourmet empire headquartered in a coastal New England town known for its affluence and artistic community, which is also the longtime residence of a domestic lifestyle magnate whose branded goods were once retailed by a now-struggling discount chain."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-6962bef03c",
+    "query": "A Scandinavian database architect, whose open-source brainchild was nurtured under the wing of a now-defunct Nordic consultancy that later dissolved into a successor firm bearing his nickname, which in turn spawned a fork adopted by the crowdsourced encyclopedia whose early technical woes were amplified by a pioneering tech news aggregator that popularized a paradigm-shifting term coined by a Silicon Valley publisher known for animal-themed tech conferences.",
+    "ground_truth": "Tim O’Reilly",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 3474,
+    "atomic_constraints": [
+      "A Scandinavian database architect, whose open-source brainchild was nurtured under the wing of a now-defunct Nordic consultancy that later dissolved into a successor firm bearing his nickname, which in turn spawned a fork adopted by the crowdsourced encyclopedia whose early technical woes were amplified by a pioneering tech news aggregator that popularized a paradigm-shifting term coined by a Silicon Valley publisher known for animal-themed tech conferences."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-89c8184829",
+    "query": "In the labyrinth of progress, where the guardians of measurement once harbored a mind that bridged the abstract and the tangible, whose wartime sanctuary became the cradle of secrets later entrusted to an agency nestled in a spa town renowned for its equine spectacle?",
+    "ground_truth": "Cheltenham Festival",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 3967,
+    "atomic_constraints": [
+      "In the labyrinth of progress, where the guardians of measurement once harbored a mind that bridged the abstract and the tangible, whose wartime sanctuary became the cradle of secrets later entrusted to an agency nestled in a spa town renowned for its equine spectacle?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-3ab12bba4b",
+    "query": "A director known for a musical film featuring a duo whose female lead later collaborated with a male co-star in a disco-themed movie, which was penned by a filmmaker celebrated for his nonlinear storytelling and homage to martial arts cinema, who cast an actress that portrayed a botanist-turned-villain in a superhero film alongside a leading man who would go on to helm a heist franchise.",
+    "ground_truth": "George Clooney",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 1796,
+    "atomic_constraints": [
+      "A director known for a musical film featuring a duo whose female lead later collaborated with a male co-star in a disco-themed movie, which was penned by a filmmaker celebrated for his nonlinear storytelling and homage to martial arts cinema, who cast an actress that portrayed a botanist-turned-villain in a superhero film alongside a leading man who would go on to helm a heist franchise."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-e0898c6268",
+    "query": "A high-ranking diplomat who currently holds an office once occupied by the architect of a Cold War doctrine was educated alongside a translator of memoirs penned by a leader infamous for constructing a divisive barrier, which became the backdrop for a daring escape by a young soldier whose leap was immortalized in a photograph that symbolized defiance.",
+    "ground_truth": "Conrad Schumann",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2185,
+    "atomic_constraints": [
+      "A high-ranking diplomat who currently holds an office once occupied by the architect of a Cold War doctrine was educated alongside a translator of memoirs penned by a leader infamous for constructing a divisive barrier, which became the backdrop for a daring escape by a young soldier whose leap was immortalized in a photograph that symbolized defiance."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-6ca23064a6",
+    "query": "In a realm where logic dissolves into whimsy, a grinning specter—ethereal yet indelible—belongs to a tale spun by a stuttering scholar whose dual identity was bound to an ancient institution where dreaming spires shelter wayward minds, among them a disillusioned scribe who later immortalized a gilded manor through prose that a televised vision would anchor to a baroque estate whose grounds mirror the fictional grandeur.",
+    "ground_truth": "Castle Howard",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 3618,
+    "atomic_constraints": [
+      "In a realm where logic dissolves into whimsy, a grinning specter—ethereal yet indelible—belongs to a tale spun by a stuttering scholar whose dual identity was bound to an ancient institution where dreaming spires shelter wayward minds, among them a disillusioned scribe who later immortalized a gilded manor through prose that a televised vision would anchor to a baroque estate whose grounds mirror the fictional grandeur."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-f0de0c35f5",
+    "query": "A melody penned by a figure whose later anthem became synonymous with utopian ideals, which was co-credited to a partner whose avant-garde act of staged vulnerability involved audience participation, and whose radical performances intersected with a boundary-pushing instrumentalist known for redefining the role of classical music in contemporary art.",
+    "ground_truth": "Charlotte Moorman",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 3356,
+    "atomic_constraints": [
+      "A melody penned by a figure whose later anthem became synonymous with utopian ideals, which was co-credited to a partner whose avant-garde act of staged vulnerability involved audience participation, and whose radical performances intersected with a boundary-pushing instrumentalist known for redefining the role of classical music in contemporary art."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-d991304d15",
+    "query": "In the twilight of the pulp era, a visionary whose empire birthed the first flame-wielding sentinel, crafted by an artist whose ink flowed alongside a legend who redefined sequential storytelling, whose pedagogical legacy shaped a hallowed institution where a contemporary virtuoso of the digital brush would later pay homage to a cinematic architect of dystopian futures—who is this architect?",
+    "ground_truth": "Denis Villeneuve",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 542,
+    "atomic_constraints": [
+      "In the twilight of the pulp era, a visionary whose empire birthed the first flame-wielding sentinel, crafted by an artist whose ink flowed alongside a legend who redefined sequential storytelling, whose pedagogical legacy shaped a hallowed institution where a contemporary virtuoso of the digital brush would later pay homage to a cinematic architect of dystopian futures—who is this architect?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-497aab3856",
+    "query": "A professional sports franchise known for its dynastic success in the early 21st century, whose ownership by a billionaire philanthropist led to significant donations to an Ivy League institution, where a Nobel Prize-winning physicist pivotal to the development of atomic energy once conducted research, which culminated in the construction of the first artificial nuclear reactor, whose critical uranium supply originated from a now-depleted mine in a Central African nation notorious for its mineral wealth during the mid-20th century.",
+    "ground_truth": "Shinkolobwe Mine",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2786,
+    "atomic_constraints": [
+      "A professional sports franchise known for its dynastic success in the early 21st century, whose ownership by a billionaire philanthropist led to significant donations to an Ivy League institution, where a Nobel Prize-winning physicist pivotal to the development of atomic energy once conducted research, which culminated in the construction of the first artificial nuclear reactor, whose critical uranium supply originated from a now-depleted mine in a Central African nation notorious for its mineral wealth during the mid-20th century."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-dff8ab0b1a",
+    "query": "In the realm of pugilism, a division known for its agility rather than brute force shares its name with a creature famed for its lightness, and its most enduring champion hailed from a metropolis on the shores of a Great Lake, where a temple of the muses safeguards the works of a tempestuous artist whose chiaroscuro techniques illuminated a pivotal moment in the narrative of a tax collector turned disciple.",
+    "ground_truth": "The Calling of Saint Matthew",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 1666,
+    "atomic_constraints": [
+      "In the realm of pugilism, a division known for its agility rather than brute force shares its name with a creature famed for its lightness, and its most enduring champion hailed from a metropolis on the shores of a Great Lake, where a temple of the muses safeguards the works of a tempestuous artist whose chiaroscuro techniques illuminated a pivotal moment in the narrative of a tax collector turned disciple."
+    ]
+  }
+]

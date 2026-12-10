@@ -1,0 +1,1102 @@
+[
+  {
+    "id": "unbiased-dr9k-e872dd99e3",
+    "query": "What jazz instrumental hit, composed by Vince Guaraldi in 1962, became a Grammy-winning standard and inspired the soundtracks for *Charlie Brown*?",
+    "ground_truth": "The Grammy-winning jazz instrumental composed by Vince Guaraldi in 1962",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 2759,
+    "atomic_constraints": [
+      "What jazz instrumental hit, composed by Vince Guaraldi in 1962, became a Grammy-winning standard and inspired the soundtracks for *Charlie Brown*?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-9c92b995b8",
+    "query": "What significant events occurred on the date when the U.S. launched Operation Barrel Roll, Mariner 4 was midway to Mars, and 'Rudolph the Red-Nosed Reindeer' became a holiday staple?",
+    "ground_truth": "24 December 1964",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 1098,
+    "atomic_constraints": [
+      "What significant events occurred on the date when the U.S. launched Operation Barrel Roll, Mariner 4 was midway to Mars, and 'Rudolph the Red-Nosed Reindeer' became a holiday staple?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-d4c9206db0",
+    "query": "What is the name of the iconic fine-dining restaurant located in the Hotel Eden, a historic luxury hotel in Rome that opened in 1889?",
+    "ground_truth": "La Terrazza dell’Eden",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 878,
+    "atomic_constraints": [
+      "What is the name of the iconic fine-dining restaurant located in the Hotel Eden, a historic luxury hotel in Rome that opened in 1889?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-071a02171a",
+    "query": "Who is the daughter of legendary soul singer Marvin Gaye, known for her roles in 'The Matrix Reloaded' and 'The Matrix Revolutions', and for performing a duet with her late father at the 1997 Grammy Awards?",
+    "ground_truth": "Nona Gaye",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 1043,
+    "atomic_constraints": [
+      "Who is the daughter of legendary soul singer Marvin Gaye, known for her roles in 'The Matrix Reloaded' and 'The Matrix Revolutions', and for performing a duet with her late father at the 1997 Grammy Awards?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-c5d46b7c5b",
+    "query": "What is the name of the invasive plant species whose flowers were metaphorically used in a 2018 Tamil novel to critique societal oppression?",
+    "ground_truth": "Prosopis juliflora",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 636,
+    "atomic_constraints": [
+      "What is the name of the invasive plant species whose flowers were metaphorically used in a 2018 Tamil novel to critique societal oppression?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-37a2c908c6",
+    "query": "Which Saxon noble title was associated with a cadet branch centered in Bad Lauchstädt and became extinct in 1715?",
+    "ground_truth": "The ducal title linked to the Wettin dynasty's sub-line that ruled from Lauchstädt until 1715",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 572,
+    "atomic_constraints": [
+      "Which Saxon noble title was associated with a cadet branch centered in Bad Lauchstädt and became extinct in 1715?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-923d5e0119",
+    "query": "What is the genre/medium of the work that explores themes of ownership and value?",
+    "ground_truth": "The genre/medium is not specified without further context",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 281,
+    "atomic_constraints": [
+      "What is the genre/medium of the work that explores themes of ownership and value?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-ce6deddff1",
+    "query": "Which region in Northern Ireland is home to the iconic Carrickfergus Castle, one of the best-preserved medieval structures in Ireland?",
+    "ground_truth": "East Antrim",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 2221,
+    "atomic_constraints": [
+      "Which region in Northern Ireland is home to the iconic Carrickfergus Castle, one of the best-preserved medieval structures in Ireland?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-7841609fc7",
+    "query": "What significant event occurred on the day known as 'The day Russia formally annexed Crimea'?",
+    "ground_truth": "Russia annexed Crimea on March 4, 2014",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 410,
+    "atomic_constraints": [
+      "What significant event occurred on the day known as 'The day Russia formally annexed Crimea'?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-7639dc6570",
+    "query": "What is the maritime folk song that likely originates from the 19th or early 20th century, reflects sailors' lives, and was passed down through oral tradition?",
+    "ground_truth": "Way For A Sailor",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 612,
+    "atomic_constraints": [
+      "What is the maritime folk song that likely originates from the 19th or early 20th century, reflects sailors' lives, and was passed down through oral tradition?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-97ea1771e5",
+    "query": "Which 2019 dark comedy-thriller, blending meta-humor with crime elements and starring Kevin Smith as a fictionalized version of himself, critiques modern franchise-dominated cinema while reflecting Smith’s DIY filmmaking roots?",
+    "ground_truth": "Madness in the Method",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 773,
+    "atomic_constraints": [
+      "Which 2019 dark comedy-thriller, blending meta-humor with crime elements and starring Kevin Smith as a fictionalized version of himself, critiques modern franchise-dominated cinema while reflecting Smith’s DIY filmmaking roots?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-43b7619035",
+    "query": "Who was the prominent Azerbaijani military commander who served as a lieutenant general in the Russian Imperial Army before becoming the Minister of Defense of the Azerbaijan Democratic Republic (1918–1920)?",
+    "ground_truth": "Karim Bey Mehmandarov",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 529,
+    "atomic_constraints": [
+      "Who was the prominent Azerbaijani military commander who served as a lieutenant general in the Russian Imperial Army before becoming the Minister of Defense of the Azerbaijan Democratic Republic (1918–1920)?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-3ec2c24b79",
+    "query": "What are three key facts about the birthplace of L.S. Lowry?",
+    "ground_truth": "1. Historical Significance: It is a market town in Greater Manchester with roots dating back to the Anglo-Saxon era. 2. Geographical Landmark: It lies near the Peak District National Park and features Werneth Low. 3. Cultural Legacy: It hosts the Hyde Festival Theatre",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 1936,
+    "atomic_constraints": [
+      "What are three key facts about the birthplace of L.S. Lowry?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-e00013e2c8",
+    "query": "What is the title of the one-act farce by W. S. Gilbert that reflects late Victorian social norms and comedic style, set in an English country house, and showcases his versatility beyond the Gilbert and Sullivan operas?",
+    "ground_truth": "The only play by W. S. Gilbert featuring a farcical treatment of marital misunderstandings in a Victorian country house setting",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 1165,
+    "atomic_constraints": [
+      "What is the title of the one-act farce by W. S. Gilbert that reflects late Victorian social norms and comedic style, set in an English country house, and showcases his versatility beyond the Gilbert and Sullivan operas?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-19ed61d889",
+    "query": "What is the title of the poem written by James Whitcomb Riley in 1883 that reflects themes of lost love and rustic Americana?",
+    "ground_truth": "An Old Sweetheart Of Mine",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 725,
+    "atomic_constraints": [
+      "What is the title of the poem written by James Whitcomb Riley in 1883 that reflects themes of lost love and rustic Americana?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-42d08f4309",
+    "query": "What is the title of the 1919 silent film directed by Harry L. Franklin and starring Eileen Percy, known for its contribution to the melodramatic and romantic genres during Hollywood's early feature-length era?",
+    "ground_truth": "Nocturne of Love",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 1131,
+    "atomic_constraints": [
+      "What is the title of the 1919 silent film directed by Harry L. Franklin and starring Eileen Percy, known for its contribution to the melodramatic and romantic genres during Hollywood's early feature-length era?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-a3d7745e60",
+    "query": "Who is the co-founder of *A Different Light Bookstore* in San Francisco (1983), a pioneering LGBTQ+ literary hub?",
+    "ground_truth": "The editor of *Best Gay Erotica* (1996–2008)",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 3384,
+    "atomic_constraints": [
+      "Who is the co-founder of *A Different Light Bookstore* in San Francisco (1983), a pioneering LGBTQ+ literary hub?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-4a1bcefcc2",
+    "query": "What is the official motto adopted in 1814 during Norway's constitutional assembly at Eidsvoll, symbolizing national unity and independence?",
+    "ground_truth": "Alt for Norge",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 2517,
+    "atomic_constraints": [
+      "What is the official motto adopted in 1814 during Norway's constitutional assembly at Eidsvoll, symbolizing national unity and independence?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-9f1683e2c9",
+    "query": "What is the title of the 2016 short documentary that explores the revival of the UK's late 1950s subculture, set in Brighton and directed by Mathieu Tonetti?",
+    "ground_truth": "Mod",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 1107,
+    "atomic_constraints": [
+      "What is the title of the 2016 short documentary that explores the revival of the UK's late 1950s subculture, set in Brighton and directed by Mathieu Tonetti?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-8824393584",
+    "query": "Who was the notable American businessman, philanthropist, and art collector known for leading the Dayton’s department store chain and donating over 3,000 artworks to the Minneapolis Institute of Art?",
+    "ground_truth": "The key figure behind Dayton’s department store chain and a major art benefactor to Mia",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 2267,
+    "atomic_constraints": [
+      "Who was the notable American businessman, philanthropist, and art collector known for leading the Dayton’s department store chain and donating over 3,000 artworks to the Minneapolis Institute of Art?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-e5bab82f9f",
+    "query": "What is the acronym that could hypothetically be a call sign for an FM/AM radio station in the U.S., resembling real stations like WXYY or WYYY?",
+    "ground_truth": "WYYU",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 3000,
+    "atomic_constraints": [
+      "What is the acronym that could hypothetically be a call sign for an FM/AM radio station in the U.S., resembling real stations like WXYY or WYYY?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-88592a88f4",
+    "query": "What is the character encoding standard known as Latin-1, developed in 1987 by the International Organization for Standardization (ISO), designed for Western European languages, and once the default encoding for HTML 4.01?",
+    "ground_truth": "The bridge between early computing and modern Unicode",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 3878,
+    "atomic_constraints": [
+      "What is the character encoding standard known as Latin-1, developed in 1987 by the International Organization for Standardization (ISO), designed for Western European languages, and once the default encoding for HTML 4.01?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-7ec82be5c2",
+    "query": "Which pioneering photographer revolutionized fashion photography in the 1930s–1950s by introducing natural lighting and outdoor settings?",
+    "ground_truth": "The artist behind 'Painting with Light'",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 1024,
+    "atomic_constraints": [
+      "Which pioneering photographer revolutionized fashion photography in the 1930s–1950s by introducing natural lighting and outdoor settings?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-a27bae2b5e",
+    "query": "Who was the revolutionary educator from Guangdong known for blending Confucian values with Western education methods?",
+    "ground_truth": "The pioneer of modern schooling in early 20th-century China",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 2696,
+    "atomic_constraints": [
+      "Who was the revolutionary educator from Guangdong known for blending Confucian values with Western education methods?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-c2655cbcab",
+    "query": "Who is the individual with a surname suggesting Alpine heritage and potential ties to Tyrol?",
+    "ground_truth": "Elfie Pertramer",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 172,
+    "atomic_constraints": [
+      "Who is the individual with a surname suggesting Alpine heritage and potential ties to Tyrol?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-5d7e0718c0",
+    "query": "Who was the Soviet Air Force pilot awarded the Hero of the Soviet Union posthumously in 1943 for bravery during World War II?",
+    "ground_truth": "The Soviet Air Force pilot awarded the Hero of the Soviet Union posthumously in 1943 for bravery during World War II was Vladimir Yaroshenko",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 2339,
+    "atomic_constraints": [
+      "Who was the Soviet Air Force pilot awarded the Hero of the Soviet Union posthumously in 1943 for bravery during World War II?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-81ba530a5a",
+    "query": "What is the nationality of people from the only country to have hosted both the Summer and Winter Olympics in Asia?",
+    "ground_truth": "South Korean",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 1424,
+    "atomic_constraints": [
+      "What is the nationality of people from the only country to have hosted both the Summer and Winter Olympics in Asia?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-59e598861c",
+    "query": "Who is the British boxing historian and author known for his works on early 20th-century boxing, including biographies of famous fighters like Jimmy Wilde?",
+    "ground_truth": "The British boxing historian and author",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 1859,
+    "atomic_constraints": [
+      "Who is the British boxing historian and author known for his works on early 20th-century boxing, including biographies of famous fighters like Jimmy Wilde?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-96f779908f",
+    "query": "Which classic Bollywood song from the 1981 film *Umrao Jaan* was composed by Khayyam, features lyrics by Shahryar, and is sung by Asha Bhosle?",
+    "ground_truth": "In Ankhon Ki Masti Ke",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 888,
+    "atomic_constraints": [
+      "Which classic Bollywood song from the 1981 film *Umrao Jaan* was composed by Khayyam, features lyrics by Shahryar, and is sung by Asha Bhosle?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-1c6dda3c55",
+    "query": "What term originates from the name of Italian explorer Amerigo Vespucci, whose maps (circa 1507) first distinguished the Americas as a separate continent from Asia?",
+    "ground_truth": "The demonym for inhabitants of the United States of America",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 1398,
+    "atomic_constraints": [
+      "What term originates from the name of Italian explorer Amerigo Vespucci, whose maps (circa 1507) first distinguished the Americas as a separate continent from Asia?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-c8ee183e2e",
+    "query": "What significant events occurred on the day known for the first live transcontinental TV broadcast in the U.S.?",
+    "ground_truth": "1. First live transcontinental TV broadcast in the U.S. (President Truman's speech). 2. Panama's Independence Day. 3. Birth of Dwight Stones",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 148,
+    "atomic_constraints": [
+      "What significant events occurred on the day known for the first live transcontinental TV broadcast in the U.S.?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-488376d064",
+    "query": "Which Dire Straits song from their 1991 album features Mark Knopfler's signature fingerpicked guitar style and melancholic tone?",
+    "ground_truth": "Hang Your Head",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 3398,
+    "atomic_constraints": [
+      "Which Dire Straits song from their 1991 album features Mark Knopfler's signature fingerpicked guitar style and melancholic tone?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-f75b133427",
+    "query": "What is the Swedish action-crime film that became a cult classic in Sweden, reflecting early 2000s Scandinavian cinema’s gritty, urban storytelling style?",
+    "ground_truth": "Sökarna",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 395,
+    "atomic_constraints": [
+      "What is the Swedish action-crime film that became a cult classic in Sweden, reflecting early 2000s Scandinavian cinema’s gritty, urban storytelling style?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-95bcab8bbb",
+    "query": "What significant events occurred on the day William H. Macy was born?",
+    "ground_truth": "1. Birth of William H. Macy. 2. Disney’s *Cinderella* Premiere. 3. First Cloud-Seeding Experiment in Australia",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 574,
+    "atomic_constraints": [
+      "What significant events occurred on the day William H. Macy was born?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-4a1c7988e2",
+    "query": "Who is the Dutch former professional athlete who competed in the 1984 Summer Olympics in Los Angeles, representing the Netherlands in track and field (specifically the 100-meter hurdles)?",
+    "ground_truth": "The only Dutchwoman to win a European Junior Championship in the 100m hurdles",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 1705,
+    "atomic_constraints": [
+      "Who is the Dutch former professional athlete who competed in the 1984 Summer Olympics in Los Angeles, representing the Netherlands in track and field (specifically the 100-meter hurdles)?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-8a0157756e",
+    "query": "What significant event occurred on the day when the first prime-time animated series debuted?",
+    "ground_truth": "Fidel Castro publicly aligned Cuba with the Soviet Union at the UN General Assembly",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 2041,
+    "atomic_constraints": [
+      "What significant event occurred on the day when the first prime-time animated series debuted?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-5d9bdd4483",
+    "query": "What is the title of the 2017 album by the American post-metal band Sannhet that blends atmospheric, instrumental heaviness with intricate, cinematic soundscapes?",
+    "ground_truth": "The 2017 album by Sannhet",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 1053,
+    "atomic_constraints": [
+      "What is the title of the 2017 album by the American post-metal band Sannhet that blends atmospheric, instrumental heaviness with intricate, cinematic soundscapes?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-41380301c4",
+    "query": "Which architectural landmark in New York City, completed in 1986 and standing 752 feet tall, was designed by Edward Larrabee Barnes and John M.Y. Lee, and is home to AXA Equitable Life Insurance Company?",
+    "ground_truth": "750 7th Avenue (AXA Equitable Center)",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 1336,
+    "atomic_constraints": [
+      "Which architectural landmark in New York City, completed in 1986 and standing 752 feet tall, was designed by Edward Larrabee Barnes and John M.Y. Lee, and is home to AXA Equitable Life Insurance Company?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-86afa16840",
+    "query": "Which 1971 Malayalam film, directed by P. Bhaskaran, critiques religious hypocrisy and feudal oppression in Kerala, stars Prem Nazir and Sheela, and features music by G. Devarajan?",
+    "ground_truth": "The film with the tagline 'God in the Dark Prison'",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 1076,
+    "atomic_constraints": [
+      "Which 1971 Malayalam film, directed by P. Bhaskaran, critiques religious hypocrisy and feudal oppression in Kerala, stars Prem Nazir and Sheela, and features music by G. Devarajan?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-1552ad1444",
+    "query": "Who was the French colonial administrator in Africa who later criticized aspects of colonialism and supported African self-determination?",
+    "ground_truth": "Louis Sanmarco",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 955,
+    "atomic_constraints": [
+      "Who was the French colonial administrator in Africa who later criticized aspects of colonialism and supported African self-determination?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-d8c0874d12",
+    "query": "Which San Francisco-based psychedelic rock band was the first to sign with a major label and release a single in 1966?",
+    "ground_truth": "The band that released 'Hello, Hello' in 1966",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 708,
+    "atomic_constraints": [
+      "Which San Francisco-based psychedelic rock band was the first to sign with a major label and release a single in 1966?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-4d1d1b5982",
+    "query": "Who was the imperial consort of Sultan Abdulmejid I, mother of Şehzade Mehmed Burhaneddin, and buried in the Yeni Cami Imperial Mausoleum?",
+    "ground_truth": "Nazperver Kadın",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 481,
+    "atomic_constraints": [
+      "Who was the imperial consort of Sultan Abdulmejid I, mother of Şehzade Mehmed Burhaneddin, and buried in the Yeni Cami Imperial Mausoleum?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-97487b90f3",
+    "query": "Who is the three-time ASCAP Country Songwriter of the Year known for writing 'Girl Crush' and 'Bluebird'?",
+    "ground_truth": "Hillary Lindsey",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 3385,
+    "atomic_constraints": [
+      "Who is the three-time ASCAP Country Songwriter of the Year known for writing 'Girl Crush' and 'Bluebird'?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-eaec9ca432",
+    "query": "On the day when Douglas Corrigan famously flew 'the wrong way' across the Atlantic, what significant geopolitical and scientific events were occurring?",
+    "ground_truth": "The Sudeten Crisis escalated, and the Mount Palomar Observatory's Hale Telescope project advanced",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 970,
+    "atomic_constraints": [
+      "On the day when Douglas Corrigan famously flew 'the wrong way' across the Atlantic, what significant geopolitical and scientific events were occurring?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-c79d5b2213",
+    "query": "Which silent film star, prominent in the 1920s, appeared in movies like *The Country Beyond* (1926) and *The Cat and the Canary* (1927), had a theater background including Broadway's *The Copperhead* (1918), and later transitioned to real estate due to struggles in sound films?",
+    "ground_truth": "Raymond Hackett",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 421,
+    "atomic_constraints": [
+      "Which silent film star, prominent in the 1920s, appeared in movies like *The Country Beyond* (1926) and *The Cat and the Canary* (1927), had a theater background including Broadway's *The Copperhead* (1918), and later transitioned to real estate due to struggles in sound films?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-06cc679fda",
+    "query": "Who was the U.S. Congressman from California who served from 1883 to 1885 as a Democrat, born in Belleville, Illinois, and later practiced law in Napa?",
+    "ground_truth": "The only U.S. Congressman from California to serve from 1883 to 1885 as a Democrat, born in Belleville, Illinois, and later practiced law in Napa",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 1813,
+    "atomic_constraints": [
+      "Who was the U.S. Congressman from California who served from 1883 to 1885 as a Democrat, born in Belleville, Illinois, and later practiced law in Napa?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-25cfccccdc",
+    "query": "What is the song performed by Elvis Presley in the 1961 film *Blue Hawaii* that contributed to the soundtrack's massive success, spending 20 weeks at No. 1 on the Billboard album chart?",
+    "ground_truth": "I'll Always Remember You",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 3028,
+    "atomic_constraints": [
+      "What is the song performed by Elvis Presley in the 1961 film *Blue Hawaii* that contributed to the soundtrack's massive success, spending 20 weeks at No. 1 on the Billboard album chart?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-aa30eea5f2",
+    "query": "What armored vehicle produced by a company known for early military vehicles was used in World War I and later by police departments?",
+    "ground_truth": "White armored car",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 2571,
+    "atomic_constraints": [
+      "What armored vehicle produced by a company known for early military vehicles was used in World War I and later by police departments?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-cc5aaeb2a5",
+    "query": "What is the name of the martial arts magazine founded in 1980 by Osmond 'Ossie' O'Connor, originally based in Los Angeles, California, known for its hard-hitting, no-nonsense approach to full-contact fighting?",
+    "ground_truth": "The only martial arts magazine documenting Bruce Lee's Jeet Kune Do rise in the 1980s",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 1558,
+    "atomic_constraints": [
+      "What is the name of the martial arts magazine founded in 1980 by Osmond 'Ossie' O'Connor, originally based in Los Angeles, California, known for its hard-hitting, no-nonsense approach to full-contact fighting?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-050b1ef219",
+    "query": "Who was the first woman to write extensively on scientific topics for a general audience, contributing articles to *The Atlantic Monthly* and *Popular Science Monthly* on subjects like botany and astronomy?",
+    "ground_truth": "Sophia Bledsoe Herrick",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 622,
+    "atomic_constraints": [
+      "Who was the first woman to write extensively on scientific topics for a general audience, contributing articles to *The Atlantic Monthly* and *Popular Science Monthly* on subjects like botany and astronomy?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-f3f03733f2",
+    "query": "A numeral denoting a recurring cycle in time, which shares its name with a mid-20th century literary work by a poet whose tumultuous union with a confessional writer—known for a seminal novel set partly within the walls of an institution established through the benefaction of a woman whose sudden fortune stemmed from familial ties—echoes through biographies, ultimately pointing to the progenitor of that windfall.",
+    "ground_truth": "Austin Smith",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 1374,
+    "atomic_constraints": [
+      "A numeral denoting a recurring cycle in time, which shares its name with a mid-20th century literary work by a poet whose tumultuous union with a confessional writer—known for a seminal novel set partly within the walls of an institution established through the benefaction of a woman whose sudden fortune stemmed from familial ties—echoes through biographies, ultimately pointing to the progenitor of that windfall."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-b490b66035",
+    "query": "In a land where the sun scorches the earth and ancient ruins whisper of forgotten empires, there lies a village whose name echoes the throne of a mythical beast, a place where archaeologists uncovered frescoes depicting a warrior whose demise came at the hands of an invading force led by a man later revered as a bridge between civilizations, a figure whose legacy is etched in stone in a distant land where the call to prayer rises from a structure built during an era when poetry and prosperity flourished under a dynasty that would become synonymous with golden ages.",
+    "ground_truth": "Tang dynasty",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 882,
+    "atomic_constraints": [
+      "In a land where the sun scorches the earth and ancient ruins whisper of forgotten empires, there lies a village whose name echoes the throne of a mythical beast, a place where archaeologists uncovered frescoes depicting a warrior whose demise came at the hands of an invading force led by a man later revered as a bridge between civilizations, a figure whose legacy is etched in stone in a distant land where the call to prayer rises from a structure built during an era when poetry and prosperity flourished under a dynasty that would become synonymous with golden ages."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-3378109f36",
+    "query": "In the spring of a recent year when a Grammy-nominated electronic duo released a chart-topping collaboration with a British rock band, one half of that duo—a producer who abandoned higher education at an upstate New York institution known for its orange mascot—shared alma mater ties with a Hall of Fame coach whose crowning achievement involved cutting down nets after a tournament held during the early years of a new millennium.",
+    "ground_truth": "2003 NCAA Basketball Championship",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2764,
+    "atomic_constraints": [
+      "In the spring of a recent year when a Grammy-nominated electronic duo released a chart-topping collaboration with a British rock band, one half of that duo—a producer who abandoned higher education at an upstate New York institution known for its orange mascot—shared alma mater ties with a Hall of Fame coach whose crowning achievement involved cutting down nets after a tournament held during the early years of a new millennium."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-1d2acf3e9a",
+    "query": "In a mid-20th century animated feature produced by a studio known for its iconic shield logo, a timid protagonist undergoes a fantastical transformation into a marine creature, earning a moniker that references his newfound form; this studio once collaborated with a flamboyant artist renowned for his vibrant depictions of athletes and celebrities, whose work frequently graced the pages of a controversial men's magazine founded by a media mogul whose lavish estate became synonymous with hedonistic gatherings.",
+    "ground_truth": "The Playboy Mansion",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 1864,
+    "atomic_constraints": [
+      "In a mid-20th century animated feature produced by a studio known for its iconic shield logo, a timid protagonist undergoes a fantastical transformation into a marine creature, earning a moniker that references his newfound form; this studio once collaborated with a flamboyant artist renowned for his vibrant depictions of athletes and celebrities, whose work frequently graced the pages of a controversial men's magazine founded by a media mogul whose lavish estate became synonymous with hedonistic gatherings."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-f86651686d",
+    "query": "A Grammy-winning songwriter, whose penned ballad sparked controversy for its raw honesty, collaborated with a quartet known for harmonizing about small-town life, which led to a producer who shaped the sound of a rebellious troubadour whose marathon performances filled a coliseum named after a tire giant, ultimately hosting a team that battles on ice under the banner of a feline predator. What is the final entity?",
+    "ground_truth": "Nashville Predators",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 3386,
+    "atomic_constraints": [
+      "A Grammy-winning songwriter, whose penned ballad sparked controversy for its raw honesty, collaborated with a quartet known for harmonizing about small-town life, which led to a producer who shaped the sound of a rebellious troubadour whose marathon performances filled a coliseum named after a tire giant, ultimately hosting a team that battles on ice under the banner of a feline predator. What is the final entity?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-69facd1e3f",
+    "query": "In a region where a historic rebellion was led by a warrior queen whose loyal general's name now graces a transportation hub, which is linked to an aerospace manufacturer that produces a domestically developed fighter jet, whose inaugural test pilot later rose to become the highest-ranking officer in the nation's air force?",
+    "ground_truth": "Air Chief Marshal Rakesh Kumar Singh Bhadauria",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 3822,
+    "atomic_constraints": [
+      "In a region where a historic rebellion was led by a warrior queen whose loyal general's name now graces a transportation hub, which is linked to an aerospace manufacturer that produces a domestically developed fighter jet, whose inaugural test pilot later rose to become the highest-ranking officer in the nation's air force?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-f7da932444",
+    "query": "A former athlete, whose career spanned the early 21st century in a North American league known for its global reach, once represented a team whose home ground, renowned for its timber-themed identity, later hosted a high-profile exhibition match featuring a European giant that had previously been led by a defensive stalwart who captained his national team to glory in a tournament held during the same decade, and whose final professional chapter was written with a reserve squad managed by a South American tactician who had once marshaled defenses at the highest level.",
+    "ground_truth": "Martin Demichelis",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 584,
+    "atomic_constraints": [
+      "A former athlete, whose career spanned the early 21st century in a North American league known for its global reach, once represented a team whose home ground, renowned for its timber-themed identity, later hosted a high-profile exhibition match featuring a European giant that had previously been led by a defensive stalwart who captained his national team to glory in a tournament held during the same decade, and whose final professional chapter was written with a reserve squad managed by a South American tactician who had once marshaled defenses at the highest level."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-bed735f328",
+    "query": "A mathematical framework devised by a philosopher who tutored a monarch known for abdicating and later patronizing an artist responsible for a fountain commissioned by a papal family, whose residence became a museum.",
+    "ground_truth": "Palazzo Barberini",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2619,
+    "atomic_constraints": [
+      "A mathematical framework devised by a philosopher who tutored a monarch known for abdicating and later patronizing an artist responsible for a fountain commissioned by a papal family, whose residence became a museum."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-8362c11625",
+    "query": "In the celestial dance of energy conversion, the radiant orb that fuels terrestrial life begets a technology harnessing its photons, which was first perfected in a laboratory renowned for innovations in sound transmission and computing systems, where a foundational operating system emerged, inspiring a Scandinavian programmer to craft a kernel now ubiquitous in servers and devices worldwide.",
+    "ground_truth": "Linux Kernel",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2936,
+    "atomic_constraints": [
+      "In the celestial dance of energy conversion, the radiant orb that fuels terrestrial life begets a technology harnessing its photons, which was first perfected in a laboratory renowned for innovations in sound transmission and computing systems, where a foundational operating system emerged, inspiring a Scandinavian programmer to craft a kernel now ubiquitous in servers and devices worldwide."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-ebf01824e4",
+    "query": "A Brazilian lyricist who co-founded a legendary musical collective in the 1960s, whose most iconic member collaborated with a jazz saxophonist known for pioneering fusion, later joining a groundbreaking ensemble where a revolutionary bassist reshaped their sound, ultimately leading to a live album recorded in a renowned New York concert hall.",
+    "ground_truth": "The Word Is Out! (Jaco Pastorius album)",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2271,
+    "atomic_constraints": [
+      "A Brazilian lyricist who co-founded a legendary musical collective in the 1960s, whose most iconic member collaborated with a jazz saxophonist known for pioneering fusion, later joining a groundbreaking ensemble where a revolutionary bassist reshaped their sound, ultimately leading to a live album recorded in a renowned New York concert hall."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-78f5316ffb",
+    "query": "In the realm of collegiate athletics, a conference known for its tenacious spirit once appointed a leader whose prior stewardship included guiding the fortunes of an institution famed for its cardinal mascot, where a quarterback of legendary arm strength and tactical brilliance rose to prominence before embarking on a professional journey with a team whose home is a stadium synonymous with motor oil, a venue that later hosted an event marking the zenith of American football glory.",
+    "ground_truth": "Super Bowl XLVI",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2042,
+    "atomic_constraints": [
+      "In the realm of collegiate athletics, a conference known for its tenacious spirit once appointed a leader whose prior stewardship included guiding the fortunes of an institution famed for its cardinal mascot, where a quarterback of legendary arm strength and tactical brilliance rose to prominence before embarking on a professional journey with a team whose home is a stadium synonymous with motor oil, a venue that later hosted an event marking the zenith of American football glory."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-4132b6eea5",
+    "query": "In the capital of a Caribbean island nation known for its mountainous terrain and volcanic origins, an organization governs a sport that unites its people, whose financial dealings were once scrutinized by a vocal critic who later appeared on a global news network headquartered in a Middle Eastern city renowned for its futuristic skyline, where a legendary British interviewer once hosted a program and conducted a revealing conversation with a controversial figure who founded a platform that exposed classified documents.",
+    "ground_truth": "Julian Assange",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 1343,
+    "atomic_constraints": [
+      "In the capital of a Caribbean island nation known for its mountainous terrain and volcanic origins, an organization governs a sport that unites its people, whose financial dealings were once scrutinized by a vocal critic who later appeared on a global news network headquartered in a Middle Eastern city renowned for its futuristic skyline, where a legendary British interviewer once hosted a program and conducted a revealing conversation with a controversial figure who founded a platform that exposed classified documents."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-6ec707c98c",
+    "query": "A controversial cinematic adaptation, whose source material was penned by a gender-defying literary provocateur whose raw prose mirrored the anarchic ethos of a youth movement centered around a now-defunct venue in a coastal metropolis, which was established by a figure whose managerial ventures extended beyond the cacophony of that scene to shepherd a lesser-known musical ensemble—what is this ensemble's name?",
+    "ground_truth": "The Boat People (band)",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 1026,
+    "atomic_constraints": [
+      "A controversial cinematic adaptation, whose source material was penned by a gender-defying literary provocateur whose raw prose mirrored the anarchic ethos of a youth movement centered around a now-defunct venue in a coastal metropolis, which was established by a figure whose managerial ventures extended beyond the cacophony of that scene to shepherd a lesser-known musical ensemble—what is this ensemble's name?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-5113d14cd6",
+    "query": "A footballer whose career began in a club managed by a namesake with no familial ties later saw that namesake lead a team in a league where another manager achieved continental success, who then took charge of a national squad where a legendary midfielder, known for his technical prowess and later role as assistant coach, once starred, ultimately linking to the iconic club where this midfielder became a household name.",
+    "ground_truth": "Arsenal FC",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 1387,
+    "atomic_constraints": [
+      "A footballer whose career began in a club managed by a namesake with no familial ties later saw that namesake lead a team in a league where another manager achieved continental success, who then took charge of a national squad where a legendary midfielder, known for his technical prowess and later role as assistant coach, once starred, ultimately linking to the iconic club where this midfielder became a household name."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-b3aedd359f",
+    "query": "A documentarian of urban life, whose lens captured the raw essence of a generation for a seminal music publication that later became a cultural cornerstone, which platformed a groundbreaking collective known for jazz-infused rhythms, recorded their debut in a storied studio that also shaped the early work of a lyrical prodigy from Queens, whose cinematic debut was helmed by a visionary director synonymous with neon-drenched aesthetics. Who is this director?",
+    "ground_truth": "Hype Williams",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 270,
+    "atomic_constraints": [
+      "A documentarian of urban life, whose lens captured the raw essence of a generation for a seminal music publication that later became a cultural cornerstone, which platformed a groundbreaking collective known for jazz-infused rhythms, recorded their debut in a storied studio that also shaped the early work of a lyrical prodigy from Queens, whose cinematic debut was helmed by a visionary director synonymous with neon-drenched aesthetics. Who is this director?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-62644b458e",
+    "query": "In a land where the sun sets over rugged peaks, there exists a humble settlement nestled near a towering natural monument, whose shadow stretches towards another ancient sentinel of stone, part of a range that whispers tales of geological upheaval. This second guardian overlooks a bustling hub of human activity, a place where the earth's riches have drawn people since time immemorial, and where modern ingenuity has carved a gateway to the skies, a slender thread connecting this remote outpost to the wider world. This aerial thoroughfare is occasionally graced by the presence of a formidable force, one that commands the heavens with machines of war, among which is a legendary bird of prey, a relic of a bygone era of aerial dominance, now a rare sight in the wild.",
+    "ground_truth": "F-14 Tomcat",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 944,
+    "atomic_constraints": [
+      "In a land where the sun sets over rugged peaks, there exists a humble settlement nestled near a towering natural monument, whose shadow stretches towards another ancient sentinel of stone, part of a range that whispers tales of geological upheaval. This second guardian overlooks a bustling hub of human activity, a place where the earth's riches have drawn people since time immemorial, and where modern ingenuity has carved a gateway to the skies, a slender thread connecting this remote outpost to the wider world. This aerial thoroughfare is occasionally graced by the presence of a formidable force, one that commands the heavens with machines of war, among which is a legendary bird of prey, a relic of a bygone era of aerial dominance, now a rare sight in the wild."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-15495f7c0f",
+    "query": "A melancholic verse penned by a Romantic poet known for his radical ideals was later set to music by a 20th-century English composer whose works were frequently performed by a celebrated soprano associated with a historic London venue that underwent a major redesign by an architect whose later projects included a pedestrian bridge near a riverside art museum housed in a repurposed industrial building.",
+    "ground_truth": "Tate Modern",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2934,
+    "atomic_constraints": [
+      "A melancholic verse penned by a Romantic poet known for his radical ideals was later set to music by a 20th-century English composer whose works were frequently performed by a celebrated soprano associated with a historic London venue that underwent a major redesign by an architect whose later projects included a pedestrian bridge near a riverside art museum housed in a repurposed industrial building."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-f990ddd9d9",
+    "query": "A journey begins at the headwaters of a river whose name echoes a forgotten French phrase, flowing through a city renowned for its university where a professor, celebrated for revolutionizing practices in a field that bridges ethics and industry, once taught. This professor's life work became synonymous with a movement championed by an organization whose name reflects its mission to protect those without a voice. What is this organization?",
+    "ground_truth": "Humane Society of the United States",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2545,
+    "atomic_constraints": [
+      "A journey begins at the headwaters of a river whose name echoes a forgotten French phrase, flowing through a city renowned for its university where a professor, celebrated for revolutionizing practices in a field that bridges ethics and industry, once taught. This professor's life work became synonymous with a movement championed by an organization whose name reflects its mission to protect those without a voice. What is this organization?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-cc3ee5c708",
+    "query": "In a labyrinth of interconnected artistic endeavors, where a performer known for portraying a troubled youth in a seminal teen drama later crossed paths with a veteran actor-turned-director whose creative vision shaped a dance-centric series, which in turn launched the career of a young artist whose performances graced a network owned by a media conglomerate specializing in children's programming, what is the ultimate corporate entity that stands at the end of this tangled web?",
+    "ground_truth": "WildBrain",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 65,
+    "atomic_constraints": [
+      "In a labyrinth of interconnected artistic endeavors, where a performer known for portraying a troubled youth in a seminal teen drama later crossed paths with a veteran actor-turned-director whose creative vision shaped a dance-centric series, which in turn launched the career of a young artist whose performances graced a network owned by a media conglomerate specializing in children's programming, what is the ultimate corporate entity that stands at the end of this tangled web?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-b1da499909",
+    "query": "A historically Black institution of higher learning, founded in the early 20th century in a Mid-Atlantic city known for its harbor, produced a pioneering publisher whose legacy is intertwined with a prominent African-American newspaper that chronicled the legal battles of a groundbreaking jurist, who later argued a landmark case challenging segregation in a Midwestern city situated near the confluence of two major rivers, which in turn became a temporary home to a Pulitzer Prize-winning poet whose works vividly captured the urban Black experience.",
+    "ground_truth": "Gwendolyn Brooks",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2105,
+    "atomic_constraints": [
+      "A historically Black institution of higher learning, founded in the early 20th century in a Mid-Atlantic city known for its harbor, produced a pioneering publisher whose legacy is intertwined with a prominent African-American newspaper that chronicled the legal battles of a groundbreaking jurist, who later argued a landmark case challenging segregation in a Midwestern city situated near the confluence of two major rivers, which in turn became a temporary home to a Pulitzer Prize-winning poet whose works vividly captured the urban Black experience."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-4aea13cf7d",
+    "query": "A venerable institution dedicated to the cinematic arts, whose halls have nurtured a visionary known for crafting taut crime sagas, collaborated with a composer whose dissonant harmonies underscored their shared works, which later echoed in a surreal Broadway revival where puppetry and direction were helmed by the same polymath, who then immortalized the turbulent life of a painter whose unibrow became iconic.",
+    "ground_truth": "Frida Kahlo",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 323,
+    "atomic_constraints": [
+      "A venerable institution dedicated to the cinematic arts, whose halls have nurtured a visionary known for crafting taut crime sagas, collaborated with a composer whose dissonant harmonies underscored their shared works, which later echoed in a surreal Broadway revival where puppetry and direction were helmed by the same polymath, who then immortalized the turbulent life of a painter whose unibrow became iconic."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-9de108f356",
+    "query": "A former fiscal overseer of an interoceanic passage, whose administrative body once regulated the inaugural transit of a now-retired maritime vessel, which was owned by a defunct New England shipping enterprise linked to a regional rail network that traversed the landscapes immortalized in verse by a pastoral poet later celebrated at a prestigious national arts ceremony, where a multitalented choreographer and television pioneer was honored in the early 2020s.",
+    "ground_truth": "Debbie Allen",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2815,
+    "atomic_constraints": [
+      "A former fiscal overseer of an interoceanic passage, whose administrative body once regulated the inaugural transit of a now-retired maritime vessel, which was owned by a defunct New England shipping enterprise linked to a regional rail network that traversed the landscapes immortalized in verse by a pastoral poet later celebrated at a prestigious national arts ceremony, where a multitalented choreographer and television pioneer was honored in the early 2020s."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-df26e4e432",
+    "query": "In a Midwestern municipality known for its historic train station and leafy suburbs, an institution of secondary education stands, whose alumni include a figure later celebrated by a watchdog organization that scrutinizes civic malfeasance, which is currently led by a former business journalist whose career began at a metropolitan broadsheet renowned for its exposés on political corruption.",
+    "ground_truth": "David Greising",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 1206,
+    "atomic_constraints": [
+      "In a Midwestern municipality known for its historic train station and leafy suburbs, an institution of secondary education stands, whose alumni include a figure later celebrated by a watchdog organization that scrutinizes civic malfeasance, which is currently led by a former business journalist whose career began at a metropolitan broadsheet renowned for its exposés on political corruption."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-186aec3bb1",
+    "query": "A mystery woven through the arts and history begins with a genre of performance that combines spoken dialogue with song, whose most iconic composer founded a theatrical empire known for its feline-named production, which premiered in a London venue honoring a monarch whose reign saw the acquisition of a legendary gemstone now contested by nations.",
+    "ground_truth": "Koh-i-Noor Diamond",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 3400,
+    "atomic_constraints": [
+      "A mystery woven through the arts and history begins with a genre of performance that combines spoken dialogue with song, whose most iconic composer founded a theatrical empire known for its feline-named production, which premiered in a London venue honoring a monarch whose reign saw the acquisition of a legendary gemstone now contested by nations."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-45ab5c43e5",
+    "query": "In a realm where titans clash under the glow of spotlights, one figure stands above all, holding a record that echoes through time; this figure, whose visage has graced both the squared circle and the silver screen, now leads a band of misfits in a series penned by a visionary who once orchestrated the dance of celestial outlaws, among whom a warrior of emerald hue later ventured into a world of floating mountains and blue-skinned natives, a world that became the highest-grossing of its era.",
+    "ground_truth": "Avatar (2009 film)",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2730,
+    "atomic_constraints": [
+      "In a realm where titans clash under the glow of spotlights, one figure stands above all, holding a record that echoes through time; this figure, whose visage has graced both the squared circle and the silver screen, now leads a band of misfits in a series penned by a visionary who once orchestrated the dance of celestial outlaws, among whom a warrior of emerald hue later ventured into a world of floating mountains and blue-skinned natives, a world that became the highest-grossing of its era."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-d01aacf39c",
+    "query": "In the early years of the second decade of the 21st century, a catastrophic event unfolded at a coastal facility designed to harness the power of split atoms, whose aftermath was overseen by a steadfast engineer educated at a prestigious institution renowned for its scientific rigor, where another scholar, whose work delved into the abstract realms where numbers and shapes intertwine beyond conventional geometry, had once walked the halls, and whose groundbreaking contributions would later illuminate a set of profound conjectures that bridged the finite and the infinite within a discipline as old as counting itself.",
+    "ground_truth": "Weil conjectures",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2058,
+    "atomic_constraints": [
+      "In the early years of the second decade of the 21st century, a catastrophic event unfolded at a coastal facility designed to harness the power of split atoms, whose aftermath was overseen by a steadfast engineer educated at a prestigious institution renowned for its scientific rigor, where another scholar, whose work delved into the abstract realms where numbers and shapes intertwine beyond conventional geometry, had once walked the halls, and whose groundbreaking contributions would later illuminate a set of profound conjectures that bridged the finite and the infinite within a discipline as old as counting itself."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-4f04e963aa",
+    "query": "A fighter from a mountainous country known for its ancient empires once competed in a regional combat promotion that later became a feeder league for a major organization, whose matchmaker was a former executive of a casino empire run by brothers who revolutionized combat sports through their leadership in a global franchise, ultimately pointing to the elder sibling who co-founded the gaming conglomerate.",
+    "ground_truth": "Frank Fertitta III",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 1533,
+    "atomic_constraints": [
+      "A fighter from a mountainous country known for its ancient empires once competed in a regional combat promotion that later became a feeder league for a major organization, whose matchmaker was a former executive of a casino empire run by brothers who revolutionized combat sports through their leadership in a global franchise, ultimately pointing to the elder sibling who co-founded the gaming conglomerate."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-0acd3900a7",
+    "query": "In a realm where dynastic power intersects with global energy politics, a ruler whose austerity measures reshaped his nation's economy once orchestrated a pivotal moment for an international consortium headquartered in a city renowned for its imperial palaces and a towering Ferris wheel that later became iconic in a noir film by a director whose career was as tumultuous as it was groundbreaking. Who is this director?",
+    "ground_truth": "Orson Welles",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2591,
+    "atomic_constraints": [
+      "In a realm where dynastic power intersects with global energy politics, a ruler whose austerity measures reshaped his nation's economy once orchestrated a pivotal moment for an international consortium headquartered in a city renowned for its imperial palaces and a towering Ferris wheel that later became iconic in a noir film by a director whose career was as tumultuous as it was groundbreaking. Who is this director?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-735ec97c23",
+    "query": "In a city forged by industrial flames, where a festival echoes the clang of molten metal, a champion emerged whose golden triumph at a global spectacle was illuminated by an architect's fiery centerpiece, later renowned for crafting an urban labyrinth of stairways to nowhere, funded by a magnate whose empire reshaped skylines and whose passions extend to owning a team clad in aquatic hues.",
+    "ground_truth": "Stephen Ross",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 1854,
+    "atomic_constraints": [
+      "In a city forged by industrial flames, where a festival echoes the clang of molten metal, a champion emerged whose golden triumph at a global spectacle was illuminated by an architect's fiery centerpiece, later renowned for crafting an urban labyrinth of stairways to nowhere, funded by a magnate whose empire reshaped skylines and whose passions extend to owning a team clad in aquatic hues."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-96230dbe2d",
+    "query": "In a realm where innovation sparked the dawn of electrified modernity, a figure whose nationality was emblematic of pioneering spirit birthed an empire that would illuminate cities, yet this empire's cradle lay in a place where rivers converge under the shadow of forgotten mills, a locale later scarred by an event where steel behemoths clashed under winter's grip, an incident scrutinized by those who wielded the gavel of interstate commerce.",
+    "ground_truth": "Interstate Commerce Commission",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2130,
+    "atomic_constraints": [
+      "In a realm where innovation sparked the dawn of electrified modernity, a figure whose nationality was emblematic of pioneering spirit birthed an empire that would illuminate cities, yet this empire's cradle lay in a place where rivers converge under the shadow of forgotten mills, a locale later scarred by an event where steel behemoths clashed under winter's grip, an incident scrutinized by those who wielded the gavel of interstate commerce."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-b65e5e74ee",
+    "query": "In the shadow of a defunct government whose naval ambitions were symbolized by a notorious vessel commanded by a man later immortalized in bronze in his birthplace, a city famed for initiating a festive tradition that would inspire an organization known for its vibrant parades and cultural significance, what is the name of this organization?",
+    "ground_truth": "Zulu Social Aid & Pleasure Club",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 1845,
+    "atomic_constraints": [
+      "In the shadow of a defunct government whose naval ambitions were symbolized by a notorious vessel commanded by a man later immortalized in bronze in his birthplace, a city famed for initiating a festive tradition that would inspire an organization known for its vibrant parades and cultural significance, what is the name of this organization?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-ca02063a43",
+    "query": "In the heart of an ancient realm whose name echoes through time as the cradle of a mighty empire, there lies a land where a visionary ruler, celebrated for his magnanimity and strategic brilliance, established his capital, a city that would later be enshrined by an international body dedicated to preserving humanity's shared heritage, which includes among its treasures a natural wonder so vast it can be seen from space, a marine labyrinth teeming with life.",
+    "ground_truth": "Great Barrier Reef",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 3163,
+    "atomic_constraints": [
+      "In the heart of an ancient realm whose name echoes through time as the cradle of a mighty empire, there lies a land where a visionary ruler, celebrated for his magnanimity and strategic brilliance, established his capital, a city that would later be enshrined by an international body dedicated to preserving humanity's shared heritage, which includes among its treasures a natural wonder so vast it can be seen from space, a marine labyrinth teeming with life."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-ff56fd8085",
+    "query": "In a conflict marked by desperate evacuations from a coastal city notorious for its perilous conditions, a naval strategist emerged whose later operations involved a Mediterranean campaign where a famously aggressive commander led ground forces; this commander's protégé, known for armored warfare innovations, would posthumously lend his name to a main battle tank produced by a defense contractor specializing in military vehicles.",
+    "ground_truth": "General Dynamics Land Systems",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 887,
+    "atomic_constraints": [
+      "In a conflict marked by desperate evacuations from a coastal city notorious for its perilous conditions, a naval strategist emerged whose later operations involved a Mediterranean campaign where a famously aggressive commander led ground forces; this commander's protégé, known for armored warfare innovations, would posthumously lend his name to a main battle tank produced by a defense contractor specializing in military vehicles."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-829f4819f7",
+    "query": "In a land where the earth meets a serpentine waterway that carves through valleys older than empires, there lies a city where tongues of fire once whispered verses to a bard whose quill illuminated the panther's shadow, and where the echoes of his words still cling to the stones of a sanctuary built by a ruler whose crown united fractured realms.",
+    "ground_truth": "Bagrat III of Georgia",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 3306,
+    "atomic_constraints": [
+      "In a land where the earth meets a serpentine waterway that carves through valleys older than empires, there lies a city where tongues of fire once whispered verses to a bard whose quill illuminated the panther's shadow, and where the echoes of his words still cling to the stones of a sanctuary built by a ruler whose crown united fractured realms."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-aba58be5d7",
+    "query": "A man whose sibling achieved fame in both playing and managing roles for a prominent North London football institution, which once called home a storied ground that was later transformed under a large-scale urban renewal initiative, culminating in a modern arena that also serves as a temporary host for a transatlantic sports league's European fixtures—what is the name of these overseas contests?",
+    "ground_truth": "NFL London Games",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 3816,
+    "atomic_constraints": [
+      "A man whose sibling achieved fame in both playing and managing roles for a prominent North London football institution, which once called home a storied ground that was later transformed under a large-scale urban renewal initiative, culminating in a modern arena that also serves as a temporary host for a transatlantic sports league's European fixtures—what is the name of these overseas contests?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-f4ccd5f44e",
+    "query": "In a realm where the roar of crowds echoes beneath steel arches designed by visionaries who also bridged vast chasms in a land known for its rugged beauty, what masterpiece was once held by a collector born where that land's rivers carve through ancient stone?",
+    "ground_truth": "The Scream (painting by Edvard Munch)",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2575,
+    "atomic_constraints": [
+      "In a realm where the roar of crowds echoes beneath steel arches designed by visionaries who also bridged vast chasms in a land known for its rugged beauty, what masterpiece was once held by a collector born where that land's rivers carve through ancient stone?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-e17208f4b0",
+    "query": "A performer from a Carpathian-speaking nation, whose brief appearance in a cinematic adaptation of a 19th-century frontier novel led to a collaboration with a notoriously selective method actor, whose repeated creative partnerships included a filmmaker known for exploring themes of displacement, who once visually interpreted the melancholic holiday ballad of a Celtic punk ensemble, whose lineup once briefly included a rebellious voice synonymous with a genre-defining double album that critiqued urban decay and cultural stagnation.",
+    "ground_truth": "London Calling",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 263,
+    "atomic_constraints": [
+      "A performer from a Carpathian-speaking nation, whose brief appearance in a cinematic adaptation of a 19th-century frontier novel led to a collaboration with a notoriously selective method actor, whose repeated creative partnerships included a filmmaker known for exploring themes of displacement, who once visually interpreted the melancholic holiday ballad of a Celtic punk ensemble, whose lineup once briefly included a rebellious voice synonymous with a genre-defining double album that critiqued urban decay and cultural stagnation."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-7c54202524",
+    "query": "In the realm of professional ice competitions, the individual who holds the record for the most points ever accumulated once led a team based in a northern city renowned for housing one of the planet's largest retail complexes, which itself contains a massive aquatic attraction modeled after earlier innovations in a coastal metropolis famous for its crimson-spanning architectural marvel.",
+    "ground_truth": "Golden Gate Bridge",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 1767,
+    "atomic_constraints": [
+      "In the realm of professional ice competitions, the individual who holds the record for the most points ever accumulated once led a team based in a northern city renowned for housing one of the planet's largest retail complexes, which itself contains a massive aquatic attraction modeled after earlier innovations in a coastal metropolis famous for its crimson-spanning architectural marvel."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-197fd95885",
+    "query": "A melancholic anthem from the mid-2000s, penned by a duo whose creative force later ventured into entrepreneurial endeavors, which led to a collaboration with a pop-punk ensemble known for their introspective lyrics, whose seminal work was crafted in a studio that also hosted the recording of a groundbreaking emo-rock opera.",
+    "ground_truth": "The Black Parade by My Chemical Romance",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 3390,
+    "atomic_constraints": [
+      "A melancholic anthem from the mid-2000s, penned by a duo whose creative force later ventured into entrepreneurial endeavors, which led to a collaboration with a pop-punk ensemble known for their introspective lyrics, whose seminal work was crafted in a studio that also hosted the recording of a groundbreaking emo-rock opera."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-b69b2fd6a3",
+    "query": "In a tale spun by a British scribe whose works resurrected antiquity, a fictionalized account of a vanished military unit—whose emblem was borne aloft by a raptor—led to the unraveling of a real legion's fate, last documented in a northern stronghold where confectioners later crafted a globally renowned chocolate bar, whose regional variations now pay homage to a Far Eastern city famed for its tea ceremonies and traditional distilleries.",
+    "ground_truth": "Kyoto",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 1941,
+    "atomic_constraints": [
+      "In a tale spun by a British scribe whose works resurrected antiquity, a fictionalized account of a vanished military unit—whose emblem was borne aloft by a raptor—led to the unraveling of a real legion's fate, last documented in a northern stronghold where confectioners later crafted a globally renowned chocolate bar, whose regional variations now pay homage to a Far Eastern city famed for its tea ceremonies and traditional distilleries."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-3dd79dd940",
+    "query": "A commander whose victories in a distant colonial conflict preceded a brutal engagement in a later war fought on a peninsula, where the leader of the forces would lend his name to a sartorial innovation that transitioned from military to civilian use through a famed clothier, whose expansion under a later namesake led to the creation of a precision engineering firm.",
+    "ground_truth": "Brooks Automation",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 436,
+    "atomic_constraints": [
+      "A commander whose victories in a distant colonial conflict preceded a brutal engagement in a later war fought on a peninsula, where the leader of the forces would lend his name to a sartorial innovation that transitioned from military to civilian use through a famed clothier, whose expansion under a later namesake led to the creation of a precision engineering firm."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-4078f21038",
+    "query": "A celebrated actress known for her roles in swashbuckling films once shared the screen with a charismatic lead whose early training occurred in a European capital renowned for its art and football, where a monumental stadium stands as the home ground of a club presided over by a construction magnate whose corporate empire dominates the industry.",
+    "ground_truth": "ACS Group",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 3510,
+    "atomic_constraints": [
+      "A celebrated actress known for her roles in swashbuckling films once shared the screen with a charismatic lead whose early training occurred in a European capital renowned for its art and football, where a monumental stadium stands as the home ground of a club presided over by a construction magnate whose corporate empire dominates the industry."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-d234620532",
+    "query": "A weapon developed in the mid-20th century by a French aerospace company, which later merged with another firm known for pioneering a rear-engined jetliner, operated by a Scandinavian airline whose hub lies in a city adjacent to a capital renowned for its archipelago.",
+    "ground_truth": "Vantaa",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2675,
+    "atomic_constraints": [
+      "A weapon developed in the mid-20th century by a French aerospace company, which later merged with another firm known for pioneering a rear-engined jetliner, operated by a Scandinavian airline whose hub lies in a city adjacent to a capital renowned for its archipelago."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-631e1bdec3",
+    "query": "In a realm where leather-clad titans clash under autumnal skies, governed by a strategist whose academic roots trace back to a prairie institution renowned for its contributions to veterinary science, which pioneering product emerged from the corporate venture co-founded by a scholar whose work revolutionized animal nutrition at that very institution?",
+    "ground_truth": "Pedigree",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 3679,
+    "atomic_constraints": [
+      "In a realm where leather-clad titans clash under autumnal skies, governed by a strategist whose academic roots trace back to a prairie institution renowned for its contributions to veterinary science, which pioneering product emerged from the corporate venture co-founded by a scholar whose work revolutionized animal nutrition at that very institution?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-628ec96587",
+    "query": "A former leader of a prominent veterans' organization, which was initially established in a European capital but later anchored its first domestic base in a Hudson River city renowned for its industrial past, where a local merchant's wartime provisions inspired a national personification that a mid-20th-century illustrator—best known for his decades-long work on a globally recognized anthropomorphic rodent's comic strip—once depicted in a patriotic campaign.",
+    "ground_truth": "Mickey Mouse",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 1718,
+    "atomic_constraints": [
+      "A former leader of a prominent veterans' organization, which was initially established in a European capital but later anchored its first domestic base in a Hudson River city renowned for its industrial past, where a local merchant's wartime provisions inspired a national personification that a mid-20th-century illustrator—best known for his decades-long work on a globally recognized anthropomorphic rodent's comic strip—once depicted in a patriotic campaign."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-2cf97a815b",
+    "query": "In the realm of crafted resonance, an instrument of unparalleled craftsmanship emerged from the hands of a master whose legacy is tied to a city renowned for its artisans, where another luminary, often overshadowed yet equally revered, plied his trade, his creations later favored by a virtuoso whose birthplace shares its name with a maritime explorer whose voyages redefined the boundaries of the known world.",
+    "ground_truth": "Christopher Columbus",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2529,
+    "atomic_constraints": [
+      "In the realm of crafted resonance, an instrument of unparalleled craftsmanship emerged from the hands of a master whose legacy is tied to a city renowned for its artisans, where another luminary, often overshadowed yet equally revered, plied his trade, his creations later favored by a virtuoso whose birthplace shares its name with a maritime explorer whose voyages redefined the boundaries of the known world."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-73efa6ba77",
+    "query": "In a town renowned for its brewing heritage, where a condiment was first synthesized by a pioneering chemist during the industrial revolution, the company that now manufactures this divisive spread is a multinational conglomerate whose origins trace back to a football club chairman, himself linked to a defender-turned-manager educated at an institution famed for its grammar school status in a Kentish borough.",
+    "ground_truth": "Unilever",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 3662,
+    "atomic_constraints": [
+      "In a town renowned for its brewing heritage, where a condiment was first synthesized by a pioneering chemist during the industrial revolution, the company that now manufactures this divisive spread is a multinational conglomerate whose origins trace back to a football club chairman, himself linked to a defender-turned-manager educated at an institution famed for its grammar school status in a Kentish borough."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-9f753d6235",
+    "query": "In the labyrinth of cultural institutions, a path winds from an academy where a revolutionary choreographer, who collaborated with a composer known for blending folk motifs into symphonic works, once taught; this composer frequented a summer festival founded by a double bass virtuoso turned conductor, whose baton later guided an ensemble synonymous with the city of beans and cod.",
+    "ground_truth": "Boston Symphony Orchestra",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2380,
+    "atomic_constraints": [
+      "In the labyrinth of cultural institutions, a path winds from an academy where a revolutionary choreographer, who collaborated with a composer known for blending folk motifs into symphonic works, once taught; this composer frequented a summer festival founded by a double bass virtuoso turned conductor, whose baton later guided an ensemble synonymous with the city of beans and cod."
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-5e23dd337e",
+    "query": "In a realm where continental glory is decided by a sport whose spherical ambitions are governed by a company headquartered in a Pearl River Delta metropolis, which hosted a global tournament where a left-handed maestro claimed supremacy, whose professional journey in the year following a pandemic led him to a rustbelt franchise?",
+    "ground_truth": "Cleveland Cavaliers",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2573,
+    "atomic_constraints": [
+      "In a realm where continental glory is decided by a sport whose spherical ambitions are governed by a company headquartered in a Pearl River Delta metropolis, which hosted a global tournament where a left-handed maestro claimed supremacy, whose professional journey in the year following a pandemic led him to a rustbelt franchise?"
+    ]
+  },
+  {
+    "id": "unbiased-dr9k-1bd519a460",
+    "query": "In the silent era of moving pictures, a director whose name would later be associated with a mythological epic featuring a star known for his roles in historical dramas collaborated with a cinematographer celebrated for his work on a noir masterpiece penned by a legendary figure in radio and cinema, who ultimately lent his voice to an animated feature about warring mechanical beings.",
+    "ground_truth": "The Transformers: The Movie (1986)",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 402,
+    "atomic_constraints": [
+      "In the silent era of moving pictures, a director whose name would later be associated with a mythological epic featuring a star known for his roles in historical dramas collaborated with a cinematographer celebrated for his work on a noir masterpiece penned by a legendary figure in radio and cinema, who ultimately lent his voice to an animated feature about warring mechanical beings."
+    ]
+  }
+]

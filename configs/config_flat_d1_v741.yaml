@@ -1,0 +1,42 @@
+llm:
+  model_name: openai/DeepSeek-V4-Flash-0731-W8A8
+  api_base: http://aigw.dlut.edu.cn/v1
+  direct_connection: true
+  request_logprobs: false
+  requests_per_minute: 32
+  temperature: 0.2
+  max_tokens: 8192
+  max_concurrency: 16
+  timeout: 120.0
+  num_retries: 3
+local_gpu:
+  device: cuda:0
+  embedding_model: BAAI/bge-large-en-v1.5
+  spacy_model: en_core_web_trf
+  tokenizer_encoding: cl100k_base
+sandbox:
+  search_api_base: http://127.0.0.1:8090
+  search_provider: local
+  free_search_v2: true
+  cache_dir: ./.cache_sandbox
+  cache_size_gb: 10
+  serper_top_k: 10
+  max_webpage_tokens: 12000
+  webpage_timeout: 25.0
+  race_webpage_proxy: true
+inversion_criteria:
+  worker_forced_report_payload_only: true
+  oracle_enabled: false
+  tree_depth: 1
+  tau_relay: 0.78
+  tau_loss_sem: 0.28
+  promoted_evidence_budget: 1500
+  promoted_history_steps: 5
+  prompt_token_limit: 4700
+  evidence_min_similarity: 0.5
+  symmetric_context: true
+  splay_enabled: false
+experiment:
+  policy_family: v741
+  max_steps_per_episode: 36
+  results_dir: ./results/drhard_a2_wrapup_flat_and_comp_20261208/flat

@@ -1,0 +1,802 @@
+[
+  {
+    "id": "stage1-hard-2356",
+    "query": "A child actor who won acclaim for portraying a precocious pageant contestant in a film that featured an actress known for her transformative roles, including one as a grieving mother in a harrowing supernatural horror movie directed by a filmmaker celebrated for his unsettling psychological thrillers, which later included a folk horror masterpiece starring a rising British actress whose breakthrough role was in a period drama.",
+    "ground_truth": "Florence Pugh",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2355
+  },
+  {
+    "id": "stage1-hard-0907",
+    "query": "Which underground hip-hop collective is known for their raw, experimental sound and affiliation with the Memphis rap revival scene?",
+    "ground_truth": "The Rej3ctz",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 906
+  },
+  {
+    "id": "stage1-hard-0735",
+    "query": "In the labyrinth of dubbed animations, a voice behind a spectral hero known for his ghostly escapades in a series that aired during the early digital animation boom was brought to life by a creator whose earlier work involved a boy with whimsical godparents, a role later filled by a musician-turned-actor who shared the screen with a childhood friend in a beloved Nickelodeon sitcom, which led to a collaboration in a war film remake where this friend starred alongside a lanky actor famous for his breakout role as a foul-mouthed teenager in a coming-of-age comedy.",
+    "ground_truth": "Christopher Mintz-Plasse",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 734
+  },
+  {
+    "id": "stage1-hard-3166",
+    "query": "A method to trace lineage through molecular markers led to a venture that democratized genetic insights, whose visionary leader once shared a life with a pioneer of the digital age, whose algorithmic empire occasionally celebrates milestones through whimsical artistry, crafted initially by a scholar trained at an institution known for its palm-lined avenues and entrepreneurial spirit.",
+    "ground_truth": "Stanford University",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 3165
+  },
+  {
+    "id": "stage1-hard-1820",
+    "query": "Which group of performers, known for their contributions to the Golden Age of Cinema, includes figures like Pedro Infante and María Félix?",
+    "ground_truth": "Mexican actors",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 1819
+  },
+  {
+    "id": "stage1-hard-0731",
+    "query": "A German-born saxophonist, whose avant-garde collaborations include a protege of a Wesleyan mentor linked to a British guitarist's experimental label, which was co-founded by a saxophonist known for a fiery 1960s recording with a target figure from the European free jazz movement.",
+    "ground_truth": "Peter Brötzmann",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 730
+  },
+  {
+    "id": "stage1-hard-3659",
+    "query": "A venerable institution known for educating minds that shape eras birthed an alumnus whose strategic prowess on a checkered battlefield became legendary, a legacy cemented not by ephemeral victories but by the enduring design of ivory and ebony armies wielded in silent wars, a design commissioned by a family-owned artisan house whose workshops also birthed a whimsical pastime involving leaping discs, a pastime that found its most ardent disciples in a hallowed society of scholars at an ancient seat of learning, where even a theorist of cosmic riddles, though bound to earthly confines, was counted among its honorary ranks.",
+    "ground_truth": "Stephen Hawking",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 3658
+  },
+  {
+    "id": "stage1-hard-1561",
+    "query": "In a rural structure built by a man whose surname became the namesake of an urban thoroughfare in a New England city known for its jewelry industry, which later neighbored a manufacturing firm entangled in intellectual property disputes with an inventor whose name now graces a fleet of aerial vehicles, what is the designation of the most iconic model among those vehicles?",
+    "ground_truth": "Spirit of Innovation (GZ-20A)",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 1560
+  },
+  {
+    "id": "stage1-hard-2363",
+    "query": "Which California highway, part of the historic Lincoln Highway and traversing near Donner Pass, serves as a major east-west route through the Berkeley Hills and Lafayette, and was crucial during World War II for the Port of Oakland and nearby military installations?",
+    "ground_truth": "Highway 24",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 2362
+  },
+  {
+    "id": "stage1-hard-1638",
+    "query": "A British actress known for her role in a critically acclaimed film about a monarch during a tumultuous week later worked with a director whose adaptation of a novel about music obsession featured an uncredited appearance by a rock legend from New Jersey, who penned a song famously reinterpreted by a hip-shaking icon from Memphis that owned a customized jet named after his daughter, who was briefly wed to a pop superstar whose signature glove and moonwalk defined an era.",
+    "ground_truth": "Michael Jackson",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 1637
+  },
+  {
+    "id": "stage1-hard-1479",
+    "query": "What was the first Android-based smartphone from BlackBerry that featured enhanced security with the DTEK suite?",
+    "ground_truth": "BlackBerry DTEK60",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 1478
+  },
+  {
+    "id": "stage1-hard-3876",
+    "query": "What is the only community in Collier County that borders the Everglades and is known for its proximity to Corkscrew Swamp Sanctuary?",
+    "ground_truth": "East Naples",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 3875
+  },
+  {
+    "id": "stage1-hard-1510",
+    "query": "Who was the non-commissioned officer with leadership responsibilities in military or law enforcement contexts, linked to Scottish heritage through their surname?",
+    "ground_truth": "Sergeant Cunningham",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 1509
+  },
+  {
+    "id": "stage1-hard-3061",
+    "query": "Who is the daughter of a U.S. president who was married in the White House and later became an advocate for literacy and education?",
+    "ground_truth": "Lynda Bird Johnson Robb",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 3060
+  },
+  {
+    "id": "stage1-hard-3903",
+    "query": "In a cinematic odyssey that begins with a dystopian saga where primates dominate a post-apocalyptic Earth, the protagonist—a renowned actor who later portrayed a chariot-racing Judahite prince in an epic historical drama—won acclaim for his role in a film directed by a visionary filmmaker whose career spanned genres, including a romantic comedy set in Italy featuring a princess and a journalist, which co-starred a towering figure of Hollywood's golden age known for his moral integrity and deep voice.",
+    "ground_truth": "Gregory Peck",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 3902
+  },
+  {
+    "id": "stage1-hard-2892",
+    "query": "In a city renowned for its white nights and imperial grandeur, a cultural institution stands as a beacon of performing arts, whose current artistic leader once helmed an orchestra in a Dutch port city known for its maritime heritage, which was previously directed by a maestro who later took the baton at a Californian symphony celebrated for its recordings under his tenure.",
+    "ground_truth": "San Francisco Symphony",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2891
+  },
+  {
+    "id": "stage1-hard-2313",
+    "query": "In the realm of professional sports governed by a commissioner whose tenure has spanned over a decade, the academic institution where this figure honed their intellect is also linked to a 19th-century polymath celebrated for crafting precision optical instruments, one of which bears the name of a fellow astronomer and resides within an observatory perched atop a peak in a coastal mountain range known for its astronomical research.",
+    "ground_truth": "Lick Observatory",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2312
+  },
+  {
+    "id": "stage1-hard-1139",
+    "query": "A vinyl artifact from the mid-20th century, whose grooves whispered harmonies that echoed through a studio founded by a visionary who once serenaded the moon, which stood in a city where automobiles roared like lions, within walls shaped by a man whose blueprints later framed the halls where knowledge dances under the gaze of a towering sentinel.",
+    "ground_truth": "University of Michigan Central Campus",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 1138
+  },
+  {
+    "id": "stage1-hard-0064",
+    "query": "A cryptic melody, whispered in the ambient echoes of a disbanded collective known for burning a million pounds, leads to a figure who once navigated the chaotic currents of a post-punk ensemble whose name evokes a primal scream, all while shaping the sonic landscapes of a group that orbited the edges of house music's dawn.",
+    "ground_truth": "Killing Joke",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 63
+  },
+  {
+    "id": "stage1-hard-0366",
+    "query": "A sound technician renowned for his work on a seminal early 21st-century superhero film, whose antagonist was portrayed by an actor from a coastal city in the southern hemisphere, where a prominent institution of higher learning—named after a wartime leader—houses its primary academic hub within a suburb known for automotive associations.",
+    "ground_truth": "Bentley Campus",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 365
+  },
+  {
+    "id": "stage1-hard-0722",
+    "query": "In the aftermath of a catastrophic late 19th-century meteorological event that paralyzed a northeastern metropolis, a prolific inventor whose workshops were disrupted by the storm went on to establish a pioneering facility that illuminated urban streets, which later became associated with a rival visionary known for his disputes over electrical systems, whose most ambitious project was an unfinished structure intended for global communication.",
+    "ground_truth": "Wardenclyffe Tower",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 721
+  },
+  {
+    "id": "stage1-hard-2882",
+    "query": "Who was the industrial pioneer who founded the Chrysler Corporation in 1925, played a key role in the early 20th-century auto industry, and was born in Wamego, Kansas?",
+    "ground_truth": "The founder of Chrysler Corporation",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 2881
+  },
+  {
+    "id": "stage1-hard-0905",
+    "query": "A film from the early 1990s, co-directed by a figure who later collaborated on a critically acclaimed Cuban drama, which starred an actor known for his roles in Latin American cinema, who subsequently appeared in a comedy-drama that premiered at an East Asian festival held in a metropolis overshadowed by a volcanic icon.",
+    "ground_truth": "Mount Fuji",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 904
+  },
+  {
+    "id": "stage1-hard-3093",
+    "query": "A figure who once led a prestigious engineering society, which later became associated with a pioneering locomotive that triumphed in a historic competition designed to select the optimal design for a newly constructed railway, where a prominent statesman met his untimely end while attempting to address a celebrated military leader, whose name is sought.",
+    "ground_truth": "Duke of Wellington",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 3092
+  },
+  {
+    "id": "stage1-hard-0068",
+    "query": "A mystery unfolds where a vast freshwater expanse, known for its seasonal ice cover and indigenous significance, feeds a northward-flowing waterway that shares its name with a historical term for forced labor; this river passes by the oldest continuously inhabited settlement in its region, which became a pivotal site for an agreement between indigenous nations and a colonial government during a period of westward expansion; the negotiator of this agreement, a controversial figure who also penned verses, authored a poem that romanticizes and appropriates the cultural imagery of a First Nations people, a work now often studied for its problematic portrayal of indigeneity. What is the title of this poem?",
+    "ground_truth": "The Onondaga Madonna",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 67
+  },
+  {
+    "id": "stage1-hard-0479",
+    "query": "A macabre artwork adorned with precious stones, created by a controversial British artist whose rise to fame was orchestrated by a prominent gallery owner known for his political advertising campaigns, which famously supported a divisive leader whose tenure was marked by a conflict involving a naval vessel that became emblematic of national pride.",
+    "ground_truth": "HMS Invincible (R05)",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 478
+  },
+  {
+    "id": "stage1-hard-0180",
+    "query": "A noir film whose director helmed a wartime thriller featuring a radio icon, which was adapted from a novel by a writer whose work inspired a shadowy European espionage tale directed by a filmmaker known for lush melodramas, culminating in a biopic about a legendary stage actress.",
+    "ground_truth": "The Incredible Sarah",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 179
+  },
+  {
+    "id": "stage1-hard-1759",
+    "query": "Who is the first male American gymnast to win Olympic gold on the parallel bars?",
+    "ground_truth": "Bart Conner",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 1758
+  },
+  {
+    "id": "stage1-hard-1575",
+    "query": "A graphic novelist known for redefining a caped crusader's visual narrative in a critically acclaimed arc later adapted into other media forms, whose work prominently featured a sidekick who assumed the mantle of the dark knight in a storyline set against urban decay, which was published by a subsidiary of a conglomerate that emerged from the merger of two entertainment giants led by a media mogul who once oversaw a satellite radio empire whose most controversial host revolutionized talk radio by blending shock jock antics with celebrity interviews, culminating in a figure whose autobiography topped bestseller lists and whose private broadcasts are rumored to include unreleased musical collaborations.",
+    "ground_truth": "Howard Stern",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 1574
+  },
+  {
+    "id": "stage1-hard-1437",
+    "query": "Who is the policy analyst specializing in national security and counterterrorism with a surname historically linked to Speyer, Germany?",
+    "ground_truth": "Jake David Shapiro",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 1436
+  },
+  {
+    "id": "stage1-hard-2632",
+    "query": "A mystery begins with a common French given name that shares its spelling with a renowned Polish composer whose romantic liaison with a gender-defying 19th-century novelist led to an estate in a rural commune, which lies within a department known for a castle once owned by a diplomat infamous for his political survival across revolutionary regimes.",
+    "ground_truth": "Charles Maurice de Talleyrand",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2631
+  },
+  {
+    "id": "stage1-hard-0226",
+    "query": "A critically acclaimed film from the mid-2010s, whose director studied at a prestigious Central European institution known for nurturing cinematic talent, which counts among its alumni an Oscar-winning auteur whose magnum opus, set against the backdrop of pre-war Europe, featured a versatile actor later cast in a sweeping romantic epic co-starring one of the most decorated actresses in Hollywood history.",
+    "ground_truth": "Out of Africa (1985 film)",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 225
+  },
+  {
+    "id": "stage1-hard-2909",
+    "query": "A performer whose given name echoes a historical title, later embodying a rugged protagonist in a postbellum frontier saga broadcast by a network spun from a media conglomerate that once nurtured a famed arena, which in turn hosts a storied basketball franchise whose legacy was cemented by a dominant center inducted into the sport's highest honor.",
+    "ground_truth": "Patrick Ewing",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2908
+  },
+  {
+    "id": "stage1-hard-3756",
+    "query": "A journalist employed by a Utah-based newspaper, whose headquarters are located in a city that hosted an international sporting event in the early 21st century, which featured a mascot designed by a local artist known for creating anthropomorphic characters.",
+    "ground_truth": "Steve Cox",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 3755
+  },
+  {
+    "id": "stage1-hard-0506",
+    "query": "What is the title of the 2005 British docudrama that reconstructs the events of the first day of the Battle of the Somme, featuring dramatized reenactments and expert commentary?",
+    "ground_truth": "The Somme (film)",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 505
+  },
+  {
+    "id": "stage1-hard-0451",
+    "query": "In the silent era of moving pictures, a performer whose lineage traced back to a theatrical dynasty became the face of a film whose title hinted at accusation; this actor honed their craft at an institution where a mentor, known for shaping stars of stage and screen, once held sway; that mentor, in turn, moved in circles frequented by a thespian whose name became synonymous with a tragedy that shook a nation, and who later established a gathering place for artists; from this place, one could trace the origins of a grand playhouse in a metropolis built upon commerce and ambition, now lost to time but immortalized in memory.",
+    "ground_truth": "Booth's Theatre",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 450
+  },
+  {
+    "id": "stage1-hard-0560",
+    "query": "In the labyrinth of academia and art, where a venerable institution known for its contributions to quantum theory intersects with a collective that choreographs light and motion, there exists a path that winds through collaborations between a physicist who once led a royal academy and avant-garde creators whose installations defy gravity, leading to a cultural edifice in a city of steel and glass, designed by architects who reimagine urban spaces, culminating in a visionary project intended to redefine auditory experience in a historic metropolis—what is the name of this unrealized sanctuary of sound?",
+    "ground_truth": "The Centre for Music",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 559
+  },
+  {
+    "id": "stage1-hard-0229",
+    "query": "Who was the 17th-century Italian painter associated with the Roman School, influenced by Pietro da Cortona and Giovanni Lanfranco, known for frescoes in churches like San Giovanni in Laterano?",
+    "ground_truth": "Arcangelo Di Cola",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 228
+  },
+  {
+    "id": "stage1-hard-1474",
+    "query": "Which former NBA player and coach, known for his 90.3% free-throw accuracy, was an All-Star in 1992 and later coached the Phoenix Suns and New York Knicks?",
+    "ground_truth": "Jeff Hornacek",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 1473
+  },
+  {
+    "id": "stage1-hard-2924",
+    "query": "A mechanical marvel of articulated steam, whose design was pioneered by a Swiss innovator born near the Genevan border, later found his legacy intertwined with a city renowned for its horological mastery, where a football club bearing the city's name once fielded a prolific striker whose victories in a national tournament remain etched in history.",
+    "ground_truth": "Swiss Cup",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2923
+  },
+  {
+    "id": "stage1-hard-3069",
+    "query": "In a cinematic realm where a farm girl traverses a chromatic fantasy, the actress who portrayed her later harmonized with a juvenile performer known for his tap-dancing exuberance, whose tumultuous union with a siren of film noir preceded her marriage to a crooner whose baritone voice immortalized a defiant anthem of self-determination.",
+    "ground_truth": "My Way",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 3068
+  },
+  {
+    "id": "stage1-hard-0023",
+    "query": "In a realm where melodies intertwine with celluloid dreams, a tune penned by a collaborator of the King of Rock and Roll, whose lyrics echo the wanderlust of an era, led to another composition that became the centerpiece of a musical film shot amidst the ruins of a divided nation, where a confectionery innovation emerged from the ashes of war, crafted by a company whose mascot was a bear.",
+    "ground_truth": "Haribo Goldbears",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 22
+  },
+  {
+    "id": "stage1-hard-1595",
+    "query": "In a land where the sun once never set, a quartet of musical pioneers emerged from a port city, whose harmonies were immortalized in a studio named after a nearby thoroughfare, where later another group would craft an album whose prismatic cover became iconic, designed by a visionary who co-founded a collective renowned for its surreal album art.",
+    "ground_truth": "Hipgnosis",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 1594
+  },
+  {
+    "id": "stage1-hard-1911",
+    "query": "A soulful voice once echoed through a historic venue in a motor city, whose revival was masterminded by a visionary architect known for blending grandeur with modernity, whose legacy extends across the Atlantic to a cinematic palace in a city of lights, where a legendary chanteuse, synonymous with tragic romance, first breathed life into a melody that would become an anthem of love.",
+    "ground_truth": "La Vie en Rose",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 1910
+  },
+  {
+    "id": "stage1-hard-3591",
+    "query": "A Polish computer scientist, whose academic contributions led him to a prestigious institute in a city bisected by a river named after an explorer whose vessel, commissioned by a historic trading company, now symbolizes early transatlantic voyages.",
+    "ground_truth": "Halve Maen",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 3590
+  },
+  {
+    "id": "stage1-hard-1633",
+    "query": "A filmmaker known for blending horror with psychological depth crafted a chilling tale where a masked antagonist, portrayed by an actor celebrated for his roles in existential dramas, terrorizes children. This actor once starred in a generational-defining romantic comedy directed by a multi-hyphenate entertainer whose satirical fashion-world parody featured a legendary musician in a memorable cameo. Who is this musician?",
+    "ground_truth": "David Bowie",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 1632
+  },
+  {
+    "id": "stage1-hard-2060",
+    "query": "A satirist whose birth coincided with a celestial event named after a polymath who once held a prestigious position at an institution pivotal in solving a navigational challenge, which was later addressed by a craftsman whose innovations were employed aboard a vessel famously associated with a naturalist whose theories revolutionized biology.",
+    "ground_truth": "Charles Darwin",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2059
+  },
+  {
+    "id": "stage1-hard-1877",
+    "query": "What is the conifer family with fossil records dating back to the Triassic period (~200 million years ago)?",
+    "ground_truth": "Cupressaceae",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 1876
+  },
+  {
+    "id": "stage1-hard-2617",
+    "query": "In the labyrinth of interconnected entities, where a mechanized sentinel forged by a conglomerate known for its steel chariots shares lineage with a skyborne raptor crafted by those who navigate the heavens, which city cradles the birthplace of a strategist whose legacy intertwines with the guardians of the archipelago's azure frontiers?",
+    "ground_truth": "Bandung",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2616
+  },
+  {
+    "id": "stage1-hard-3434",
+    "query": "Who was the aviation pioneer associated with early advancements and the Sopwith Aviation Company?",
+    "ground_truth": "Harry Howith",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 3433
+  },
+  {
+    "id": "stage1-hard-3746",
+    "query": "A philosophical treatise authored by a thinker whose institution of learning nurtured a pupil who later instructed a conqueror whose military campaign against a coastal stronghold was aided by a trusted companion.",
+    "ground_truth": "Hephaestion",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 3745
+  },
+  {
+    "id": "stage1-hard-3015",
+    "query": "What is the song performed by Elvis Presley in the 1961 film *Wild in the Country* that blends rock 'n' roll with dramatic cinema?",
+    "ground_truth": "I'll Always Remember You",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 3014
+  },
+  {
+    "id": "stage1-hard-0723",
+    "query": "A queen consort from the Iberian Peninsula, whose death prompted the construction of a series of memorials that later inspired the name of a major transportation hub in a European capital, which in turn neighbored a luxury establishment frequented by a composer known for pioneering impressionist music, whose techniques influenced a modern artist responsible for scoring a blockbuster film series about maritime outlaws.",
+    "ground_truth": "Hans Zimmer",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 722
+  },
+  {
+    "id": "stage1-hard-2334",
+    "query": "In a city where steel and glass rise like a honeycomb, the creator of an architectural marvel, whose other works include a bridge that curls upon itself like a waking serpent, once stood near a basin named after a district famed for a fictional bear clad in a duffle coat, whose origins trace back to a writer whose tales often carried themes of kindness and marmalade.",
+    "ground_truth": "Michael Bond",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2333
+  },
+  {
+    "id": "stage1-hard-0632",
+    "query": "In the capital of a nation renowned for its ancient wall, a global spectacle of athletic prowess once unfolded under the gaze of billions, where the ceremonial flame was ignited by a retired champion who later lent his name to an empire of sportswear, whose emblem was crafted by a master of symbols also responsible for the insignia of a towering financial institution, whose seat of power resides in a historic quarter of that same capital, known for its labyrinthine alleys and imperial relics.",
+    "ground_truth": "Xicheng District, Beijing",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 631
+  },
+  {
+    "id": "stage1-hard-0030",
+    "query": "Which historical figure, known as 'The Moonlit Queen of Resistance,' ruled the Gond kingdom in the 16th century and defied the Mughal Empire?",
+    "ground_truth": "Chandirani",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 29
+  },
+  {
+    "id": "stage1-hard-0219",
+    "query": "A shadowy figure emerges from a mist-laden artwork, crafted by an illustrator whose brush once adorned the cover of a dragon-tale spun by a teenage wordsmith, later championed by a publishing titan whose early 20th-century roster included a prairie chronicler whose final repose lies in a hamlet famed for its autumnal foliage and colonial charm.",
+    "ground_truth": "Jaffrey Center Historic District",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 218
+  },
+  {
+    "id": "stage1-hard-1940",
+    "query": "In a realm where accolades shimmer like twilight stars, the luminary who presided over a gilded ceremony of style and cinema later lent her visage to a brand whose woven tapestries drape the elite of a city bisected by a river of ancient lore, within whose walls lies an arena where the thunder of leather on willow echoes beneath the gaze of mountains older than time, a coliseum shaped by the hands of a polymath whose legacy bridges continents and epochs.",
+    "ground_truth": "Nasreddin Murat-Khan",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 1939
+  },
+  {
+    "id": "stage1-hard-2798",
+    "query": "Who is the only player to win an NCAA Championship as Most Outstanding Player and be drafted #1 overall in the same year?",
+    "ground_truth": "Danny Manning",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 2797
+  },
+  {
+    "id": "stage1-hard-0691",
+    "query": "What is the rural settlement in Kemerovo Oblast known for its historical ties to Siberian Tatar culture and its economy based on agriculture and coal mining?",
+    "ground_truth": "Tashkalmashevo",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 690
+  },
+  {
+    "id": "stage1-hard-1225",
+    "query": "In the labyrinth of cinematic legacy, a relic from the late 20th century—a sequel to a tale of extraterrestrial rejuvenation—birthed a connection to a thespian whose golden statuette was earned not for his most famous role but for a later performance, which in turn intertwined with a comedic masterpiece where he shared the screen with a rising star whose career would later define an era, a film helmed by a director whose penchant for musical chaos would later culminate in a raucous homage to rhythm and blues, featuring a queen whose voice would transcend the silver screen to become a global anthem of soul.",
+    "ground_truth": "Aretha Franklin",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 1224
+  },
+  {
+    "id": "stage1-hard-0546",
+    "query": "A fighter known for his precision in the octagon, whose notable bout took place in a stadium that later hosted a championship won by a team whose home ground shares its name with a health insurance company, whose CEO previously worked at another prominent health insurer.",
+    "ground_truth": "Medibank",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 545
+  },
+  {
+    "id": "stage1-hard-2176",
+    "query": "What is the name of the Jewish day school in Adelaide, South Australia, that was founded in 1949 and is the only one of its kind in the region?",
+    "ground_truth": "Immanuel College",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 2175
+  },
+  {
+    "id": "stage1-hard-2449",
+    "query": "What is the unique historical trade workshop linked to Old Norse roots and medieval craftsmanship?",
+    "ground_truth": "Axeltory",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 2448
+  },
+  {
+    "id": "stage1-hard-3016",
+    "query": "In the labyrinth of cultural artifacts, a melody from the twilight of the mid-20th century, performed by a vocal ensemble renowned for their harmonies, was shaped by a craftsman whose collaborations extended beyond music into the realm of theatrical storytelling, where a production celebrating his work featured a performer whose talents transcended the stage into the animated world of a modern fairy tale, ultimately guided by the hand of an artist whose legacy is etched in the movement of characters brought to life through pencil and pixel.",
+    "ground_truth": "Mark Henn",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 3015
+  },
+  {
+    "id": "stage1-hard-2169",
+    "query": "In a realm where towering figures clash under bright lights, governed by a strategist whose authority stems from a hallowed institution of legal thought, which itself nurtured a pioneering mind whose passions extended beyond the courtroom into the soaring arias of a grand art form, ultimately echoing the voice of a maestro whose name became synonymous with that art's highest expression—who is this maestro?",
+    "ground_truth": "Luciano Pavarotti",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2168
+  },
+  {
+    "id": "stage1-hard-1627",
+    "query": "In a coastal city known for its rainy climate and tech industry, a historic music venue once stood, whose legacy is tied to a global coffee empire founded in the same urban center during the early 1970s, which was later transformed by a visionary executive who also dabbled in professional sports ownership, particularly a team associated with a spherical orange ball, a sport famously dominated by an athlete whose name graces a line of iconic footwear endorsed by a multinational sportswear giant.",
+    "ground_truth": "Nike Air Jordan",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 1626
+  },
+  {
+    "id": "stage1-hard-2403",
+    "query": "What is the name of the neighborhood in Cook County, Illinois, known for its artificial lake and ties to a prominent alternative rock band?",
+    "ground_truth": "Madina Lake",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 2402
+  },
+  {
+    "id": "stage1-hard-3729",
+    "query": "In the realm where pigskin prophets are forged under the tutelage of a gridiron sage whose offensive innovations reshaped the autumn skies, a disciple of this mentor would later etch his name into the annals of winter's grandest spectacle by vanquishing foes with a performance so sublime it earned him the title of most valuable, a feat that paved the way for his induction into an exclusive fraternity of ground-gainers who have traversed two thousand yards in a single campaign, a brotherhood that includes a phantom-like scion of the Motor City whose very footsteps seemed to defy the laws of physics.",
+    "ground_truth": "Barry Sanders",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 3728
+  },
+  {
+    "id": "stage1-hard-0419",
+    "query": "A psychologist whose father pioneered the study of learning curves, who in turn was mentored by a philosopher who championed pragmatism and taught a modernist writer known for her Parisian salon, which hosted an artist who co-founded a movement that later inspired the architect of a sail-shaped performance venue in a harbor city of the Southern Hemisphere.",
+    "ground_truth": "Sydney Opera House",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 418
+  },
+  {
+    "id": "stage1-hard-3153",
+    "query": "In a Scandinavian coastal municipality known for its preserved 17th-century military architecture, a fortress expanded under the reign of a monarch who also commissioned a Renaissance-style royal residence in the capital, where regalia of state are housed beneath vaulted chambers, last worn publicly by a figure who relinquished hereditary authority in the third decade of the 21st century—who is this figure?",
+    "ground_truth": "Queen Margrethe II of Denmark",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 3152
+  },
+  {
+    "id": "stage1-hard-3076",
+    "query": "A mystery begins with the portrait on a widely circulated piece of legal tender, whose subject led forces in a pivotal conflict where an infamous privateer played a decisive role, later establishing a haven in a coastal settlement that would suffer catastrophic devastation from an unprecedented natural disaster.",
+    "ground_truth": "The Great Storm of 1900",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 3075
+  },
+  {
+    "id": "stage1-hard-0041",
+    "query": "What is the name of the Tamil neo-noir trilogy that is often cited as India’s first full-fledged neo-noir film, blending crime, gangster elements, and existential themes with a distinctly Tamil flavor?",
+    "ground_truth": "Aaranya Kaandam",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 40
+  },
+  {
+    "id": "stage1-hard-2030",
+    "query": "Which year was marked by Muhammad Ali lighting the Olympic cauldron at the Summer Games, saw the inauguration of the Dubai World Trade Centre Tower, and witnessed the founding of Google by Larry Page and Sergey Brin?",
+    "ground_truth": "1996",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 2029
+  },
+  {
+    "id": "stage1-hard-1046",
+    "query": "In a realm where melodies intertwine with shadows of collaboration, a song titled after an oxymoronic union of the unyielding and the tender serves as the genesis, leading to an ensemble whose name evokes the cacophony of creatures locked in silent struggle, which in turn unveils a vocalist whose journey through harmonies branches into a band whose name whispers of a fleeting moment suspended in time, and this band's alliance with a label founded by a guitarist whose strings resonate with the ethos of rebellion ultimately points to a group whose anthems challenge the very fabric of belief systems.",
+    "ground_truth": "Bad Religion",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 1045
+  },
+  {
+    "id": "stage1-hard-0604",
+    "query": "In a tale penned by a biochemist-turned-author whose debut work appeared in a pulp magazine adorned by an artist known for his ethereal covers, which institution granted a doctorate to the researcher who decoded the chemical whispers of an alien world explored by a robotic emissary named after a dystopian visionary?",
+    "ground_truth": "University of California, Berkeley",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 603
+  },
+  {
+    "id": "stage1-hard-2984",
+    "query": "What is the only documentary filmed in 54 countries across every continent, featuring breathtaking aerial footage of Earth’s diverse landscapes, from the Amazon rainforest to the Great Barrier Reef?",
+    "ground_truth": "Home",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 2983
+  },
+  {
+    "id": "stage1-hard-1199",
+    "query": "Who was the Swedish politician known for serving as Minister for Migration and Asylum Policy (2002–2006) and later as County Governor of Gävleborg County (2012–2017)?",
+    "ground_truth": "Barbro Holmberg",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 1198
+  },
+  {
+    "id": "stage1-hard-2446",
+    "query": "In the realm where corporate entities shape the arenas of competition, there exists an organization whose initials once stood for a trio of words describing its global ambitions, founded by a visionary who also conceived a prestigious team event pitting continents against each other, held most recently in a verdant valley named for the quail that once flourished there, a place now synonymous with a tournament sponsored by a financial institution whose name echoes the trails of pioneers.",
+    "ground_truth": "Wells Fargo Championship",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2445
+  },
+  {
+    "id": "stage1-hard-0139",
+    "query": "Which 1966 film, featuring a Cold War-era espionage plot with scenes shot in New York City and Puerto Rico, starred Rock Hudson and Claudia Cardinale?",
+    "ground_truth": "Blindfold",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 138
+  },
+  {
+    "id": "stage1-hard-1155",
+    "query": "A record-breaking athlete, whose feats are fueled by a globally recognized energy drink synonymous with extreme sports, is linked to the visionary behind its iconic emblem, a figure hailing from a small alpine settlement renowned for its proximity to a high-speed circuit where a contemporary motorsport champion etched their name into history by achieving an unparalleled lap time.",
+    "ground_truth": "Carlos Sainz Jr",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 1154
+  },
+  {
+    "id": "stage1-hard-0787",
+    "query": "In a labyrinth of interconnected legacies, an alumna of a prestigious institute known for its contributions to industrial design, whose foundation was influenced by a visionary physicist associated with nuclear research, which in turn was supported by a pioneering industrialist linked to aviation, ultimately converges with a modern airline born from a merger. What is the name of this airline?",
+    "ground_truth": "Vistara",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 786
+  },
+  {
+    "id": "stage1-hard-1539",
+    "query": "A violinist who joined a band named after an obscure psychiatric term in the 1990s, which originated in a New York city known for its Chautauqua Institution, where a pioneering female comedian was born, who later starred in a groundbreaking TV show with her husband, a musician famous for popularizing a song originally performed by a Spanish-Cuban bandleader known for his chihuahuas and tropical music.",
+    "ground_truth": "Xavier Cugat",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 1538
+  },
+  {
+    "id": "stage1-hard-3848",
+    "query": "A transportation pioneer whose innovations were adopted by a major carrier led by a figure who later collaborated on an iconic aircraft, which during a global conflict was assembled by women celebrated in propaganda art created by an illustrator whose later years were spent in a New England town known for its colonial heritage.",
+    "ground_truth": "Stockbridge, Massachusetts",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 3847
+  },
+  {
+    "id": "stage1-hard-3486",
+    "query": "A temporal span often marking half a year's passage, which became the namesake for a conflict that united disparate powers against a singular, ambitious ruler whose eventual defeat at a decisive engagement near a Saxon city saw the leadership of a noble commander from a central European empire, later instrumental in reshaping borders during a grand diplomatic assembly where the principal architect of stability was a statesman known for his conservative realpolitik.",
+    "ground_truth": "Klemens von Metternich",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 3485
+  },
+  {
+    "id": "stage1-hard-1141",
+    "query": "A mystery involving an industrialist whose family enterprise pivoted from steel to holding stakes in a glass giant, which supplied materials to an iconic Parisian venue where a composer debuted an opera that trained a soprano linked to a historic New York hotel.",
+    "ground_truth": "The Algonquin Hotel",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 1140
+  },
+  {
+    "id": "stage1-hard-0677",
+    "query": "A satirical film from the mid-1960s, directed by a polymath whose literary creation—a cerebral detective—first appeared in a children's periodical founded by his ancestor, a pioneer of Bengali printing, whose son authored a subversive collection of rhymes that defied linguistic conventions.",
+    "ground_truth": "Abol Tabol",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 676
+  },
+  {
+    "id": "stage1-hard-1646",
+    "query": "A woman who once led an organization dedicated to the welfare of children, whose academic journey took her to an institution renowned for its liberal arts education, which was shaped by a visionary architect whose modernist designs include a controversial academic building in a city known for its Ivy League presence, which lies near a coastal metropolis where an iconic suspension bridge, celebrated for its international orange hue, spans a treacherous strait.",
+    "ground_truth": "Golden Gate Bridge",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 1645
+  },
+  {
+    "id": "stage1-hard-3127",
+    "query": "A crusader against explicit lyrics, whose efforts drew ire from a avant-garde composer known for his eccentric rhythms, which in turn inspired a saxophonist who collaborated with a jazz legend famed for his angular melodies, later contributing to a hard rock album by a British band whose bassist would form a short-lived group sharing members with a band founded by a former Motörhead guitarist—what is the name of this final band?",
+    "ground_truth": "Fastway",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 3126
+  },
+  {
+    "id": "stage1-hard-3461",
+    "query": "A cosmetics company's ticker symbol, which shares an acronym with an institute dedicated to physical education in a prefecture known for its coastal capital, is linked through collaborative sports research to a university whose notable alumnus, an undefeated champion in a martial art emphasizing throws and pins, later led the national governing body for that discipline, headquartered at the historic training hall established by the founder of that martial art in the late 19th century.",
+    "ground_truth": "Jigoro Kano",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 3460
+  },
+  {
+    "id": "stage1-hard-1610",
+    "query": "Which Russian writer, known for pioneering 'dark' or 'absurdist' prose and surviving Soviet censorship, is also a playwright, screenwriter, and musician?",
+    "ground_truth": "Lyudmila Stefanovna Petrushevskaya",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 1609
+  },
+  {
+    "id": "stage1-hard-0976",
+    "query": "In the shadow of a dynasty where celestial legacy passed from a son who charted the heavens to his progenitor, the first director of an institution erected under royal decree where the stars were measured with unprecedented precision, whose collaborator refined the art of quantifying the Earth's curvature through a pioneering method that later defined a universal unit, extended by another who mapped the arc with such rigor that his name became synonymous with the quest, culminating in the discovery of a distant whirlpool of light cataloged by a contemporary—what is this faint spiral etched into the cosmic ledger?",
+    "ground_truth": "Messier 100",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 975
+  },
+  {
+    "id": "stage1-hard-0032",
+    "query": "In a landlocked nation where the political landscape is shaped by a party whose emblem bears the torch of liberty, a figure emerged whose leadership was as steadfast as the institution they later guided, an institution nestled near the shores of a vast inland sea that shares its name with a monarch from a bygone era, upon whose waters sailed a vessel of steel and steam, now a relic of maritime history.",
+    "ground_truth": "MV Victoria (1959)",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 31
+  },
+  {
+    "id": "stage1-hard-1216",
+    "query": "Which Brazilian politician affiliated with the Liberal Party (PL), known for a conservative stance and advocacy for free-market policies, served as a federal deputy representing São Paulo and had a background in business and finance?",
+    "ground_truth": "Percy Sayegh",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 1215
+  },
+  {
+    "id": "stage1-hard-2527",
+    "query": "In the realm of professional sports governed by a commissioner whose academic pedigree traces back to an elite institution whose administrative leadership includes a communications strategist formerly employed by a Southern state capital renowned for its verdant public spaces, what is the name of the historic recreational ground nestled within that city?",
+    "ground_truth": "Pullen Park",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2526
+  },
+  {
+    "id": "stage1-hard-1838",
+    "query": "A sculptor's progeny, whose lineage includes a pop art pioneer known for comic-inspired canvases, is linked through matrimonial ties to an actress who once graced a cult coming-of-age film featuring a drowned maiden's reproduction, which later connected her to a director of melancholic urban tales, who collaborated with a muse-turned-auteur on a black-and-white ode to arrested development, which then led to a period drama about an immigrant's bittersweet assimilation in a metropolis divided by water, based on a novel by a bard of the Irish diaspora.",
+    "ground_truth": "Brooklyn (2015 film)",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 1837
+  },
+  {
+    "id": "stage1-hard-1384",
+    "query": "A filmmaker whose debut feature starred an actor known for playing a reformed arsonist in a crime drama created by a showrunner whose production company shares his surname, which collaborated with a premium cable network that aired a series set in a city nicknamed for its maritime history, home to a professional football team named after a poem.",
+    "ground_truth": "Baltimore Ravens",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 1383
+  },
+  {
+    "id": "stage1-hard-0921",
+    "query": "Who is the Latvian soprano celebrated for her performances in leading roles at major opera houses, including the Metropolitan Opera in New York and the Vienna State Opera?",
+    "ground_truth": "Maija Kovaļevska",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-Hard",
+    "source_row": 920
+  },
+  {
+    "id": "stage1-hard-0388",
+    "query": "A mystery begins with an industrialist whose family empire once dominated European automotive manufacturing, which later merged with an American counterpart under the leadership of a famously sharp-dressing executive who also helmed a prancing horse-branded luxury car manufacturer, whose racing division was piloted to unprecedented success by a legendary driver whose son now races under the same surname.",
+    "ground_truth": "Mick Schumacher",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 387
+  },
+  {
+    "id": "stage1-hard-2870",
+    "query": "Within the twilight of a divided continent's ideological struggle, a temporal span marked by seismic shifts in global power structures witnessed the collapse of a concrete manifestation of Cold War tensions, an event precipitated by the actions of a figure who briefly held the reins of a Marxist-Leninist vanguard party whose emblematic symbiosis of proletarian tools and scholarly instruments was crafted by an artist deeply entrenched in the aesthetic propaganda machinery of a vanished socialist state.",
+    "ground_truth": "Walter Womacka",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-Hard",
+    "source_row": 2869
+  }
+]

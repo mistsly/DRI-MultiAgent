@@ -1,0 +1,40 @@
+[
+  {
+    "id": "deepresearch-9k-1",
+    "difficulty": 2,
+    "query": "What is the only Hollywood film released in 1970 that was directed by Stuart Rosenberg and starred Elliott Gould, capturing NYC's counterculture?",
+    "ground_truth": "Move",
+    "global_constraints": [
+      "Identify the requested film by title.",
+      "It is a 1970 Hollywood release directed by Stuart Rosenberg.",
+      "It features the cast and premise described in the query."
+    ],
+    "source": "https://huggingface.co/datasets/artillerywu/DeepResearch-9K/tree/9eaf02da8608b91dc9440503ce10889160c14347",
+    "source_split": "train",
+    "source_row": 1,
+    "answer_evidence": [
+      "https://catalog.afi.com/Film/23448-MOVE"
+    ]
+  },
+  {
+    "id": "deepresearch-9k-104",
+    "difficulty": 3,
+    "query": "In the labyrinth of cinematic connections, a journey begins with an early 21st-century epic from the Korean Peninsula, where a luminary of East Asian cinema, known for her roles in films that blend martial arts with poetic tragedy, once graced the screen. This actress later starred in a wuxia masterpiece directed by a visionary who would go on to helm a controversial love story set against the backdrop of the American West, featuring an actor whose portrayal of a comic book villain in a gritty urban saga became iconic. What is the title of this final film?",
+    "ground_truth": "The Dark Knight",
+    "global_constraints": [
+      "Identify the East Asian actress in an early 21st-century Korean epic.",
+      "Connect the actress to a later wuxia film and identify its director.",
+      "Connect the director to an American West love story and identify the actor linking it to the final film.",
+      "Name the final urban film in which that actor plays a comic book villain."
+    ],
+    "source": "https://huggingface.co/datasets/artillerywu/DeepResearch-9K/tree/9eaf02da8608b91dc9440503ce10889160c14347",
+    "source_split": "train",
+    "source_row": 104,
+    "answer_evidence": [
+      "https://m.koreanfilm.or.kr/eng/films/index/filmsView.jsp?movieCd=20010017",
+      "https://www.sonypictures.com/movies/crouchingtigerhiddendragon",
+      "https://www.focusfeatures.com/brokeback_mountain",
+      "https://www.dc.com/movies/the-dark-knight-2008"
+    ]
+  }
+]

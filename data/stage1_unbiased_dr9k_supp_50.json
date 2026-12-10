@@ -1,0 +1,402 @@
+[
+  {
+    "id": "unbiased-dr9k-7e0bac6797",
+    "query": "In the mid-Victorian era, a musical ensemble associated with a prominent bridge dedication later employed a composer whose most celebrated work shares its name with a historic artifact located in a city known for its revolutionary past, which is also home to an infamous modern mascot representing a team whose legendary captain shares a name with a famous hockey player.",
+    "ground_truth": "Bobby Clarke",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-9K",
+    "source_row": 2405
+  },
+  {
+    "id": "unbiased-dr9k-19c433c8ca",
+    "query": "A mansion built for a singer whose daughter married a pop icon who collaborated with a legendary producer that arranged music for a crooner whose performances at a desert oasis hotel led to its acquisition by a gaming conglomerate.",
+    "ground_truth": "Las Vegas Sands Corporation",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-9K",
+    "source_row": 2774
+  },
+  {
+    "id": "unbiased-dr9k-4738258cb4",
+    "query": "What is the historical identity of the language that evolved from Old English (Anglo-Saxon), heavily influenced by Old Norse (Viking invasions) and Norman French (after the 1066 Norman Conquest), creating a hybrid Germanic-Romance linguistic structure?",
+    "ground_truth": "The language is English",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-9K",
+    "source_row": 7480
+  },
+  {
+    "id": "unbiased-dr9k-cbc0fc7e9e",
+    "query": "What is the fictional character created by Lewis Carroll in *Alice’s Adventures in Wonderland* (1865) that has the head, hind hooves, and tail of a calf but the body of a turtle, symbolizing a parody of 'mock turtle soup'?",
+    "ground_truth": "The melancholic, pun-based creature with calf-like features and a turtle's body",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-9K",
+    "source_row": 8164
+  },
+  {
+    "id": "unbiased-dr9k-da0e9fbca7",
+    "query": "In a city renowned for its canals and golden-age artistry, a magistrate immortalized by a master of chiaroscuro, whose protégé painted a biblical supper before perishing in a cataclysmic event the same year a polymath was born, later honored by a probe descending upon a celestial body discovered by said polymath, launched from a spacecraft bearing his name—what is this spacecraft called?",
+    "ground_truth": "Cassini",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-9K",
+    "source_row": 368
+  },
+  {
+    "id": "unbiased-dr9k-4d50664660",
+    "query": "What is the title of the 1984 Danish coming-of-age film directed by Bille August, set in 1960s Copenhagen and part of the 'Trilogy of Youth'?",
+    "ground_truth": "The film where rock 'n' roll meets Danish youth rebellion in the 1960s",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-9K",
+    "source_row": 1543
+  },
+  {
+    "id": "unbiased-dr9k-663d19bd5e",
+    "query": "Do the rural settlements of Shakheh-Ye Sofla and Rig Sefid, Zagheh, exist within the same nation?",
+    "ground_truth": "yes",
+    "difficulty_level": "L1",
+    "source": "DeepResearch-9K",
+    "source_row": 1179
+  },
+  {
+    "id": "unbiased-dr9k-a14a591708",
+    "query": "What term describes clandestine routes used by persecuted groups, perilous ancient trade passages, or off-limits mountaineering routes?",
+    "ground_truth": "Forbidden Paths",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-9K",
+    "source_row": 571
+  },
+  {
+    "id": "unbiased-dr9k-675b2c87b7",
+    "query": "What are three specific factual attributes about the country that is the world's largest copper producer?",
+    "ground_truth": "Geographical Extremes, Copper Mining Powerhouse, Unique Indigenous Heritage (Mapuche Resistance)",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-9K",
+    "source_row": 4228
+  },
+  {
+    "id": "unbiased-dr9k-717b5bfd36",
+    "query": "Which longest-serving cast member on *Saturday Night Live* (1991–2000) created the iconic character 'The Ladies' Man' (Leon Phelps)?",
+    "ground_truth": "The record-setting 10-season *SNL* cast member who originated 'The Ladies' Man'",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-9K",
+    "source_row": 8932
+  },
+  {
+    "id": "unbiased-dr9k-5c60c06313",
+    "query": "Which languages can the lead actor of Accident on Hill Road communicate in, either verbally, in writing, or through gestures?",
+    "ground_truth": "Hindi",
+    "difficulty_level": "L1",
+    "source": "DeepResearch-9K",
+    "source_row": 6120
+  },
+  {
+    "id": "unbiased-dr9k-cfa6dcdfc9",
+    "query": "In a dystopian saga where reality is unraveled by machines, the antagonist whose chilling monotone became iconic was raised in a sunburnt country whose most recognizable architectural marvel, a sail-like structure perched on a harbor, was conceived by a visionary from a Nordic kingdom known for its ancient Vikings and modern design ethos.",
+    "ground_truth": "Denmark",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-9K",
+    "source_row": 4679
+  },
+  {
+    "id": "unbiased-dr9k-cc29b8ed87",
+    "query": "Which movie has the filmmaker who is older than the other, Oh, Kay! (Film) or The Rose Bowl Story?",
+    "ground_truth": "The Rose Bowl Story",
+    "difficulty_level": "L1",
+    "source": "DeepResearch-9K",
+    "source_row": 2346
+  },
+  {
+    "id": "unbiased-dr9k-68d1ad9f31",
+    "query": "What is the programming language developed in 1972 at Bell Labs (USA) by Dennis Ritchie, originally designed to rewrite Unix and later standardized as ANSI C (C89/C90)?",
+    "ground_truth": "The language that powers Linux kernels and Python interpreters",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-9K",
+    "source_row": 5233
+  },
+  {
+    "id": "unbiased-dr9k-2f700a3836",
+    "query": "In which year was the biggest Presbyterian church group introduced to the hometown of Lalrin Fela?",
+    "ground_truth": "1894",
+    "difficulty_level": "L1",
+    "source": "DeepResearch-9K",
+    "source_row": 6789
+  },
+  {
+    "id": "unbiased-dr9k-ff43506745",
+    "query": "Who is the high-profile defense attorney known for representing celebrities like Michael Jackson, Winona Ryder, and Chris Brown?",
+    "ground_truth": "Mark Geragos",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-9K",
+    "source_row": 5125
+  },
+  {
+    "id": "unbiased-dr9k-0b93787179",
+    "query": "What is the historical significance of the infamous London residence known as 'the site of multiple murders by John Christie between 1943 and 1953'?",
+    "ground_truth": "It was the location where John Christie committed murders, leading to the wrongful execution of Timothy Evans and influencing the abolition of the death penalty in the UK",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-9K",
+    "source_row": 3346
+  },
+  {
+    "id": "unbiased-dr9k-e1c44b58c4",
+    "query": "A painting whose eerie stillness and geometric precision heralded a movement that sought to unveil the hidden tensions beneath reality's surface was created by an artist whose sibling, a polymath equally adept with words and brushstrokes, later collaborated with a collective of avant-garde musicians whose patron, a figure as notorious for his literary provocations as for his struggles with dependency, penned a confessional work that laid bare the agonies of addiction, a work whose themes resonated deeply with a theatrical production staged at a venue renowned for its architectural audacity and its role in scandalizing early 20th-century Paris.",
+    "ground_truth": "Théâtre des Champs-Élysées",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-9K",
+    "source_row": 7754
+  },
+  {
+    "id": "unbiased-dr9k-110c5622ec",
+    "query": "A song whose title hints at a hypothetical dedication, performed by a multi-instrumentalist who debuted as a teenager and later released a studio album named after a demand for repetition, recorded in a city renowned for its country music heritage, home to a venue where the first living inductee into its hall of fame was a fiddler known for 'The Great Speckled Bird.'",
+    "ground_truth": "Roy Acuff",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-9K",
+    "source_row": 7829
+  },
+  {
+    "id": "unbiased-dr9k-9c11a71a4a",
+    "query": "In the shadow of a dynasty where celestial legacy passed from a son who charted the heavens to his progenitor, the first director of an institution erected under royal decree where the stars were measured with unprecedented precision, whose collaborator refined the art of quantifying the Earth's curvature through a pioneering method that later defined a universal unit, extended by another who mapped the arc with such rigor that his name became synonymous with the quest, culminating in the discovery of a distant whirlpool of light cataloged by a contemporary—what is this faint spiral etched into the cosmic ledger?",
+    "ground_truth": "Messier 100",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-9K",
+    "source_row": 2267
+  },
+  {
+    "id": "unbiased-dr9k-3cfcfecd36",
+    "query": "In a realm where time bends like a pocketwatch chain, a frantic creature whose haste is legendary flees past ink-stained hands that once gave form to its whimsical world, those hands belonging to a draftsman whose sharp lines skewered the powerful in a publication where laughter wore a hooked nose and a hunchback, a figure whose violent antics trace back to masked performers in a boot-shaped land where a polymath, born near a town named for victory, sketched wings and secrets.",
+    "ground_truth": "Leonardo da Vinci",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-9K",
+    "source_row": 8249
+  },
+  {
+    "id": "unbiased-dr9k-eba4e4250b",
+    "query": "From which nation does the filmmaker behind Convicts 4 originate?",
+    "ground_truth": "American",
+    "difficulty_level": "L1",
+    "source": "DeepResearch-9K",
+    "source_row": 1416
+  },
+  {
+    "id": "unbiased-dr9k-103fe9bf5b",
+    "query": "In a labyrinth of creative collaborations, a controversial film penned by a duo of visionary storytellers, one of whom is often overshadowed by his more prolific sibling, leads to a darkly comedic crime tale set in frozen landscapes, where a desperate car salesman's plight is immortalized by an actor renowned for portraying morally ambiguous patriarchs in a gritty urban drama, which unfolds in a metropolis famed for its architectural revival after a great fire, whose culinary pride is a dish that defies the very definition of pizza with its towering layers of cheese and sauce.",
+    "ground_truth": "Deep Dish Pizza",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-9K",
+    "source_row": 2789
+  },
+  {
+    "id": "unbiased-dr9k-71b353e85e",
+    "query": "In which location did the filmmaker behind the 1954 movie Fireman Save My Child pass away?",
+    "ground_truth": "Hollywood",
+    "difficulty_level": "L1",
+    "source": "DeepResearch-9K",
+    "source_row": 699
+  },
+  {
+    "id": "unbiased-dr9k-0cc1c19b51",
+    "query": "Did Lisen Hockings and Jean-Louis Mandel possess identical citizenship?",
+    "ground_truth": "no",
+    "difficulty_level": "L1",
+    "source": "DeepResearch-9K",
+    "source_row": 2877
+  },
+  {
+    "id": "unbiased-dr9k-8c75934b38",
+    "query": "A river that shares its name with a county in Kansas flows into a reservoir created by a structure designed by an engineer educated at an institution where a physicist who revolutionized modern electronics with two groundbreaking discoveries once taught. Identify the physicist.",
+    "ground_truth": "John Bardeen",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-9K",
+    "source_row": 3869
+  },
+  {
+    "id": "unbiased-dr9k-f426635de1",
+    "query": "In a realm where animated tycoons whisper through the voices of those who once mocked rock, a director's whimsy births a tale of swashbuckling romance, whose hero's name is etched in the annals of cult cinema.",
+    "ground_truth": "Westley",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-9K",
+    "source_row": 3221
+  },
+  {
+    "id": "unbiased-dr9k-ff587a9156",
+    "query": "In the silent era of moving pictures, a melancholic tale of childhood opulence was brought to life by a pioneering actress whose golden curls became synonymous with early Hollywood, and who later joined forces with three peers to establish a studio that defied the oligarchy of the major players, a studio that decades later would distribute an acclaimed road film featuring a method actor renowned for his transformative roles, an actor who famously declined a part in a gender-bending comedy that was eventually offered to a deadpan comedic legend known for his roles in offbeat ensembles and his penchant for unpredictability. Who was this final figure?",
+    "ground_truth": "Bill Murray",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-9K",
+    "source_row": 1787
+  },
+  {
+    "id": "unbiased-dr9k-702a7388e7",
+    "query": "What is the conifer family with fossil records dating back to the Triassic period (~200 million years ago)?",
+    "ground_truth": "Cupressaceae",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-9K",
+    "source_row": 4492
+  },
+  {
+    "id": "unbiased-dr9k-d61e7c7b4c",
+    "query": "How many soldiers did the Ottoman forces dispatch to the Armenian urban center hosting a Russian garrison?",
+    "ground_truth": "30000",
+    "difficulty_level": "L1",
+    "source": "DeepResearch-9K",
+    "source_row": 8619
+  },
+  {
+    "id": "unbiased-dr9k-d924a11ead",
+    "query": "What is the streaming platform that was first introduced in 2007 and later evolved into a tvOS-based platform with its own App Store?",
+    "ground_truth": "The streaming platform deeply integrated with Apple's ecosystem",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-9K",
+    "source_row": 5224
+  },
+  {
+    "id": "unbiased-dr9k-7a42002768",
+    "query": "In a year marked by a violent suppression of dissent in a capital city known for its ancient pyramids, an engineer who later founded a leftist party was a key figure in the protests; this party would eventually merge with a movement led by a prominent politician whose opposition to a controversial infrastructure project became his defining stance as mayor. What is the name of this infrastructure project?",
+    "ground_truth": "New Mexico City International Airport (NAICM)",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-9K",
+    "source_row": 1076
+  },
+  {
+    "id": "unbiased-dr9k-d5e4b6a731",
+    "query": "What is the unique identity of the nation that spans six time zones and features diverse landscapes including the Great Plains, Rocky Mountains, Mississippi River Basin, and vast coastlines along the Atlantic and Pacific Oceans?",
+    "ground_truth": "The United States",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-9K",
+    "source_row": 2830
+  },
+  {
+    "id": "unbiased-dr9k-e90bab1211",
+    "query": "Which performer appeared alongside James Franco in Palo Alto and portrayed Kristina Jung in 'Blow'?",
+    "ground_truth": "Emma Roberts",
+    "difficulty_level": "L1",
+    "source": "DeepResearch-9K",
+    "source_row": 5703
+  },
+  {
+    "id": "unbiased-dr9k-289a42ea5b",
+    "query": "Mike Gibbons secured the middleweight title following the tragic homicide of the prior titleholder in which U.S. state?",
+    "ground_truth": "Missouri",
+    "difficulty_level": "L1",
+    "source": "DeepResearch-9K",
+    "source_row": 4455
+  },
+  {
+    "id": "unbiased-dr9k-21c37c8999",
+    "query": "In a year marked by the release of an animated film featuring a green protagonist whose soundtrack was composed by a British musician later known for scoring a fantasy adaptation set in a snowy realm filmed in a southern archipelago renowned for its fjords, what rare flightless bird, reintroduced to the area, is endemic to the landmark that shares its name with the sound where the filming occurred?",
+    "ground_truth": "Takahē",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-9K",
+    "source_row": 4697
+  },
+  {
+    "id": "unbiased-dr9k-e064cb29dc",
+    "query": "Feodor Chin provides the voice for Zenyatta, a character from a game developed and published by a company headquartered in which Californian city?",
+    "ground_truth": "Irvine, California",
+    "difficulty_level": "L1",
+    "source": "DeepResearch-9K",
+    "source_row": 4833
+  },
+  {
+    "id": "unbiased-dr9k-67c548d6c4",
+    "query": "A documentary about indigenous rights, produced by a filmmaker who won acclaim at a festival in a northern city where expeditions to icy frontiers were launched, which later involved a vessel now resting in a remote bay known for its historical shipwrecks.",
+    "ground_truth": "Cambridge Bay, Nunavut",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-9K",
+    "source_row": 5282
+  },
+  {
+    "id": "unbiased-dr9k-15787c533c",
+    "query": "Which actress portrayed the role of the performer featured in In My Pocket within The Princess Diaries?",
+    "ground_truth": "Lana Thomas",
+    "difficulty_level": "L1",
+    "source": "DeepResearch-9K",
+    "source_row": 7914
+  },
+  {
+    "id": "unbiased-dr9k-14d236aa0c",
+    "query": "Which artist produced the 'Beguiling of Merlin' and was strongly linked to the latter phase of the Pre-Raphaelite Brotherhood?",
+    "ground_truth": "Edward Burne-Jones",
+    "difficulty_level": "L1",
+    "source": "DeepResearch-9K",
+    "source_row": 4878
+  },
+  {
+    "id": "unbiased-dr9k-d367938793",
+    "query": "In a land where the sky was conquered by two siblings whose invention defied gravity, near a windswept shore where history's tides once turned violent with the demise of a notorious sea raider whose flagship now rests beneath the waves, lies a coastal settlement whose name echoes the maritime past—what is this place?",
+    "ground_truth": "Beaufort, NC",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-9K",
+    "source_row": 8750
+  },
+  {
+    "id": "unbiased-dr9k-d46827f40f",
+    "query": "Which was released second, Charley and the Angel or the animated aviation film?",
+    "ground_truth": "Planes",
+    "difficulty_level": "L1",
+    "source": "DeepResearch-9K",
+    "source_row": 4440
+  },
+  {
+    "id": "unbiased-dr9k-ce96b0c6a1",
+    "query": "What is the homeland of the artist behind the tune Hummingbird (1955 Song)?",
+    "ground_truth": "America",
+    "difficulty_level": "L1",
+    "source": "DeepResearch-9K",
+    "source_row": 177
+  },
+  {
+    "id": "unbiased-dr9k-14572a7e91",
+    "query": "Do the filmmaker behind The Somme (film) and the filmmaker behind Tiger Thompson share the same country of origin?",
+    "ground_truth": "no",
+    "difficulty_level": "L1",
+    "source": "DeepResearch-9K",
+    "source_row": 1185
+  },
+  {
+    "id": "unbiased-dr9k-5d4f941b8b",
+    "query": "What is the historical significance of the principal author of the Declaration of Independence?",
+    "ground_truth": "The principal author of the Declaration of Independence was Thomas Jefferson, who later became the third U.S. President and orchestrated the Louisiana Purchase",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-9K",
+    "source_row": 6571
+  },
+  {
+    "id": "unbiased-dr9k-ee79960607",
+    "query": "What is the name of the football league that broke away in 1992 to become a new top-tier competition, driven by lucrative TV rights deals and commercial independence?",
+    "ground_truth": "English Premier League",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-9K",
+    "source_row": 7645
+  },
+  {
+    "id": "unbiased-dr9k-4b0ee650f6",
+    "query": "What is the 19th-century strategic rivalry between the British Empire and Tsarist Russia for control over Central Asia called?",
+    "ground_truth": "The Great Game",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-9K",
+    "source_row": 6007
+  },
+  {
+    "id": "unbiased-dr9k-867e7f4898",
+    "query": "Who was the Italian anti-Mafia magistrate based in Palermo, Sicily, known for his role in the Maxi Trial (1986–1987)?",
+    "ground_truth": "The meticulous investigator who contributed to weakening Cosa Nostra's power structure before 1993",
+    "difficulty_level": "L2",
+    "source": "DeepResearch-9K",
+    "source_row": 2068
+  },
+  {
+    "id": "unbiased-dr9k-cc895eb395",
+    "query": "A conflict that unfolded when a monarch whose reign ended in abdication after a decisive military confrontation near a coastal plain, whose family later endowed an institution of higher learning in a city known for its dreaming spires, which counts among its alumni a statesman who led a nation through a global war during which a protracted battle occurred in a river valley, commemorated by a monument dedicated to those who vanished without trace.",
+    "ground_truth": "Thiepval Memorial",
+    "difficulty_level": "L3",
+    "source": "DeepResearch-9K",
+    "source_row": 4139
+  },
+  {
+    "id": "unbiased-dr9k-071ad4f21e",
+    "query": "Who was wedded to the individual who triumphed over the British at the Battle of New Orleans?",
+    "ground_truth": "Rachel Jackson",
+    "difficulty_level": "L1",
+    "source": "DeepResearch-9K",
+    "source_row": 7968
+  }
+]
